@@ -3537,3 +3537,155 @@
 - 2026-11-26 T-023 Stage 4 完成：建議暫不以任何圖式系統取代 story_kb；原文及作者決定維持權威，若續做只在可刪除索引試點驗證中文召回、來源更新、狀態分層、創作 A/B 及 token 成本。產出 RECOMMENDATION.md；本 task 完成，未改正式 Canon／作者決定，未加 dependency、未 commit。原有未提交 Aeri 概念圖改動仍保留。
 
 - 2026-11-27 Story Knowledge Recovery（試點，未 commit）：舊 canon_fact_map 抽查 17 行有 13 行有問題；新建 `canon_fact_map/pilot_2026-11/`（22 行核實事實、OPEN_QUESTIONS、fm_check 雷達、對照卡、可靠度分析）。`kb.py facts` 改為「已核實／未有唯一答案問題（列各版本＋避開做法）／未知／構思階段」並支援 `--from --to` 時段；`kb.py q` 尾加未解問題提示；`story-breaking` 加「構思前提核實」輕量做法（取 CoVe／RARR 核心，唔逐句審）。驗證（單 session、無對照）：第 1 次將未解矛盾當骨幹（失敗）；第 2 次冇用 facts（發現性失敗，但自己讀原文後都有標凜時間矛盾）；第 3 次（加提示後）用 facts、避開晴香創世者 Act II 知情問題、標暫定假設同換版本後果，8 turns／約 US$0.34。**未驗證：** 多任務穩定性、真係令創作更好、其他人物（只覆蓋 5 人）、雷達對無共同 ID 嘅真相變動。未改 Canon／作者決定／舊 fact map／T-023 staged 檔。
+
+- 2026-11-27 T-001 Demo 粗劇情重傾（story-orchestrator→story-work-flow→story-breaking）：對賬發現分場層兩題（收尾次序、紫音獨立）自 10-27 未決、基地 beat 靜靜跟咗「牙放中間」，已記入 `DEMO_SEQUENCE_MAP.md` §7。作者要更粗一層、講每場存在理由；答：demo＝展示用（F-FB-13）、去返紫音三人版（F-FB-14／tracker D-15，推翻 D-14）、特別之處＝身體還＋情緒痛苦嚟＋舞台美術（F-FB-15）。構思 DRAFT `story_kb/threads/demo_spine.md`。未改 canon／beat 內容。TRACE：story-breaking｜宏觀創作（唔套 28 角度）｜核對：DEMO_AUDIENCE_EXPERIENCE 作者選擇段、DEMO_SEQUENCE_MAP、BATCH6 L240–250、DEMO_PILOT_TRACKER D-08／D-14、00_Story_Brief 七法則｜盲審 無｜2026-11-27。
+- 2026-11-27 續：作者批評我冇用 story-breaking 方法（由現有場次補丁）同跌錯粗度；舞台＝全作表達手法（F-FB-16），重點係表演舞台嘅美（F-FB-17）；三人版唔再提缺席角色。已廢天台／燈塔開場構思，骨架改「揀→戰鬥→代價→屬於」貫穿舞台×傷口（`story_kb/threads/demo_spine.md`）。未改 canon。
+- 2026-11-27 續：demo 粗層＝行一次舞台三拍（成形＝直播之美、裂口＝大戰擋操、結算＝晴香自己越打越盡燒晒血糖補給、取回＝冇鏡頭嘅學校基地＋操跌牙）；作者揀美先真心後見裂（F-FB-18）、代價由晴香自己帶出（F-FB-19）。DRAFT 喺 story_kb/threads/demo_spine.md；未改 canon。
+- 2026-11-27 續：demo 粗層分四大段（揀／第一次上台＝細純美戰／大戰先靚後裂／台下基地），作者揀兩場戰（F-FB-20）。舊『練習被打斷』由『第一次上台』取代（DRAFT，未改 beat 檔）。
+- 2026-11-28 Skill 改：作者批『五個測試寫成必做』——story-breaking 加『必做五步』（人物條線先行、觸發＋因此／但係、刪主題字眼、刪走會壞咩、具體事件＋pitch），description 同步；.claude／.agents 兩份一致；build_index --check OK。起因：demo 粗層由主題倒填、作者睇唔明事件。demo 構思同日改寫成具體事件版（story_kb/threads/demo_spine.md）。
+- 2026-11-28 T-001：作者要求每件事追得返原因；出七件事追蹤（來源／推導／刪走測試／老實有冇諗過：原本只有 2 件真推導），補推導後合併成五件，作者批做暫定粗層（F-FB-21）。story-breaking 第 5 步加『具體≠幼、細節要講出處』。未改 canon／beat 檔。
+- 2026-11-28 T-001：作者指出一次過出 13 個 beat、冇逐個做、冇多角度分析；改為逐個做。第 1 個 beat 作者揀『揀去唔去』（F-FB-22）。第 2 個 beat 用 story-room 逐 beat 講解（28 行＋搵缺口＋接駁＋知情＋四拍＋三關卡）：`BEAT2_ROOFTOP_WALKTHROUGH_2026-11-28.md`；撤回『美夜子驚講咗會走』（冇出處）；舊 N3 亂碼『槢』改『槍』。QUESTION_MATRIX 加 DEMO3-B2。
+- 2026-11-28 T-001：第 3 個 beat（巡街）逐 beat 講解：`BEAT3_PATROL_WALKTHROUGH_2026-11-28.md`；作者要求講前因後果（F-FB-25）。
+- 2026-11-28 T-001：補第 1 個 beat 逐 beat 講解（`BEAT1_CHOOSE_TO_GO_WALKTHROUGH_2026-11-28.md`）：發現今日作者揀『揀去唔去』時我冇講明首戰當晚獨處係作者確認過（CDL-123），新清單靜靜推翻咗；出三個候選待作者揀。
+- 2026-11-28 作者揀唔要首戰後當晚獨處（demo 專用偏離 CDL-123，F-FB-27）；第 1 個 beat 結論（暫定）；前後帳更新。
+- 2026-11-28 T-001：第 4 個 beat（第一場細戰）逐 beat 講解：`BEAT4_FIRST_SHOW_WALKTHROUGH_2026-11-28.md`；用燈塔效應兩條設定接前後 beat。
+- 2026-11-28 第 4 個 beat：作者問點解一定要打針；查證係 AI 加（設定只要求血糖系統 CDL-114），建議改為只見血糖數字跌；作者仍揀細戰第一次打針（F-FB-28）。
+
+### 2026-11-28 Demo 第 5 個 beat 重做（作者「咁快大戰？」）
+- 發現草圖『操已經喺度打』違 CDL-134／E-02 次序 → 新第 6 個 beat 改返設定次序（暫定）。
+- 作者指細戰後即刻大戰太快、仲要佢提先知（F-FB-29）→ AI 暫定加新第 5 個 beat『睇片想再上』（CDL-125 自發營業），原第 5 個起 +1；第 4 個 beat 檔更正；第 7 個 beat 去重。
+- story-room H.7 加：做完每個 beat 自己順讀節奏／累積，Beat 層問題唔推 Scene、自己暫定處理（.claude／.agents 同步）；story-work-flow 一句接駁。記憶加 feedback_self_detect_beat_pacing。
+- 待做：新第 6 個 beat（大戰開場）§1–§6 按新入場狀態重做。
+- 2026-11-28 作者質疑晴香開心／出 post 原因：『鍾意被睇』係 AI 未確認詮釋，第 3–5 個 beat 被當事實用；已改返設定原因（拯救者情結＋維多利亞天使 CDL-125）（F-FB-30）。
+- 2026-11-28 作者問動機出處：DEMO_BEAT_LIST 加動機出處表（第 1–5 個 beat）；❌ 兩條（自拍想被睇見、細戰被睇見嘅甜）已更正；story-room H.7 加『動機要有出處或標推斷，推斷唔可以傳落去變事實』。
+- 2026-11-28 作者修正 story-room 動機規則：由『每句動機要出處』改為『由人物推導、唔為劇情搵動機、推唔到就改 beat；分設定／推斷／新候選，重要前提先查』；story-breaking 加一條對應（.claude／.agents 同步）。
+- 2026-11-28 細戰大戰中間重做：第 5 個 beat 由『睇片想再上』（為大戰搵動機）改為『針嘅反彈＋美夜子暗地執手尾』（07_entities 注射槍反彈＋Hook #14）；舊檔標 SUPERSEDED；大戰起因留第 6 個 beat 由人物重推。
+- 2026-11-28 第 6 個 beat（大戰開場）：由第 1–5 個 beat 改變推（晴香學錯『食甜就得』以為有安全網→衝出去；美夜子控制唔到；燈塔令屍骸自己嚟；CDL-083 本能擋）；舊觀察稿標 SUPERSEDED；候選：第 5 個 beat 尾美夜子警告『見大隻嘅走』，待作者。
+
+### 2026-11-28 第 6 個 beat 作者回覆
+- 作者揀：第 5 個 beat 尾加美夜子警告；第 6 個 beat 推法照用（F-FB-31）。已改 BEAT5_REBOUND／BEAT6／DEMO_BEAT_LIST／QUESTION_MATRIX DEMO3-B6／NEXT_ACTION。
+- 作者要求選項卡每個選項講埋背後思路（F-FB-32）；已寫入 web-ui-protocol §1 同 memory。
+- 下一步：第 7 個 beat（情緒連結→操亂入）。
+
+### 2026-11-29 — 美術優先次序盤點（T-024）
+- 作者問：要定美術 asset／方向應先做邊批。讀咗 BETA_VISUAL_LANGUAGE_REGISTER.md、BETA_VISUAL_DEVELOPMENT_PIPELINE_DRAFT.md、PRODUCTION_GAP_AUDIT.md §2、DEMO_BEAT_LIST.md、art/ConceptArt 目錄。
+- 建議（AI，未批）：第一批＝屍骸外貌規則（T-013 未決）、demo 三人定型（貓形態、操傀儡缺）、直播／光幕畫面、急救袋＋注射槍；第二批＝情緒連結特效、夜學校基地；押後＝Beta pipeline P03A 以後、具體場景構圖（beat 未鎖）。
+- 冇寫 canon；TASK_BOARD 開 T-024。
+
+### 2026-11-29 第 7 個 beat（連結＋操亂入）
+- 寫 `BEAT7_LINK_MISAO_ENTRY_WALKTHROUGH_2026-11-29.md`（FULL 28 行、搵缺口、接駁、知情、四拍、三關、跨 beat）。TRACE：story-room H.7｜FULL｜CDL-084/134/064/060/114/121、world_rules L866、E-02 SCENE 2–3｜盲審 無。
+- 更新 DEMO_BEAT_LIST 第 7 行＋前後帳、QUESTION_MATRIX DEMO3-B7、NEXT_ACTION。
+- 自己發現：第 6–10 連續戰鬥（暫定靠連結靜拍＋入隊鬆口氣處理）；demo 未回收鉤四個（唔再加）。
+- 作者揀（F-FB-33）：感到美夜子要淡；爆發燒血糖接第 10 個 beat。已改 BEAT7／DEMO_BEAT_LIST／QUESTION_MATRIX／NEXT_ACTION。
+- 2026-11-29 續：作者轉入實際生圖；製作輪 01＝Beta 日區一般街道 baseline，prompt 已出，記入 2026-10-02_BETA_VISUAL_DEVELOPMENT_CONTINUATION_LOG.md §12；發現缺口表「Act I＝Alpha」疑誤寫。
+- 2026-11-29 續：美術依賴審計完成（ART_DEVELOPMENT_DEPENDENCY_AUDIT.md）：三個根（星空流體／情緒物質、Beta 宿主城市、帝國設計語言）＋六個矛盾；製作輪 02＝星空流體三態，prompt 已出。
+
+### 2026-11-29 第 8／9 個 beat
+- 寫中陷阱 beat 途中作者問「中間會有咩？一嚟就係操中陷阱？」（F-FB-34）。AI 暫定加新第 8 個 beat `BEAT8_MISAO_SOLO_WALKTHROUGH_2026-11-29.md`（操一個人打）；中陷阱檔改名 `BEAT9_MISAO_TRAP_WALKTHROUGH_2026-11-29.md`（加更正段）。DEMO_BEAT_LIST 原 8–14 +1；QUESTION_MATRIX DEMO3-B8／B9；NEXT_ACTION。TRACE：story-room H.7｜FULL｜CDL-050/063/064/065/089/134/322｜盲審 無。
+- 自己發現：第 6–11 連續六個戰鬥 beat，暫定靠靜拍處理，Scene 層可併第 8、9 個。
+- 作者揀（F-FB-35）：加第 8 個 beat、操救路人放；作者質疑漏檢。AI 做逐對跨度檢查：補第 10（合力）、第 11（藉口講唔出，原文過時）、第 13（攞到針）、第 14（甜品處理反彈＋燈塔解釋暫定搬嚟，偏離 CDL-089 位置已登記）。
+- 2026-11-29 續：美術審計第二版（業界方法、根 C 器物文化、根 D 介面、明信片、暫定預設、8 個矛盾）；更正貓形態設定圖已存在；第一批三張 prompt（日區街道、星空流體、器物文化）。
+
+- 作者批：story-room I.3 加「跨度檢查」（.claude／.agents 同步）；memory 已補。
+
+### 2026-11-29 第 10 個 beat
+- 寫 `BEAT10_TEAM_WIN_MISAO_JOINS_WALKTHROUGH_2026-11-29.md`（FULL 28 行＋跨度）。TRACE：story-room H.7＋I.3 跨度｜FULL｜CDL-050/063/322/108/114、misao L46/L105、E-02 SCENE 5–6｜盲審 無。AI 暫定三候選。逐對 1→10 再查冇跳。
+- 2026-11-29 續：審計檔加 §10 Visual Development Backlog（7 線 53 項；圖 8／文 10／等 30／參考夠 5）；製作輪 02 prompt 收窄做第二版（只做三態外觀＋流體自身轉態）。
+
+### 2026-11-30 美術：研究交接包整合（T-024）
+- 解壓研究交接包，30 張研究圖逐張睇、收錄 `art/ConceptArt/VisDev_Research_2026-09/`；加睇本地日區 8、夜區 6、靈樹 9、角色屍骸設定稿。
+- 審計檔加 §11（更正 10 條、G01–G30 對照、62 項狀態含新增 H 線、矛盾 11 條、第一優先改 C1）；REGISTER 加 §7 註記；continuation log §13 出製作輪 01 第二版 prompt。
+- 產出 `ProjectHaruka_Visual_Development_Book.docx`（88 頁、97 張圖；生成腳本喺 scratchpad，資料同 §11 同源）。
+- TRACE：story-orchestrator＋story-work-flow｜WORLD_SYSTEM 依賴搜索｜核對 REGISTER、09-27／10-02 紀錄、交接文件 p1–14｜盲審 無｜2026-11-30
+- [ ] 作者生成日區街道第二版（亦可並行星空流體、器物文化），交圖評估。
+
+- 2026-11-30（續）美術 T-024：作者改優先「唔做街道，做魔法效果、情緒設定」。第一優先改為星空流體三態＋五種情緒物質同輪生成；日區街道暫緩。寫入審計 §11.7（製作輪 04）、continuation log §14、NEXT_ACTION。DOCX Part E 未重建（收圖後一併重建）。TRACE：story-orchestrator｜WORLD_SYSTEM 依賴判斷｜核對 06_visual_bible L748–781、L885–899；10_gameplay_bible L64｜盲審 無｜2026-11-30
+
+- 2026-11-30 Demo T-001：推新第 11 個 beat（晴香倒低、美夜子打最後一支針、操擋鏡＋拆穿「冇食早餐」、美夜子藉口講唔出）。跨度檢查自己查到反彈時間對唔上 → 搬去第 12 個 beat，改 DEMO_BEAT_LIST 第 11、12、14 行。產出 `BEAT11_HARUKA_CRASH_WALKTHROUGH_2026-11-30.md`、QUESTION_MATRIX DEMO3-B11。TRACE：story-work-flow＋story-room｜FULL 28 行｜CDL-114/040/083/060/055、07_entities L561–564、misao L46/L105/L323、HC-1b｜盲審 無｜2026-11-30
+- [x] 作者睇第 11 個 beat（2026-11-30 選項卡）：直播影到（否決操擋鏡）、操拆穿、反彈搬第 12。作者指出交 beat 時冇講前後、冇出選項卡 → F-FB-36，記憶已加規則。
+- 2026-11-30（續）美術：收到星空流體＋五種情緒物質第一輪圖，存 art/ConceptArt/VFX/MagicMaterials_2026-11-30/；評估寫入 continuation log §14.1；發現絕望同虛無態撞、恐懼似水銀、憤怒碎片同情緒結晶語言重疊（待作者）。HYPOTHESIS。
+- 2026-11-30（續）美術：作者授權 AI 代決；暫定憤怒／結晶、絕望／虛無態、恐懼畫法（log §14.2，PROVISIONAL）；改以四張主幹圖打通流程（§14.3），角色招式降為應用層。
+- 2026-11-30（續）美術：作者要求全作美術內容拆解。建 ART_CONTENT_BACKLOG.md（約 90 項：屍骸家族 18、其他終局 13、共通系統 11、角色 13、地點 17、道具 7、介面 7、事件 6）同 ART_GENERATION_QUEUE.md（R05/R06 待生成、R07 身體侵蝕模板已備）；Audit 加 §12 文件分工。TRACE：story-orchestrator｜WORLD_SYSTEM 反向需求搜索｜核對見 Content Backlog 檔頭｜盲審 無｜2026-11-30。[ ] 下次重建 DOCX 加 Content Backlog 章。
+
+- [x] 2026-12-01 T-024：Content Backlog 六條「待作者確認」由 AI 自行審定（暫定，見 Backlog §12）；作者唔使答。
+- [x] 2026-12-01 T-024：作者更正（悲鳴女妖＝無臉執行官；解離兵器已有稿；現有屍骸稿＝真貌，缺維多利亞之淚下怪物外觀）→ Backlog §12 改正；生成隊列加 R08 怪物外觀 vs 真貌；R07 刪三階段行（已有稿）。
+- [ ] 2026-12-01 T-024：屍骸濾鏡外觀方向揀緊（候選：光幕天使嘅反面／情緒廢料泥獸／舞台反派戲服）；R08 舊 prompt SUPERSEDED。
+- [x] 2026-12-01 T-024：作者揀屍骸濾鏡外觀＝情緒廢料泥獸同舞台反派之間；R08b prompt 已出（HYPOTHESIS）。
+
+- 2026-12-01 Demo T-001：作者問第 5→6 個 beat 中間 → 揀晴香主動巡街（改 DEMO_BEAT_LIST 第 6 行、BEAT6 檔作者註）。作者質疑粗 beat 漏位 → 加 story-room「開場位置檢查」（.claude/.agents 同步）；由頭查 1→15 搵到 11→12（點離開現場）、12→13（操點解跟去學校）兩個缺口，待作者揀。F-FB-38。TRACE：story-room I.3｜TARGETED（開場位置）｜DEMO_BEAT_LIST 第 1–15 行、BEAT6 §1–2、CDL-141｜盲審 無｜2026-12-01
+- 2026-12-01 作者揀：操用傀儡絲線拉晴香走；操自己缺糖。F-FB-39。
+- [x] 2026-12-01 T-024：屍骸濾鏡外觀 v1 收圖評估（大致過，作者要多啲舞台元素）→ R08c prompt（面具＋拉鍊＋追光＋帷幕）。
+- [x] 2026-12-01 T-024：作者要有人形濾鏡外觀 → R08c 加家族行（輕度＝人形戲服戰鬥員／深度＝半溶／完全崩壞＝大泥獸，AI 暫定對應）。
+- 2026-12-01 作者問點解第 6 個 beat 係大屍骸 → 揀「晴香越開心光越強」（新推斷，唔講明）。改 BEAT6 檔、DEMO_BEAT_LIST 第 6 行。F-FB-40。
+- 2026-12-01 「點解係而家／規模／人」自查第 1–11 個 beat（DEMO_BEAT_LIST 尾表）：3 個缺口，作者全揀建議（F-FB-41）：幾日間巡街打細隻；操睇直播趕嚟搶舞台；操燒緊糖慢咗被圍。BEAT6／7／9 加作者註。TRACE：story-room I.3＋開場位置｜TARGETED（因果時機）｜DEMO_BEAT_LIST 1–11、BEAT4/7/9 §2、07_entities L81｜盲審 無｜2026-12-01
+- [x] 2026-12-01 T-024：屍骸濾鏡外觀 v2 過，定做基準（HYPOTHESIS）；變體延後到真貌變體之後；返主幹 R05／R06。
+- 2026-12-01 順讀 1–11（`DEMO_READTHROUGH_1to11_2026-12-01.md`）：作者揀第 9 魔力剩少少嚟唔切；第 5→6 幾日返學＋貓跟去學校（補第 14 個 beat 鋪墊）；第 3 大屏幕直播係操剪影（偏離 CDL-134 已登記）；相遇照而家。F-FB-42。
+- [x] 2026-12-01 T-024：R05 過（內部參考，唔再加輪）；R06 半過——作者指出魔法主要係具現化物件＋要舞台感（01 L607、06 L311 證實）→ R06b prompt。
+- [x] 2026-12-01 T-024：R06b 結構過，作者要可愛夢幻冇水晶感；06 L311 支持（結晶係隱藏真相）→ R06c prompt。
+- [x] 2026-12-01 T-024：R06c 過（施法基準）；出 R07 精簡版身體侵蝕模板（修補／光環→齒輪／服裝變異）。
+- 2026-12-01 Demo T-001：推新第 12 個 beat（後巷反彈、晴香自己袋糖唔夠、分糖畀操、美夜子提議今晚去學校）。產出 `BEAT12_REBOUND_NO_SHOTS_SCHOOL_PLAN_WALKTHROUGH_2026-12-01.md`、QUESTION_MATRIX DEMO3-B12。TRACE：story-work-flow＋story-room｜FULL 28 行｜07_entities L563–564、CDL-141/089/055/060、haruka L297、F-FB-38–42｜盲審 無｜2026-12-01
+- [x] 作者揀第 12 個 beat（2026-12-01）：自己袋糖、分半粒、今晚；偷入原因＝怕大人發現晴香會倒低。F-FB-43。
+- [x] 2026-12-01 T-024：R07 v1 光環齒輪／服裝黑鐵板＝舊設定（作者指出；06 L292–303 證實）→ R07b；06 舊殘留記 Audit 待同步。
+- [x] 2026-12-01 T-024：作者唔要帝國心匣金屬 → R07b 帝國版改量產合成瓷＋膠布填縫（HYPOTHESIS）；06 L831 記 DOCUMENT_SYNC。
+- [x] 2026-12-01 T-024：撤回 AI 自創帝國心匣膠布版（冇出處）；查證帝國焊接心匣屬 CDL-400 已刪除機制 → R07b 第 1 行改為 CDL-412「歌德不可退可變質（金線）」。
+- [x] 2026-12-01 T-024：R07b 過，主幹四張（物料、施法、侵蝕、濾鏡外觀）完成；出 R09 六變體真貌（保留人形）。
+
+## 2026-12-01 — 宏觀查：魔法少女點解要怕俾人認出（T-025）
+- [x] story-holistic-supervisor（CONNECTED）＋story-work-flow 歸位；TASK_BOARD 開 T-025
+- [x] 結論：世界層冇身份保密規則（光幕已模糊樣貌）；真秘密只有晴香偶像雙重身份（CDL-168→E-09）同操家族隱瞞；demo 作者今日已揀「怕大人知晴香會倒低」
+- [x] 殘留矛盾：DEMO_BEAT_LIST 美夜子擋鏡頭理由「帝國嘅眼」同光幕＋帝國做莊撞；記入 `story_kb/threads/identity_secrecy.md`
+- [ ] 等作者揀美夜子擋鏡頭真正動機
+- [x] 作者揀：美夜子擋鏡頭＝兩樣都係（F-FB-44）；DEMO_BEAT_LIST 第 4 beat 理由已改；T-025 完成
+- [x] 2026-12-01 T-024：R09 六變體真貌 v1 收圖；作者要更多歌德建築變化＋扭曲不安 → R09b（每隻專屬建築語彙＋比例錯／關節反向／臉平靜身體扭曲）。
+- [x] 2026-12-01 T-024：R09b 六變體真貌過（基準，待單隻稿分臉）；出 R10 六變體濾鏡外觀（建築→舞台佈景道具）。
+- 2026-12-01 作者追問四個「點解」（貓等晴香、連結無啦啦、操點解最後一刻到、操有經驗點解慢）→ 全揀建議（F-FB-44）；F-FB-41「操睇直播趕嚟」被取代為「大屍骸本係操獵物被晴香光引走」。改 BEAT6／7／9、DEMO_BEAT_LIST、順讀檔。教訓：理由要由人物出，唔可以係「為下一個 beat 鋪墊」。
+- 2026-12-01 Demo T-001：推新第 13 個 beat（夜晚潛入學校）。產出 `BEAT13_NIGHT_SCHOOL_INFILTRATION_WALKTHROUGH_2026-12-01.md`、QUESTION_MATRIX DEMO3-B13。TRACE：story-work-flow＋story-room｜FULL 28 行｜CDL-141/064/089、misao L46/L290/L323｜盲審 無｜2026-12-01
+- [x] 作者揀第 13 個 beat（2026-12-01）：目的＝冇力量時點做；操絲線用唔到、貓知鎖匙；避鏡頭；保安肚咕嚕笑；出唔到去入課室。F-FB-45／46。
+- [x] 2026-12-01 T-024：R10 六變體濾鏡外觀過（基準）；出 R11 雜兵 vs 精英真貌。兒童屍骸（小光廢鐵設定撞唔要金屬）押後並記 Backlog。
+- [x] 2026-12-01 T-024：作者確認小光廢鐵／生鏽金屬係舊設定 → R12 兒童屍骸（小光）真貌＋濾鏡版 prompt；canon 舊字眼記 Audit 待同步。
+
+## 2026-12-01 — Demo 第 14 個 beat 逐 beat 講解（T-001）
+- [x] 對賬：第 12、13 個 beat 講解檔已完成、清單已更新
+- [x] `BEAT14_CLASSROOM_BASE_WALKTHROUGH_2026-12-01.md`：開場位置、推導、搵缺口 16 項、接駁、知情、四拍、三關卡、28 行、比較
+- [x] 缺口：甜品嚟源冇講 → 候選「操私人甜品」（建議）／「醫療室餅乾」；燈塔問題由鎖匙一句引出（AI 暫定）
+- [x] QUESTION_MATRIX 加 M-DEMO-BEAT14-SWEETS
+- [ ] 等作者揀甜品嚟源；之後更新 DEMO_BEAT_LIST 第 14 行，再做第 15 個 beat
+- [x] 作者揀甜品＝操自己帶嚟（F-FB-45）；DEMO_BEAT_LIST 第 14 行、講解檔、矩陣已更新；下一步第 15 個 beat
+- [x] 2026-12-01 T-024：R12 小光屍骸第一版收圖（作者評：普通、冇不安感、屍化低）；真貌 SUPERSEDED、濾鏡半邊保留；出 R12b（七成石化、胸口刺籠、書包變龕、波板糖變玫瑰窗、頭側九十度平靜笑、腳變刺根）。HYPOTHESIS。
+
+## 2026-12-02 — 創作傾偈：操×無名男孩歌詞、美夜子×晴香感情尺度
+- 作者用歌詞形容操對無名男孩：記 F-FB-46（遺憾慢慢滲出；體諒佢嘅人已死）。
+- 作者揀美夜子×晴香＝晴香單方面朦朧情愫（F-FB-47）；未決問題開 `story_kb/threads/miyako_haruka_bond.md`（美夜子知唔知血緣有矛盾，AI 暫讀本能知腦未知）。
+- kb check：97 atoms，0 problems。Demo 第 15 個 beat 未開始（被打斷，冇改檔）。
+- 2026-12-02 續：情緒機制惡意玩法候選開 `story_kb/threads/emotion_mechanic_cruelty.md`；作者鍾意候選 1、3（F-FB-49），揀操生前疑心、死後殘響證實（F-FB-50）。撞位已記：操 Day 13 死早過創世揭露；改變現實不能復活死者。kb check 100 atoms 0 problems。
+
+- 2026-12-02 重掃第 12–13 個 beat（作者揀）：搵到 4 個缺口——操缺糖撐唔住（富家＋第 14 個 beat 自帶甜品）、鎖匙／葡萄糖冇先埋、晴香日→夜屋企、開心→光對賬；作者全揀建議（F-FB-51）。已改 BEAT12／BEAT13 檔、DEMO_BEAT_LIST 第 6、12、13 行、順讀稿補袋糖。TRACE：story-room Beat Walkthrough（開場位置＋冇後面 beat 測試）｜TARGETED｜核對 misao L21–24／L259、haruka L25／L79、F-FB-40｜盲審 無。備註：F-FB-44／45 各有重複編號（已存在，未改，避免斷引用）。
+
+- 2026-12-02 第 6–13 個 beat 整段節奏檢查（TARGETED：節奏、玩家能動性、功能重複｜核對 DEMO_BEAT_LIST 第 5–13 行）：作者揀第 8、9 照舊、第 12 寫短（F-FB-52）。下一步仍＝第 14 個 beat。
+
+- 2026-12-02 第 14 個 beat 重做（TARGETED｜核對 CDL-089／141、CDL-064、07_entities 針限制、misao 持有者）：作者揀燈塔由鎖匙引出＋操點破、口服葡萄糖、美夜子望窗外（F-FB-53）；作者補第一次變身要長（F-FB-54，已寫入第 4 個 beat 檔同清單）。BEAT14 檔重用 2026-12-01 版，加作者揀 note。
+
+- 2026-12-02 重掃第 14 個 beat（冇後面 beat 測試＋前後對賬｜核對 CDL-089／363、F-FB-40／51）：作者揀「操問、美夜子答未變身光弱」＋補操長期變身所以唔知（F-FB-55）、基地照留；貓唔食甜品小修。開放：操今晚自己光點算（REVALIDATE）。
+
+- 2026-12-02 第 15 個 beat 完成（TARGETED→FULL 28 行｜核對 misao L290／323／97、CDL-125／055、QQ-227）：作者揀純粹想留低、貓爪入相、影相後跌牙只有貓見、第 14 個 beat 先埋牙痛（F-FB-56）。新檔 `BEAT15_GROUP_PHOTO_TOOTH_WALKTHROUGH_2026-12-02.md`。Demo 15 個 beat 全部有逐 beat 檔；未做盲審。
+
+- 2026-12-02 順讀稿補到第 15 個 beat：新檔 `DEMO_READTHROUGH_1to15_2026-12-02.md`（取代 1to11 版，內容照清單＋各 beat 檔，無新設計）。待作者冷讀。
+- 2026-12-02 作者問 demo 開頭城中魔法少女數量／公眾同操反應／市民面對屍骸：答＝現役操＋紫音、過去美夜子＋凜、市民當直播睇有人逃有人拍（F-FB-57）。未落清單第 3、4、6、7 個 beat；待處理。
+- 2026-12-02 F-FB-57 落清單第 3、4、6、7 個 beat（紫音存在、操係第一唔係唯一、市民有人逃有人拍）。只改清單文字；beat 檔未改，順讀稿未同步；公眾知唔知舊天使（美夜子／凜）仍未定，唔寫入。
+- 2026-12-02 作者揀：市民知舊天使（美夜子／凜）但唔知貓係美夜子（F-FB-58）。作者選「做獨立盲審方案」；方案已提出，未派 agent，等批人數。
+- 2026-12-02 三個獨立盲審（A 冷讀 24／B 設定對賬 14／C 漏洞搜尋 13）完成，整合見 `demo_pilot/blind_audit_2026-12-02/AUDIT_INTEGRATION.md`。核實 CDL-063／065／397：第 3 個 beat「人氣第一、觀眾轉晒去佢」同設定撞。待作者決定操觀眾位同第 14 個 beat 燈塔講法；其餘小修待做。
+- 2026-12-02 盲審後作者揀（F-FB-59）：第 3 個 beat 取消人氣第一，睇表演唔認識人；第 14 個 beat 操講「遲早」。已改清單同順讀稿；beat 檔第 3、14 個未改；偏離登記（牙提前、操長期變身、必來削弱、操有觀眾）未補；針／糖對賬、夜潛起因、玩家被動未處理。
+- 2026-12-02 第 14 個 beat 過載：作者揀搬走兩件（F-FB-60）。已改清單第 13、14 行、順讀稿、BEAT13／14 檔 note；操避鏡頭改「怕樣被錄低」係 AI 順手配合，待作者過目。
+- 2026-12-02 盲審小修完成：偏離登記補（CDL-063／065／397、舊天使、CDL-089 削弱、牙提前、針糖帳、貓冇手）；針／糖對賬（第 13 個 beat 攞口服＋注射用，第 14 個 beat 口服）；miyako L57 出處標推斷。夜潛起因、玩家被動仍待傾。
+- 2026-12-02 夜潛起因：作者揀「操唔想管家知」，管家只打電話（F-FB-61）。已改清單第 12 行、順讀稿、BEAT12 檔 note。玩家被動待傾。
+- 2026-12-02 作者補：管家知操係魔法少女但唔想佢以魔法少女身份活動（F-FB-61 note 已更新；「成人」暫讀「成日／整個人」）。
+- 2026-12-02 玩家被動：作者揀留到 Sequence 層（F-FB-62）。盲審整合項目 beat 層全部處理或登記；第 12 個 beat 夜潛起因、第 14 個 beat 過載、操觀眾位、燈塔講法已改。Beat 層待作者批核。
+- 2026-12-02 定向複核第 3、12、13、14 個 beat（`blind_audit_2026-12-02/RECHECK_B3_12_13_14.md`）：搵到 2 個小缺口已修（晴香點知管家買得到針→操自己講；操帶甜品去夜潛→戰後獨食習慣）。非獨立盲審。
+- 2026-12-02 作者批 Beat 層暫定版（F-FB-63），開始做 Sequence 層。舊 `DEMO_SEQUENCE_MAP.md`（四人版 2026-10-27）已過時，需新做三人版。
+- 2026-12-02 Sequence 層：作者揀四場；新檔 `DEMO_SEQUENCE_MAP_3P_2026-12-02.md`（TARGETED 7 角度，INCOMPLETE_SCAN）；LAYER_MANIFEST 登記，舊四人版標 SUPERSEDED。待作者揀場四玩家操作、場三要唔要分兩場。
+- 2026-12-02 作者揀「玩法唔討論，cont.」；場三分唔分場先用日常講法解釋，AI 暫定保留一場。Sequence 層仍 INCOMPLETE_SCAN。
+- 2026-12-02 Sequence 層 FULL 28 角度由 AI 自己補掃（唔派 agent），寫入 `DEMO_SEQUENCE_MAP_3P_2026-12-02.md` 4B：27 項有分析、玩法作者留後；冇新偏離。獨立盲審仍無，標 INCOMPLETE_SCAN（缺盲審）。待作者揀：派 1 個盲審／免盲審暫定批／直接落 Scene 層。
+- 2026-12-02 Sequence 層獨立冷讀盲審（1 agent）24 條：嚴重 2（第 6 個 beat 被切開、場四收埋倒低冇來源）／中 9／輕 13；已整合修正入分場稿第 6 節；針帳斷（第 7 個 beat）未解，待 Beat 層覆核。
+- 2026-12-02 作者批 Sequence 層暫定版（F-FB-64）。開始 Scene 層：新檔 `demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S1_2026-12-02.md`（場一，3 個場景，TARGETED，INCOMPLETE_SCAN，未盲審）。
+- [x] 2026-12-01 T-024：R12b 小光屍骸第二版收圖，評為基準（HYPOTHESIS）；個別稿待修：腿過長、刺似荊棘、衣似喪屍、笑偏瘋。出 R13 心匣兩種（自然金繼 vs 強制暴力損傷，無金屬；強制版修補物料冇設定，唔發明）。
+- [x] 2026-12-01 T-024：R13 心匣兩種收圖，作者評無意義；AI 自評同意（道具目錄式、冇鑰匙冇胸口冇人、同易撞物料對照同類錯）→ 擱置，心匣歸角色稿；出 R14 晴香四幕侵蝕（第一次將基準套落真角色）。

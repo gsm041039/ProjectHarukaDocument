@@ -9,6 +9,9 @@
 
 | 檔案 | 層 | 父層（逗號分隔） | 現行 |
 |---|---|---|---|
+| `canon/_working/ART_DEVELOPMENT_DEPENDENCY_AUDIT.md` | other | `canon/_working/BETA_VISUAL_LANGUAGE_REGISTER.md` | CURRENT |
+| `canon/_working/ART_CONTENT_BACKLOG.md` | other | `canon/_working/ART_DEVELOPMENT_DEPENDENCY_AUDIT.md` | CURRENT |
+| `canon/_working/ART_GENERATION_QUEUE.md` | other | `canon/_working/ART_CONTENT_BACKLOG.md` | CURRENT |
 | `canon/05_story_outline_canon.md` | baseline | — | CURRENT |
 | `canon/_working/story_construction/FULL_STORY_ROUGH_OUTLINE_V2.md` | baseline | `canon/05_story_outline_canon.md` | CURRENT |
 | `canon/_working/story_construction/HOLISTIC_PROBLEM_GAP_SWEEP_2026-11-14.md` | baseline | `canon/05_story_outline_canon.md` | REFERENCE |
@@ -47,3 +50,7 @@
 | `canon/_working/story_construction/UNDERGROUND_PERIOD_EVENT_RELATION_TABLE_DRAFT.md` | other | `canon/_working/story_construction/ACT_II_OUTLINE.md` | CURRENT |
 | `canon/_working/story_construction/HARUKA_MIYAKO_RAWNESS_DRAFT.md` | other | `canon/_working/story_construction/ACT_II_OUTLINE.md` | CURRENT |
 | `canon/_working/story_construction/MISAO_SELF_MONITORING_PSYCHOLOGY_DRAFT.md` | other | `canon/03_characters/ayakomoji_misao.md` | CURRENT |
+| `canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | beat | `canon/_working/story_construction/ACT_I_OUTLINE.md` | CURRENT |
+| `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP_3P_2026-12-02.md` | sequence | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | CURRENT |
+| `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S1_2026-12-02.md` | scene | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP_3P_2026-12-02.md` | CURRENT |
+| `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP.md` | sequence | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_AUDIENCE_EXPERIENCE.md` | SUPERSEDED |

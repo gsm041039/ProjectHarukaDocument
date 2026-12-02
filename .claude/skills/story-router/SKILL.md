@@ -79,6 +79,7 @@ Use when the user wants a whole Act / Sequence developed, restructured or "broke
 - 發展／重構呢一幕、呢段點行會更好
 - 有冇更好嘅安排、可唔可以挑戰大綱
 - 幫我 break 呢段故事、出兩條故事路線
+- 想一段戲有人味／生活感／日常氣氛、加角色相處細節（→ story-breaking「生活質感」）
 
 Call chain:
 `context-manager → source-recovery-gate (as needed) → story-breaking → story-co-design-discussion for author decisions`

@@ -288,3 +288,133 @@ Source check：repo 正式 canon 有「唯識宇宙」，但未見正式建立�
 - 梵文／悉曇等 sacred script：唔做普通日常 decoration；完整／高密度主要留高強度底層 reality reveal，同源語法可延伸去魔法少女／奇蹟／封印／界面。
 - 尼特羅百式觀音 reference：作者最重視 **星空背景下，人體／力量與宇宙對齊的超越尺度感**，唔要求千手。
 - 作者明確要求：此 branch 討論完要**返回原本 visual pipeline**，唔畀新 reference 軸劫持 P03B 進度。
+
+---
+
+## 12. 2026-11-29 — 進入實際生圖階段：美術製作輪 01（T-024）
+
+作者要求由討論轉去實際生圖，AI 擔任 Art Director，每輪一張、按上下級依賴揀圖。
+
+### 製作輪 01：Beta 日區一般街道 baseline key ｜ 狀態：`PROMPT_ISSUED`（未生成；候選圖未經作者確認唔當正式設計）
+- **要解嘅視覺問題**：帝國包裝層（紫色透光玻璃、白金流線、太陽徽）點樣蓋喺香港宿主骨架（唐樓／騎樓／石屎）上面，同時有中濃度願望覆層＋1–2 件仿生基建。
+- **點解排第一**：現有 `Environment/DayDistrict/ConceptArt_DayDistrict_Street_1.png`、`ConceptArt_DayDistrict_School_1.png`（2026-06）係純歐陸帝國街，早過 CDL-413（2026-09-27「Beta 第一眼偏香港」）；夜區街 `ConceptArt_NightDistrict_Street_1.png` 已有香港宿主＋金魚燈＋黑鐵。日區（晴香日常、demo 巡街／首秀／大戰）冇一張符合現行設定嘅上級圖。06_visual_bible「遮蔽失效」要求兩態輪廓一致、只換材質 → 宿主輪廓要先存在。
+- **繼承**：CDL-413 §2–4（香港宿主＋願望覆層＋仿生 default non-conscious）、§日區居民（低飽和、僵硬優雅、主觀幸福 CDL-366）、光幕／維多利亞之淚＝人造太陽（glossary L133–135、L858–861）、現有日區街圖嘅帝國材質同 anime 畫風。
+- **刻意唔放**：歌德黑鐵（恐懼側，日區遮蔽中唔應見）、金魚燈（願望 motif，規則先行 motif 後行）、魔法少女、屍骸、緋潮。
+- **支援下游**：demo 街景（巡街、直播首秀、大戰）、同機位遮蔽失效版、緋潮天空、屍骸喺街上嘅比例、直播／濾鏡終端擺位、學校（高願望覆層變體）。
+- **Reference**：`DayDistrict/ConceptArt_DayDistrict_Street_1.png`（畫風＋帝國材質）、`NightDistrict/ConceptArt_NightDistrict_Street_1.png`（香港宿主詞彙，唔要黑鐵金魚）、`NightDistrict/ConceptArt_Props_Eave_*.jpg`、`ConceptArt_Props_AirConditioner.jpg`（宿主細節）、`Environment/6edf58de-….png`（城市佈局：日側）。
+- **評估準則（作者生成後對）**：①遮咗紫玻璃白金之後，剩低嘅輪廓係咪一眼香港；②帝國包裝係「後加上去」定「原本就係」（要前者）；③仿生物件係咪怪但居民當正常、冇搶戲；④居民係咪平靜、低飽和、制服化；⑤畫風同現有日區圖接唔接得上。
+- **發現矛盾（未處理）**：`demo_pilot/PRODUCTION_GAP_AUDIT.md` A-1 寫「Act I 係 Alpha 亮色，Beta 環境語言不套用」；但 01_world_rules L142 維多利亞之淚／光幕只存在於 Beta，demo 有直播＝Beta。疑似缺口表誤寫，待作者確認。
+
+### 製作輪 02：星空流體三態材質研究 ｜ 狀態：`PROMPT_ISSUED`（2026-11-29）
+- 作者要求做完整美術依賴審計，結果見 `ART_DEVELOPMENT_DEPENDENCY_AUDIT.md`。審計發現「星空流體＋情緒物質」係牽連最多嘅上級節點（魔法、屍骸、侵蝕、集體潛意識、緋潮、淚都由佢畫），文字已足夠（06_visual_bible L758–781、L885–899），但冇探索圖。建議排喺製作輪 01（日區街道）之前；兩條獨立，01 prompt 仍然有效。
+- 要解嘅視覺問題：三態喺 cel-shaded 動畫入面點樣畫得出、分得開；虛無態點樣硬化成黑鐵（連接歌德侵蝕）；裂縫後面嘅星空點樣讀成「深度」而唔係貼圖。
+- 評估準則：①三態一眼分得開（發光／吸光重力／無自發光深藍紫）；②賽璐璐可執行（色塊＋形狀化高光，唔靠寫實渲染）；③暗態黑刺同腐化設定圖嘅刺一致；④虛無態→黑鐵花過渡似「生長」唔似「建築裝飾」；⑤冇任何像素 glitch、色差、掃描線。
+
+### 審計第二版＋製作輪 03（2026-11-29）
+- 作者要求按業界方法（敘事流程圖、共通超自然語言、明信片圖、共同基礎、文件依賴）重做審計；`ART_DEVELOPMENT_DEPENDENCY_AUDIT.md` 升第二版：加根 C（情緒資源 → 帝國工業器物 vs 夜區民間器物）、根 D（介面語言）、靈樹、明信片計劃、現有圖實際解決咩、暫定預設（畫風、Beta、屍骸以 07_entities 為準）。
+- 更正：美夜子貓形態已有正式設定圖（`Characters/Miyako/ConceptArt_Miyako_Cat.png`），之前話冇係錯；晴香魔法少女圖寫「莉莉亞 2024」、冇光環，待確認。
+- 第一批（三條根並行）：01 日區街道、02 星空流體三態、03 兩種器物文化對照。
+- 製作輪 03 要解：同一種資源（情緒結晶／流體）喺帝國手上同夜區手上點樣變成兩套完全唔同嘅器物語言；評估準則：①唔睇標籤都分得出邊件屬邊邊；②帝國器物見到「抽取、量化、封存」；③夜區器物見到「廢物再用、手作、迷信同實用混埋」；④兩邊用同一種結晶，但處理方法唔同；⑤器物尺度同用法睇得明。
+
+### 製作輪 02 prompt 第二版（2026-11-29）
+- 按 Backlog 收窄：只解 A1（三態外觀）＋少量流體自身轉態；第一版入面「牆身滲出」「黑鐵生長」「唐樓向內湮滅」分別屬 B1／D1，移走，避免一張研究圖解三個問題。第一版作廢（SUPERSEDED），未生成過。
+- 研究結果一律標 HYPOTHESIS，作者確認先升 AUTHOR_CONFIRMED。
+
+
+## 13. 2026-11-30 — 研究交接包整合＋製作輪 01 第二版（T-024）
+- 作者交研究交接包（Word 交接 v2＋30 張舊研究圖）。30 張逐張實際睇過；收錄入 `art/ConceptArt/VisDev_Research_2026-09/`（保留原名）。整合結果寫入 `ART_DEVELOPMENT_DEPENDENCY_AUDIT.md` §11，圖文版 `ProjectHaruka_Visual_Development_Book.docx`。
+- 主要發現：舊研究全部喺課室入面；非現世物理已有第一級灰模；空間／燈光第一輪完成；雙重過曝試過三版；靈樹有 6 張灰模走位；日區有一張屋邨骨架＋帝國簷篷；「萬眾注目」圖＝人群注意力共鳴研究；G02「地磚見星空」同作者確認嘅揭示次序衝突（作早期稿處理）；交接文件講嘅「冷黑、少量腥紅」底層配色本地冇紀錄（待確認）。
+- 第一優先由星空流體改為日區街道：可以繼承最多舊成果、解鎖最多下級；星空流體 prompt 仍有效並行。製作輪 01 第一版 SUPERSEDED（未生成）。
+- 製作輪 01 第二版 prompt（`PROMPT_ISSUED`，結果標 HYPOTHESIS）：
+
+```
+Anime TV series background art, establishing shot, clean line art with flat cel-shaded color, 16:9, eye-level street view, bright clear daytime.
+
+SUBJECT: the "Sun District" of a city whose bones are 1980s-1990s Hong Kong. The Hong Kong skeleton must be the first thing you read: dense 6-20 storey tenements with arcaded shophouse ground floors, hanging traditional-Chinese shop signs, window grilles, air-conditioner units, laundry poles, a tall public-housing estate slab block, an overhead pedestrian footbridge, tram tracks in the road.
+
+IMPERIAL WRAPPER, ADDED LATER: translucent violet glass canopies and awnings bolted onto the old facades, white-and-gold streamlined trim strips, sun-emblem banners, crystal teardrop street lamps. It must look applied on top of the old buildings, not original architecture; old concrete, tiles and signage still visible around and through the glass.
+
+ONE ODDITY THAT RESIDENTS TREAT AS NORMAL: halfway up the public-housing tower (around the 15th floor) there is a lively shopping-arcade level with shop fronts and a tram stop, reached directly by the footbridge from the street. People use it casually.
+
+QUASI-ORGANIC INFRASTRUCTURE (background only, 1-2 items, gentle, never monstrous): a tram whose doors open slowly like eyelids and whose body rises and falls with a faint breathing rhythm; a bus shelter held up by soft rib-like supports. No eyes, no faces, no mouths, no tentacles.
+
+RESIDENTS: calm, orderly, low-saturation uniform-like clothing, small polite smiles, nobody looking at the camera.
+
+LIGHT AND MOOD: very far away in the sky, a gigantic crystal (the "Victoria's Tear") glows like an artificial sun. Light is slightly too even and pleasant. A gentle "idealized anime-Japan" tidiness: streets a little too clean, plants neatly trimmed, but it is unmistakably still Hong Kong.
+
+AVOID: goldfish lamps, gothic black iron, thorns, starfield, cosmic cracks, magical girls, monsters, a purely European city, cyberpunk neon, rain, night, glitch effects, chromatic aberration, text artifacts, watermark.
+```
+Negative：`goldfish, gothic iron, thorns, starfield, magical girl, monster, pure european architecture, cyberpunk, neon night, rain, glitch, chromatic aberration, scanlines, text artifacts, watermark, photoreal`
+- 評估準則：①遮住紫玻璃白金後輪廓一眼香港；②包裝似後加；③屋邨中層商場層居民當正常；④準有機設施溫和、冇眼冇臉；⑤居民平靜低飽和；⑥光線略過分舒服但未變主題樂園；⑦冇金魚、黑鐵、星空、霓虹、雨、故障效果。
+
+---
+
+## 14. 作者改優先：先做魔法底層（2026-11-30）
+
+作者：「可唔可以唔做街道？我想做更底層例如魔法效果、情緒設定」。§13 嘅日區街道（製作輪 01 第二版）暫緩，prompt 保留未生成。第一優先＝同輪生成：
+- 製作輪 02：星空流體三態（第二版 prompt，見審計 §11／DOCX Part E）
+- 製作輪 04：五種情緒物質（下面）
+
+依據：`06_visual_bible.md` 星空流體表（L758–781，「獨立於五種情緒物質之外，是承載情緒物質的底層畫布」）、情緒物質特性表（L885–899）、VFX 禁令（L748–756：唔准像素方塊、RGB 色差、掃描線）。同輪原因：物質形態唔依賴流體外觀；同輪先比較到「絕望」同流體暗態／虛無態會唔會撞色。複合物質（L899）同「物質疊喺流體上」留待兩張評完。
+
+### 製作輪 04 prompt（五種情緒物質）
+```
+Anime production FX settei sheet, clean line art with flat cel-shaded color and graphic highlight shapes, light neutral grey paper background, minimal small labels.
+
+SUBJECT: five "emotion substances" - the visible matter that emotions turn into in this world. Five columns, identical lighting and scale, a small simple hand silhouette for scale in each column. Study ONLY the substances: no environment, no characters.
+
+1 HOPE: tiny bubble-like and feather-like particles, almost weightless, semi-transparent and self-luminous; light passing through them splits into small rainbow refractions. Gold fading to pearl white. Drifts upward, slowly rotating, spreads outward when touched.
+2 DESPAIR: heavy tar-like droplets with very high surface tension; light-absorbing, nearby light visibly bends and is sucked into it. Deep purple-black with deep-blue edges. Sinks, pools, the contact patch keeps spreading and clinging.
+3 ANGER: sharp, dry, very hard crystal shards with glass-sharp edges; strongly reflective, flashing orange-red under strong light. Deep orange to flame red to scorched black. Spins fast, bursts into more shards on impact.
+4 SADNESS: fine thread-like mist, like a veil woven from extremely thin spider silk; soft, semi-transparent blue-grey with a faint moonlight glow. Ice blue to grey-white to clear. Drifts slowly with the wind; where it accumulates it forms a crystalline moss.
+5 FEAR: shapeless, almost transparent liquid that hugs the ground; only a very faint cold grey-blue edge; abnormal refraction slightly warps whatever is behind it. Flows fast along the floor, gathers in cracks and shadows, evaporates where light touches it.
+
+Each column shows: (a) at rest, (b) in motion, (c) close-up of surface and edge.
+
+BOTTOM ROW: the five substances side by side as solid black silhouettes only, to test that they are distinguishable by shape alone.
+
+RENDERING: executable in TV anime cel shading - flat color blocks, crisp shadow shapes, shaped highlights, restrained glow. Must read clearly at small size during combat. Clarity over beauty.
+
+AVOID: starfield or galaxy texture inside any substance, characters, buildings, gothic thorns, jewelry or gemstone look, pixel glitch, chromatic aberration, RGB split, scanlines, datamosh, photoreal simulation, blood, gore, watermark.
+```
+Negative：`starfield, galaxy, character, building, gothic thorns, jewelry, gemstone, pixel glitch, chromatic aberration, rgb split, scanlines, datamosh, photoreal, blood, gore, watermark, text artifacts`
+
+評估準則：①剪影行淨睇形狀分得出五種；②淨睇顏色分得出；③絕望同流體暗態／虛無態唔撞（同輪對照）；④恐懼「幾乎透明」但仍然睇得到；⑤憤怒碎片唔似寶石、唔似情緒結晶；⑥希望唔係普通閃粉；⑦悲傷絲霧同結晶苔層次清楚；⑧冇禁用特效。結果標待驗證假設。
+
+### 14.1 第一輪結果評估（2026-11-30，HYPOTHESIS，未經作者確認）
+圖：`art/ConceptArt/VFX/MagicMaterials_2026-11-30/R02_星空流體三態_v1.png`、`R04_五種情緒物質_v1.png`
+
+| 準則 | 結果 | 備註 |
+|---|---|---|
+| 剪影分五種 | 大致過 | 絕望（圓頂一灘）同恐懼（扁長一灘）剪影接近 |
+| 顏色分五種 | 過 | 悲傷同恐懼都係淡灰藍，靠形狀分 |
+| 絕望 vs 流體 | **撞** | 絕望＝有光澤藍紫液；虛無態＝有光澤藍紫液＋星點。暗態（啞黑＋尖刺）就分得開 |
+| 絕望「吸光」 | 唔過 | 畫成高光反射，同設定「吸光、扭曲光線」相反 |
+| 恐懼透明＋折射 | 唔過 | 畫成水銀／液態金屬；只有近接格有少少背景模糊 |
+| 憤怒唔似寶石／結晶 | 唔過，但係文字問題 | 設定本身寫「尖銳晶體碎片」，同情緒結晶、心之器破體結晶用同一種語言 → 要作者分 |
+| 希望唔係普通閃粉 | 過（偏肥皂泡） | |
+| 悲傷絲霧＋結晶苔 | 過 | 苔似霜花，好讀 |
+| 流體光態 | 過 | 金色蜜糖＋星點，賽璐璐做得到 |
+| 流體暗態 | 過 | 啞黑、垂墜、邊緣尖刺，對正設定 |
+| 虛無態「入面有深度」 | 半過 | 星點似印喺表面；斷面格有少少深度感 |
+| 轉態序列 | 過 | 光→暗中段變啞啡（似污泥）；可以當「失光」設計保留 |
+| 禁用特效 | 過 | |
+
+保留：流體光態、暗態、轉態序列；希望、悲傷；憤怒形狀（待文字分清）。重做：絕望（啞光吸光）、恐懼（透明折射）、虛無態（深度）。
+
+### 14.2 AI 暫定決定（作者授權「你可以幫我決定」，2026-11-30；PROVISIONAL_DEFAULT，作者可推翻）
+| 問題 | 暫定 | 依據 | 推翻條件 |
+|---|---|---|---|
+| 憤怒碎片 vs 情緒結晶 | 用壽命分：憤怒碎片＝不透明、邊緣焦黑、撞擊爆裂、約一秒後散成焦黑薄片；情緒結晶＝半透明、內部有光、留喺地上 | `02_glossary.md` L233–235：結晶＝施法時超飽和能量「固化」嘅析出物（穩定態、留低）；物質表憤怒＝「接觸後爆裂」 | 作者想憤怒留痕 |
+| 絕望 vs 虛無態 | 絕望＝完全啞光、吸光（周圍變暗光暈）、圓珠；虛無態＝玻璃表面一條反光＋表面以下有深井式星點 | 物質表「吸光；周圍光線被扭曲吸入」；流體表「虛無態無自發光」 | — |
+| 恐懼 | 只靠效果畫：背後扭曲＋冷灰藍邊線；長幼觸鬚形剪影 | 物質表「幾乎透明，折射率異常」 | — |
+| 光→暗中段啞啡 | 保留做「失光」中間態 | 第一輪圖 | 作者覺得髒 |
+| 吸光家族 | 絕望、暗態尖刺、歌德尖刺同屬「吸光」語言（06 L431 尖刺亦「吸光」），刻意一致 | 06 L431 | — |
+
+### 14.3 打通美術流程嘅主幹圖（取代按角色做招式）
+作者：「唔要做角色招式特效呢個 level，要一做就打通整個 art flow 嘅圖。」主幹：
+1. 物料庫（流體三態＋五種物質）— 第一輪大致過；易撞三樣對照圖修正中
+2. **一次施法嘅完整過程**（情緒→心之器→光態流體→招式→結晶殘留→代價裂紋→過載失光→尖刺）— 連 A1／A3／A5／A6／D／E。用無特徵人偶。**本輪同 1 修正並行**（只用已過關物料，唔用絕望／恐懼）
+3. **身體侵蝕模板**（無特徵人偶：裂紋→金繼 vs 焊接分支→尖刺→黑鐵外殼）— 繼承 2；解鎖所有角色侵蝕、屍骸、服裝失控
+4. **世界強度階梯**（同一個舊研究課室機位：日常→願望覆層→空間唔對→非現世滲漏，星空最後先出）— 需要 1 嘅虛無態；解鎖 B／C／H 線同所有環境
+5. 之後街道、角色招式、場景全部係套用（應用層），唔再係基礎研究

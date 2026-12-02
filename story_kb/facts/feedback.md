@@ -153,3 +153,660 @@ revisable: open
 src: chat 作者回答 2026-11-26
 text:
 > 第四幕嘅主要問題你一直想係邊個？＝兩樣夾埋，我沒特別偏向
+
+## F-FB-13 作者意圖：Demo 係展示用——簡單戰鬥、主要角色登場、少少世界觀、本作魔法少女特別之處、多甜少少不安
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者回答 2026-11-27
+text:
+> 成個 demo 嘅主線係咪「晴香由驚行到有個屬於自己嘅地方」？＝主線係想show簡單戰鬥, 主要角色登場,少少世界觀,帶出我地作品既魔法少女既特別地方, 多甜,但係有少少不安位置
+
+## F-FB-14 作者決定：Demo 去返紫音（三人版）
+kind: direction
+about: 紫音
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（推翻 2026-10-11 加返紫音；尚未登記為決定）
+revisable: open
+src: chat 作者回答 2026-11-27
+text:
+> 紫音仲喺唔喺 demo 入面？＝去返紫音
+
+## F-FB-15 作者意圖：Demo 要帶出嘅本作魔法少女特別之處＝用魔法要用身體還、力量由情緒同痛苦嚟、舞台等美術主題
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者回答 2026-11-27
+text:
+> Demo 要帶出嘅「我哋魔法少女特別嘅地方」係邊幾樣？＝用魔法要用身體還, 力量係由情緒同痛苦嚟, 仲有美術例如舞台等美術主題
+
+## F-FB-16 作者澄清：「舞台」係成部作品嘅表達手法，唔係某角色／某場
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者回答 2026-11-27
+text:
+> 「被睇住嘅戰鬥（操嘅舞台）」？＝??咩操既舞台,舞台係講緊整個作品既表達手法
+
+## F-FB-17 作者意圖：舞台讀法大致啱，但最想展示係「表演舞台嘅美」；唔要紫音（作者話講咗好多次，唔好再提紫音做前提）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者回答 2026-11-27
+text:
+> 「舞台 × 傷口」當成整個 demo 嘅講法（由台上到台下），係咪你心目中嘅意思？＝大概係咁,但係最想係表演舞台既美,仲有唔要紫音,講左好多次
+
+## F-FB-18 作者意圖：Demo 舞台之美——玩家先真心覺得靚，後段先見裂
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-27
+text:
+> 舞台嘅美，你想玩家點樣感受？＝先真心覺得靚，後氣先見裂
+
+## F-FB-19 作者意圖：Demo 代價由晴香自己帶出（太想幫人、鍾意被需要，越打越盡）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-27
+text:
+> 代價由晴香自己「太想幫人、鍾意被需要，越打越盡」帶出，啱唔啱？＝啱，由晴香自己帶出
+
+## F-FB-20 作者決定：Demo 用兩場戰——第一次上台（細、純美）＋大戰（先靚後裂）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-27（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-27
+text:
+> 舞台嘅美同裂口，用兩場戰定一場戰承載？＝兩場：細嘅純美＋大嘅裂
+
+## F-FB-21 作者批：Demo 暫定粗層＝五件事（帶驚答應→巡街遇細戰被歡呼→大戰擋操入隊→燒盡倒低去學校→基地操收埋傷）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（暫定粗層；尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28；每件事追蹤見 story_kb/threads/demo_spine.md「七件事追蹤」
+text:
+> 補完推導之後嘅五件粗層事件，可唔可以做 demo 粗層？＝可以，定做暫定粗層
+
+## F-FB-22 作者決定：Demo 第 1 個 beat＝晴香第二日猶豫去唔去天台，最後自己行上去
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> Demo 第 1 個 beat（開場）點樣？＝揀去唔去（第二日猶豫，最後自己行上天台）
+
+## F-FB-23 作者決定：Demo 入面放寬「每次變身都要見代價視覺、禁止純粹美麗」（HC-4f），第一次上台可以完全純美
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（demo 專用偏離；尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 第一次上台要純粹靚，但設定規定每次變身都要見代價，你想點？＝Demo 入面放寬呢條設定
+
+## F-FB-24 作者揀：Demo 天台 beat 採用『美夜子孤獨感留到巡街擋鏡頭先做』＋『晴香問美夜子係咩、美夜子答一隻貓』；唔要注射槍說明對比
+kind: direction
+about: 美夜子
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 天台呢場你要邊幾個建議？＝孤獨感留到巡街,晴香問美夜子係咩
+
+## F-FB-25 作者要求：講 beat 要有前因後果——講清上一步發生咗乜、點解要有呢個 beat、點解係呢件事而唔係第二件
+kind: feedback
+about: 晴香
+time: A1
+status: current
+authority: FB 作者 2026-11-28
+revisable: open
+src: chat 作者 2026-11-28
+text:
+> 我希望你講得清楚啲，因為而家你講出嚟（冇）前因後果，唔知點解就係嗰個beat
+
+## F-FB-26 作者揀：Demo 第 3 個 beat 出街原因＝美夜子帶晴香搵細屍骸試手（撞到直播係計劃之外）
+kind: direction
+about: 美夜子
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 晴香同美夜子點解出街？＝美夜子帶佢搵細屍骸試手
+
+## F-FB-27 作者決定：Demo 唔要首戰後當晚獨處（demo 專用偏離 CDL-123）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（demo 專用偏離；完整版 CDL-123 照舊；尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 第 1 個 beat 點處理首戰後當晚獨處？＝唔要當晚
+
+## F-FB-28 作者揀：Demo 第一場細戰入面晴香打多咗＝第一次打針（明知係 AI 加嘅、設定冇要求）
+kind: direction
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 細戰入面晴香打多咗，點表現？＝細戰第一次打針
+
+## F-FB-29 作者反饋：Demo 細戰同大戰連住太快；AI 應該自己發現 beat 之間嘅節奏問題，唔好等作者提
+kind: author_intent
+about: 晴香
+time: production
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 「?????咁快大戰?」；AI 列三個加喘息做法問作者時：「點解要我提先知中間要加野?」
+
+## F-FB-30 作者質疑：晴香點解會因為直播開心、點解會出 post——AI 有冇原因？
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 2026-11-28
+text:
+> 「'晴香喺屋企睇返直播片段，追蹤同讚好一路升，佢好開心，即刻出 post'?點解晴香會開心,點解佢會咁做?你係唔係知道原因?唔知既話咁你點作出黎」
+note: AI 承認「鍾意被睇」係未確認詮釋（demo_spine L66），已改用設定原因（拯救者情結＋維多利亞天使謊言 CDL-125；真心冇表演 CDL-355）。
+
+## F-FB-31 作者揀：第 5 個 beat 尾加美夜子警告；第 6 個 beat（大戰開場）照 AI 推法
+kind: author_intent
+about: 美夜子
+time: A1
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 警告：「加警告（建議）」；第 6 個 beat 推法：「1」（照呢個推法）
+note: 警告講法（「下次見到大隻嘅，唔好打，走」）屬 Scene 層，未定字眼。第 6 個 beat＝燈塔令大屍骸自己嚟→晴香明知被叫走都衝去救人→美夜子跟唔切→先靚後裂→美夜子本能擋＋藉口。
+
+## F-FB-32 作者要求：選項卡每個選項都要講埋背後思路
+kind: author_intent
+about: 作者
+time: production
+status: current
+authority: FB 作者回答 2026-11-28（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-28
+text:
+> 「下次mc題可唔可以都講埋你選項背後思路係咩」；之前：「即係點，你唔係要整mc俾我方便我答咩」
+note: 作者亦提醒要問就出選項卡，唔好淨係喺正文問。
+
+## F-FB-33 作者揀：第 7 個 beat 連結令晴香淡淡感到美夜子；連結爆發燒血糖接第 10 個 beat
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-29（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-29
+text:
+> 感到擔心：「要，但係淡啲」；爆發代價：「接上（建議）」
+note: 淡＝晴香唔會清楚感到「佢擔心我」，只係一陣講唔出嘅暖／唔安，自己都唔明；爆發燒血糖係推斷（CDL-114），只畀見唔解釋。
+
+## F-FB-34 作者反饋：操一出場下一個 beat 就中陷阱，中間太快
+kind: author_intent
+about: 操
+time: production
+status: current
+authority: FB 作者回答 2026-11-29（尚未登記為決定）
+revisable: open
+src: chat 2026-11-29
+text:
+> 「中間會有咩??之後一黎就係操中陷阱?」
+note: 同 F-FB-29 同類：AI 已喺角度表寫「快」但冇處理。暫定加新第 8 個 beat（操一個人打、震懾觀眾）。
+
+## F-FB-35 作者揀：加「操一個人打」beat；操救路人放入 demo；質疑點解要作者提先加 beat、之前點知冇漏
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-11-29（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-29
+text:
+> 中間加 beat：「加（建議）」；救路人：「放,但係問題點解係我提你你先識得中間加beat??咁之前果D你點知有冇漏?」
+note: AI 隨即做逐對跨度檢查（DEMO_BEAT_LIST 尾段），搵到四個缺口／過時。根因：接駁表只問「點解發生」，冇問「中間跳咗咩」；角度表寫「快」照結論 OK。
+
+## F-FB-36 作者要求：每個 beat 交出時要講前後發生咩，同埋暫定選擇都要出選項卡
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-30（工作方式，唔係故事事實）
+revisable: open
+src: chat 2026-11-30
+text:
+> 「???你冇mc俾我揀?仲有你冇講前後發生左咩事??」
+note: 第 11 個 beat 交出時淨係講 beat 本身、話「冇嘢要你決定」。之後每個 beat：開頭先講上一兩個 beat 發生咗咩、之後會點；AI 暫定嘅選擇逐個用選項卡問（保留／其他做法）。
+
+## F-FB-37 作者揀：第 11 個 beat 直播影到晴香倒低；操拆穿；反彈搬第 12 個 beat
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-11-30（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-11-30
+text:
+> 鏡頭：「冇人擋，直播影到」；拆穿：「操一句拆穿（建議）」；反彈：「搬去第 12 個 beat（建議）」
+note: 直播影到同 HC-1b（第一、二幕王道幻覺）有張力，AI 處理為只限畫面暗示（留言打賞湧入，冇人評論）。
+
+## F-FB-38 作者揀：第 5→6 個 beat 之間晴香主動巡街；再質疑粗 beat 漏位要作者提
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 「主動巡街,但係點解你要我提先知漏左,依D唔係都係粗beat 你係應該要知道有問題既咩」
+note: 根因：接駁表第 3 項本來已寫「時間推進＝缺口」，但 AI 照標 OK；跨度檢查只問事件鏈，冇問每個 beat 開頭人物喺邊、做緊咩、點解喺度。已加「開場位置檢查」入 story-room（兩份同步），由頭再查搵到 11→12、12→13 兩個缺口。
+
+## F-FB-39 作者揀：操用傀儡絲線拉晴香離開現場；操跟去學校因為自己都缺糖
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 離開現場：「操用魔法操縱線拉晴香走」；操跟去學校：「佢自己都缺糖」
+note: 依據 misao L86（傀儡絲線）；用魔力燒血糖（CDL-114）。操個人代價另有牙齒線（misao L290），第 15 個 beat 跌牙同一條線。
+
+## F-FB-40 作者揀：第 6 個 beat 嚟大屍骸，因為晴香越開心光越強
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 「晴香越開心，光越強（建議）」
+note: 新推斷：設定（07_entities L81）只講屍骸追正面情緒，冇講光強弱對應屍骸大細。唔講明，第 14 個 beat 燈塔解釋時觀眾可諗返。
+
+## F-FB-41 作者揀（點解係而家自查）：幾日間巡街打細隻；操睇直播趕嚟搶舞台；操燒緊糖慢咗被圍
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 幾日冇屍骸：「有細隻嚟，巡街打咗（建議）」；操出場時間：「佢睇到直播，嚟搶舞台（建議）」；操失手：「佢都燒緊糖，慢咗唔肯認（建議）」
+note: 寫入 BEAT6／7／9 作者註、DEMO_BEAT_LIST 第 6 行同自查表。
+
+## F-FB-42 作者揀（順讀）：第 9 晴香魔力剩少少嚟唔切；幾日過場返學＋貓跟去學校；大屏幕直播係操但睇唔清樣；相遇照而家
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 調和：「1」（第 9 改剩得啲啲）；途人睇邊個直播：「1既話可以係操」→ 再揀「係操，但影唔清常樣（建議）」；幾日：「返學＋貓跟去學校（建議）」；相遇：「照而家：操亂入搶獵物（建議）」
+> 作者問：「晴香等人同操係點相遇,同埋之前唔係話操唔夠打,晴香等人支援咩」——查無「操唔夠打、晴香支援」紀錄，作者揀照而家。
+note: 偏離 CDL-134（操完全冇前置）→ demo 大屏幕剪影版，已登記 DEMO_BEAT_LIST 偏離登記。
+
+## F-FB-43 作者揀第 12 個 beat：晴香自己袋糖；分半粒操嘴硬接；今晚去；偷入係因為怕大人發現晴香會倒低
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 糖：「晴香自己袋住（建議）」；分糖：「分半粒，操嘴硬接（建議）」；今晚：「應該係option 1,但係點解佢地要咁怕俾人知道佢地身份?」；偷入原因：「怪大人發現佢會倒低（建議）」
+note: 身份唔係問題（光幕濾鏡 02_glossary L861）；黑市供應只做背景唔講。
+
+## F-FB-44 作者揀美夜子擋鏡頭動機：兩樣都係（本能擋歡呼＋藉口掩蓋代價）
+kind: author_intent
+about: 美夜子
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01（story-holistic-supervisor，T-025）
+text:
+> 「兩樣都係（建議）」
+note: 取代 DEMO_BEAT_LIST 第 4 beat 暫定理由「唔想佢畀帝國嘅眼睇住」（同光幕 02_glossary L861、帝國做莊 01_world L175–177 撞）。身體本能＝截斷歡呼唔畀晴香被推住用多咗力；講出口／心諗＝掩蓋代價唔想人見到佢頂唔順。第 11 beat「第一次擋唔到」兩層都失敗。演法＝Scene 層。
+
+## F-FB-44 作者追問四個「點解」→ 揀：貓等晴香＝靈魂本能＋守住；連結埋喺第 6 個 beat 擋嗰下共鳴；大屍骸本係操獵物被晴香光引走；操知要撤但自尊唔俾
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 「點解貓要等佢?點解美夜子要無啦啦提出情緒連結?點解要安排操睇到直播趕嚟，從高處落嚟搶獵物?點解操都燒緊血糖，慢咗但唔肯認,明明佢好有經驗,點解今次會咁」
+> 揀：「靜魂本能＋守住佢（建議）」「第 6 個 beat 貓擋嗰下感到一下共鳴（建議）」「大屍骸本係佢獵物，被晴香光引走（建議）」「知要撤但自尊唔俾（建議）」
+note: AI 承認其中兩個原理由係劇情需要（貓等＝為第 14 鋪墊；操睇直播）。「操睇直播趕嚟」（F-FB-41）被取代。
+
+## F-FB-45 作者定第 13 個 beat 目的：冇力量（冇／少量魔法）時魔法少女點做；揀避鏡頭、保安肚咕嚕笑、出唔到去入課室
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 開鎖：「依個點係教各魔法少女冇力量時會點做,即係要係冇或者係只有少量魔法既情況」
+> 避鏡頭：「佢一世避鏡頭（建議）」；張力：「保安＋肚咕嚕，縮埋一齊笑（建議）」；留低：「保安仲喺樓下，出唔到去，坐低食（建議）」
+note: 「操用絲線撬鎖」唔採用。
+
+## F-FB-46 作者揀：第 13 個 beat 開鎖＝操絲線用唔到、貓知鎖匙喺邊
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01
+text:
+> 「操想用絲線但用唔到，貓知鎖匙喺邊（建議）」
+
+## F-FB-45 作者揀第 14 個 beat 甜品嚟源：操自己帶嚟嘅甜品
+kind: author_intent
+about: 操
+time: A1
+status: current
+authority: FB 作者回答 2026-12-01（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-01（T-001）
+text:
+> 「操自己帶嚟嘅甜品（建議）」
+note: 操本來諗住一個人食（美食＝私人享受 misao L325／CDL-350），第一次喺人前分出嚟；還返第 12 個 beat 半粒糖人情；第 15 個 beat 跌牙喺食佢自己甜品時。甜品頂唔住燒糖，所以仍要葡萄糖。燈塔問題由鎖匙一句引出＝AI 暫定。
+
+## F-FB-46 作者意圖：無名男孩死後，操嘅遺憾慢慢滲出嚟；佢問「誰能體諒我的雨天」，但體諒佢嘅人已經死咗
+kind: author_intent
+about: 操, 無名男孩
+time: A2|A4
+status: current
+authority: FB 作者對話 2026-12-02（尚未登記為決定）
+revisable: open
+src: chat 2026-12-02
+text:
+> 「仲有最後無名男孩死咗，操嘅遺憾就慢慢滲出嚟，佢會問誰能體諒我的雨天，因為體諒嘅人已經死咗」
+note: 情緒參考歌詞：「誰能體諒我的雨天／所以請願回你身邊／此刻腳步，會慢一些／如此堅決，你卻越來越遠」。對應 ayakomoji_misao.md §無名男孩與速寫簿（越捉越緊→退後→未修復，CDL-428；速寫簿真相）同 L304 鏡中層狂縫（現實克制、慢慢滲）。AI 提「修復手法＝再捉緊啲」只係候選，唔係作者決定。
+
+## F-FB-47 作者揀美夜子×晴香感情尺度：晴香單方面有朦朧情愫
+kind: author_intent
+about: 美夜子, 晴香
+time: A1|A2|A3|A4
+status: current
+authority: FB 作者選項卡 2026-12-02（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「晴香單方面有朦朧情愫」
+note: 背景：兩人係親姊妹、晴香唔知（miyako.md L27／L174）。作者想要同操×無名男孩一樣深刻、帶少少百合感覺。揀咗：晴香因為唔知血緣，感情可以模糊咗界線；美夜子係咪知道血緣有矛盾（miyako.md L27「互不知情」、L78 初醒記憶接唔上只剩守護執念 vs L136「履行姊姊的責任」），AI 暫讀為本能知、腦未知；晴香 Day13 美夜子三段式覺醒時先確認係親姊（haruka.md L110）。未決：美夜子點樣克制／退後、晴香會唔會知真相同幾時知、尺度上限、觀眾幾時知血緣——見 threads/miyako_haruka_bond.md。
+
+## F-FB-48 作者揀：第三幕晴香確認美夜子係親姊之後，朦朧感情轉化做家人之愛
+kind: author_intent
+about: 晴香, 美夜子
+time: A3|A4
+status: current
+authority: FB 作者選項卡 2026-12-02（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「轉化做家人之愛」
+note: 接 F-FB-47。份感情唔消失，慢慢重新放入「姊妹」嗰格；晴香可能覺得終於明白點解咁親。百合感覺到第三幕確認血緣就收線。第四幕深嗰邊轉去美夜子（硬闖 L3、永久殘留，miyako.md L216–220）。轉化過程點寫、同真相罪疚（haruka.md L111）點並存＝未定，見 threads/miyako_haruka_bond.md。
+
+## F-FB-49 作者鍾意：「全世界忘記男孩只有操記得」同「收變身先湧」；延伸：操知道晴香有能力改變現實但冇為佢用，失望嘅複雜感情，係操想晴香改變現實嘅理由之一
+kind: author_intent
+about: 操, 晴香, 無名男孩
+time: A2|A3|A4
+status: current
+authority: FB 作者對話 2026-12-02（尚未登記為決定）
+revisable: open
+src: chat 2026-12-02
+text:
+> 「第一同第三幾好，仲有第一可以延伸埋話操想晴香改變現實嘅其中一個理由，佢知道晴香有能力但冇為佢用而失望嘅複雜感情」
+note: 欣賞≠批准（候選見 threads/emotion_mechanic_cruelty.md 1、3）。撞位：操 Day 13 死（04_timeline L259），晴香創世者身份喺之後先由黑奏揭露（L271）→ 操生前唔知；改變現實唔可以復活死者（L273）。處理方向待作者揀。
+
+## F-FB-50 作者揀：操生前隱約疑心晴香「可以做多啲」，死後（殘響）先證實晴香係創世者
+kind: author_intent
+about: 操, 晴香
+time: A2|A3|A4
+status: current
+authority: FB 作者選項卡 2026-12-02（尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「生前隔納疑心，死後先證實」
+note: 接 F-FB-49。唔改時序（操 Day 13 死、真相之後揭露）；生前埋位唔可以暴露創世（HC-1b 類早揭風險）；死後經殘響穿過生死（04_timeline L306）先證實，帶失望仍將力量交畀晴香。「想晴香改變現實」內容唔可以係復活男孩（L273 不能復活死者）。AI 觀察：操指責晴香「有能力冇出手」＝佢自己對男孩嘅罪（ayakomoji_misao.md L281）嘅投射，見 threads/emotion_mechanic_cruelty.md。
+
+## F-FB-51 作者揀（重掃第 12–13 個 beat）：操去學校＝還人情＋睇唔過外行；先埋鎖匙；晴香屋企；開心→光
+kind: author_intent
+about: 操, 晴香, 美夜子
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「還人情＋睇唔過外行（建議）」「幾日過場加一個畫面（建議）」「阿姨好忙唔喺屋企（建議）」「冇屍骸，但美夜子感到（建議）」
+note: 重掃發現：操係富家繼承人、有管家紗夜（CDL-071），第 14 個 beat 自己帶甜品，「缺糖跟去」撐唔住。改為還人情（第 10 個 beat 自己講「暫時指導你哋」）＋完美主義睇唔過外行；絲線斷因佢今日燒得過盡。鎖匙喺花盆底、醫療室有葡萄糖＝幾日過場加貓喺醫療室窗邊嘅畫面先埋。晴香由秋穗阿姨撫養、阿姨成日好忙（haruka L79）→今晚唔喺屋企。三人第一次一齊笑時冇屍骸（未變身光弱），但美夜子感到光變強、唔講（第 6 個 beat「越開心光越強」嘅回聲，為第 14、15 個 beat 唔安埋位）。
+
+## F-FB-52 作者揀（第 6–13 個 beat 節奏）：第 8、9 照舊；第 11、12 分開、12 寫短
+kind: author_intent
+about: 晴香, 操, 美夜子
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「照舊，唔改」「分開，12 寫短（建議）」
+note: AI 提合併第 8、9 個 beat（縮戰鬥段、減玩家被動）被作者否決；已知代價＝玩家被動兩個 beat、戰鬥段仍最長。第 12 個 beat 唔重複身體代價描寫。
+
+## F-FB-53 作者揀（第 14 個 beat）：燈塔由晴香問鎖匙、操點破；口服葡萄糖；美夜子望窗外唔講
+kind: author_intent
+about: 美夜子, 操, 晴香
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「晴香問鎖匙，操點破（建議）」「口服＋食甜品，針留係打架（建議）」「望住窗外，唔講（建議）」
+note: 操係持有者（CDL-064），一早知持有者引屍骸；新嘅只係美夜子本身熄唔到（CDL-089）。針今日已連打兩次，07_entities 唔可以再連打→口服。美夜子望窗外回應第 13 個 beat「笑時光變強」嘅埋位（F-FB-51）。
+
+## F-FB-54 作者補：晴香第一次巡街變身應該比較長
+kind: author_intent
+about: 晴香
+time: A1
+status: current
+authority: FB 作者即時補充 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 2026-12-02
+text:
+> 「仲有晴香第一次巡街變身應該係比較長」
+note: 指第 4 個 beat（第一次自己變身）；後面再變身可縮短。長度同拍法＝Scene／導演層。
+
+## F-FB-55 作者揀（重掃第 14 個 beat）：今晚冇屍骸由「未變身光弱」答；操因長期維持變身而唔知；基地照留
+kind: author_intent
+about: 操, 美夜子, 晴香
+time: A1
+status: current
+authority: FB 作者選項卡＋補充 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「2，仲有因為操為咗女性身體而長期係變身狀態，未必知唔變身就冇咁強燈塔」「操講『邊度最唔應該』，但照留（建議）」
+note: 操問今晚點解冇屍骸，美夜子答未變身光弱，操細聲「我冇試過唔變身」＝CDL-363（misao L97）24 小時維持變身嘅埋種，Act II 回收。「唔變身燈塔弱」＝AI 推斷未入 canon。開放：操今晚自己變身中，光應該唔弱，Demo 暫唔解釋，標 REVALIDATE。
+
+## F-FB-56 作者揀（第 15 個 beat）：純粹想留低一刻；貓爪入相；影相後咬甜品跌牙只有貓見到；牙先埋
+kind: author_intent
+about: 操, 美夜子, 晴香
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「純粹想留低一刻」「貓爪擋住一半，相入面有隻爪（建議）」「影相後咬甜品跌，只有貓見到（建議）」「要，淺嚐時帶一點痛（建議）」
+note: 晴香影相冇外部起因（AI 標風險，收尾 beat 可接受）；牙提前於 canon Stage 2a（QQ-227 暫定，偏離登記）；三人各收埋一樣嘢（倒低／光變強／牙）為收尾主題。
+
+## F-FB-57 作者答（Demo 開頭城中有幾多魔法少女、市民反應）：現役有操同紫音；過去有美夜子同凜；市民當直播睇、有人逃有人拍
+kind: author_intent
+about: 操, 紫音, 美夜子, 凜, 市民
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「應該仲有紫音係另一個，仲有之前嘅美夜子同凜」「當直播睇，有人逃有人拍（建議）」
+note: 世界有紫音（現役，demo 三人版唔出場）；美夜子（Unit 01）同凜（Unit 04）係 103–108 年嘅舊一代（凜 108 年犧牲；見 CFR-STATE-RIN-01／02）。「人氣第一」＝操勝過紫音。公眾知唔知美夜子／凜係舊天使、貓同舊美夜子有冇關連＝未定。市民反應未寫入清單演法，待落第 4、6 個 beat。
+
+## F-FB-58 作者揀：市民知美夜子同凜係舊一代天使，但唔知貓係美夜子
+kind: author_intent
+about: 市民, 美夜子, 凜
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「知，但唔知貓係美夜子」
+note: 公眾記得舊天使；貓只係貓，所以擋鏡頭理由照第 4 個 beat 已定（掩蓋代價），唔加「怕被認出」。可以加市民碎話提舊天使（環境敘事，未落清單）。
+
+## F-FB-59 作者揀（盲審後）：大屏幕有人睇但睇嘅係表演唔係操本人；操改講「遲早引屍骸」
+kind: author_intent
+about: 操, 美夜子, 市民
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02（三個獨立盲審後）
+text:
+> 「大屏幕有人睜，但睜嘅係表演唔係佢（建議）」「操改講『遲早會嘅』（建議）」
+note: 取消「人氣第一／榜」（避開 CDL-063／065／397），市民睇表演唔認識操本人，同「冇人見證佢本人」相容，亦順「怕被錄低破綻」嘅避鏡頭理由。第 14 個 beat 操指控改「遲早」，「必來」（CDL-089）被削弱＝偏離，待登記。
+
+## F-FB-60 作者揀（盲審後）：第 14 個 beat 過載＝搬走兩件
+kind: author_intent
+about: 操, 美夜子, 晴香
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「搬走兩件（建議）」
+note: 鎖匙問答搬去第 13 個 beat；「未變身光弱」同「我冇試過唔變身」搬出 demo，Act II 再埋 CDL-363（取代 F-FB-55 部分：demo 內唔再有）；「操今晚自己嘅光」開放位清走。操避鏡頭＝怕樣被錄低（AI 配合 F-FB-59 改寫第 13 個 beat 括號，待作者過目）。
+
+## F-FB-61 作者揀（盲審後）：夜潛起因＝操唔想管家知；管家只可以打電話
+kind: author_intent
+about: 操, 紗夜
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「管家未係demo出現，但係可以打電話，應該係2」
+note: 「2」＝操唔想管家知。作者補（2026-12-02）：管家知操係魔法少女，但唔想佢成日以魔法少女身份活動，所以操唔想佢知佢仲出街打。電話只表現操隔開管家。「成人」字眼歧義，AI 暫讀為「成日／整個人」，待確認。CDL-071 輕量 NC 出場相容。
+
+## F-FB-62 作者揀（盲審後）：第 11 至 15 個 beat 玩家被動留到 Sequence 層處理
+kind: author_intent
+about: 玩家, 第 13 個 beat
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定，尚未登記為決定）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「留到 Sequence 層處理」
+note: 不改 beat 結構；第 13 個 beat 玩家操作（避保安）同 12／14／15 細選擇到 Sequence 層再定，標 REVALIDATE。已知代價：第 8 至 15 個 beat 約一半冇玩家操作。
+
+## F-FB-63 作者批：Demo 新 beat 清單（15 個 beat）為 Beat 層暫定版，落 Sequence 層
+kind: author_intent
+about: Demo, Beat 層
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定；草稿，唔入 canon）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「批 Beat 層，落 Sequence 層（建議）」
+note: 批核時覆蓋＝逐 beat 28 行角度表＋三個獨立盲審（冷讀／設定對賬／漏洞搜尋）＋盲審後定向複核（非獨立）；已登記缺口：玩家操作留 Sequence、操長期變身 Act II 補埋種、操觀眾位偏離、第 3／14 個 beat 檔正文未重寫。上層改動令 Sequence 要重新核對。
+
+## F-FB-64 作者批：Demo 分場層（四場）為暫定版，落 Scene 層場一
+kind: author_intent
+about: Demo, Sequence 層
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定；草稿，唔入 canon）
+revisable: open
+src: chat 作者選項卡 2026-12-02
+text:
+> 「批暫定版，落場景層場一（建議）」
+note: 批核時覆蓋＝FULL 28 角度（AI 自己補掃）＋1 個獨立冷讀盲審（24 條，嚴重／中度已改或登記）；未解＝針帳（第 7 個 beat 針頂唔住 vs 針帳）要 Beat 層覆核、玩法作者留後、第 6 個 beat 拆前半場二／後半場三。上層改動令 Scene 要重新核對。
+
+## F-FB-65 作者揀：場一出門用「早餐冇食」做身體訊號伏筆（暫定）
+kind: author_intent
+about: 晴香, 場一, 第 1 個 beat
+time: A1
+status: current
+authority: FB 作者選項卡 2026-12-02（Demo 暫定；草稿，唔入 canon）
+revisable: open
+src: chat 作者回覆 2026-12-02
+text:
+> 「2」（三個候選：外部觸發先郁／冇食早餐嘅伏筆／手微抖；作者揀第二個）
+note: 場一出門時早餐擺喺枱面冇食；之後第 5、11 個 beat 嘅「冇食早餐啫」有種低。CDL-350 係操同美夜子，唔涉晴香，冇衝突（AI 已核）。驚係咪仍要另外睇到、早餐點呈現（擺低定食一啖）＝Scene 層，未定。作者同時提出：學校輕互動／氣氛 beat 幾時諗（見場景稿）。

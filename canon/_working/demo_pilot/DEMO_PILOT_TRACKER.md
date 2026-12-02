@@ -91,6 +91,7 @@
 | D-12 | 2026-09-29 | **所有進 demo 嘅角色聲線（操／晴香／美夜子）一律按新 workflow 重做**：舊 `character-voice-bibles/{haruka,miyako}.md`（標「正式版」、2026-07 舊 workflow）只當 EVIDENCE INPUT（canon 原句＋舊候選），唔當已確認聲線；新 workflow＝證據分級 → 慢速微場景工作坊（含 §8B 說話分析卡、§8D 語料對照、粵語自然化）→ 自稱／稱呼表 → `story-character-voice-evidence-auditor` → 作者聽感確認 → Stage 8 先用 `story-scene-speaking-state-builder` 套場景。Stage 4 將晴香／美夜子標 HAVE 係錯判，已更正 | AC（作者要求）／HEAD_WRITER 執行 | 作者 |
 | D-13 | 2026-09-30 | **Demo 段＝好暖，只有少少不安（作為伏筆）；其餘同之前已定（8 場、操牙暗示 Stage 1 級、去紫音）。粗層範圍取 Act I 六 Sequence，再收窄 demo** | AC（作者；解讀：不安只作伏筆，唔改變其餘決定） | 作者 |
 | D-14 | 2026-10-11 | **紫音入返 demo（第四個角色）**，推翻 D-08「去紫音」；V5 Batch 2 加紫音入隊場景（搶尾刀→戒斷倒地→晴香餵糖→跟隨）；demo 擴為四人。紫音 voice／performance 無舊 bible，走新 workflow | AC（作者「ys，就咁樣」，見 V5 Batch 2） | 作者 |
+| D-15 | 2026-11-27 | **去返紫音（demo 三人版）**，推翻 D-14；demo 用途＝展示：簡單戰鬥、主要角色登場、少少世界觀、本作魔法少女特別之處、多甜少少不安（story_kb F-FB-13／14）。紫音相關 beat（M1 補給見底入隊、基地四人）要 REVALIDATE | AC（作者對話 2026-11-27） | 作者 |
 
 ## 5. Pipeline Checklist
 

@@ -1,6 +1,7 @@
 # NEXT_ACTION
 
 > 🧰 **工具（2026-10-15）：** 以後經 Haruka Workbench（`Workbench_Start.bat`）做下面嗰條單一步；故事單一步本身冇變。協議見 `.claude/story_system/web-ui-protocol.md`。
+> 🎨 **並行線（2026-11-30，美術 T-024）：** 已建 `ART_CONTENT_BACKLOG.md`（全作內容拆解）同 `ART_GENERATION_QUEUE.md`。下一步＝作者生成隊列入面 R05（易撞物料對照）＋R06（一次施法完整過程），交圖評估；R07 身體侵蝕模板已備。需要作者 input：YES。
 > 🧭 **並行線（2026-11-27，知識接地試點，未 commit）：** 已整合＝`story-breaking`→`story_kb`（threads／probe／facts 按時段／未有唯一答案提示於 q、probe、facts 三個入口）、`kb.py check` 帶過時雷達、CLAUDE.md／writeback／fact-map-builder 已接駁。未解限制＝只覆蓋 5 人物；雷達唔識無共同編號嘅真相改變；`.agents` 嘅 router／orchestrator 同 `.claude` 差異大未處理；多任務穩定性未驗證（最近一次全新 session 未用 facts，已補 probe 提示但未重測）。下一步＝作者決定 4 條未有唯一答案問題（`canon_fact_map/pilot_2026-11/OPEN_QUESTIONS.md`，唔阻技術工作）。需要作者 input：YES。
 > 💔 **並行線（2026-11-20，操×無名男孩，部分已入 canon）：** 越捉越緊／退後／未修復已 writeback（CDL-428）。下一步＝傾操嗰次用力修復具體做咩同男孩留門載體（DRAFT，見 PRINCIPLES_SUMMARY §4B）。需要作者 input：YES。
 
@@ -8,6 +9,8 @@
 > 🫀 **並行線（2026-11-20，情緒具現化，DRAFT）：** `story_construction/EMOTION_EMBODIMENT_INDIVIDUATION_STRENGTH_DRAFT.md`。已揀：個體化強度定義、載體＝晴香睇到旁人；定義同設計目的已入 canon（CDL-422）；五角色形狀＋視界已入 canon（CDL-423）。下一步＝作者講清大石壓落嚟／空洞係咩感受，再改寫痛感畫面。需要作者 input：YES。
 > 🔍 **並行線（2026-11-18，全作宏觀總掃，DRAFT）：** `story_construction/HOLISTIC_PROBLEM_GAP_SWEEP_2026-11-14.md`。已暫定：社會契約＝非法、帝國預設捕獵／兵器化、Act I–II 暫時戰略性無視；出動＝燈塔效應＋個人原因；傷者賠償唔深究；緋潮 Act II 補細觸點；無鏡之城移除。2026-11-20 已同步（作者批）：彩犧牲位置、二十年標時鐘、無鏡之城／鏡像之城移除（CDL-419／420）。二十年 vs 數日＝已由 CDL-326 解決（只需文件標時鐘）。夜區核心喺範圍內（作者確認）；旁觀者補完＝縫合（心匣）＋凡人讀取開關，淚唔做記憶（修訂版草稿待確認）；鏡像之城稱號唔留。下一步＝作者確認統一模型，之後批文件同步。需要作者 input：YES。
 
+
+> **單一步（2026-12-02）：** Sequence 層已批暫定版（F-FB-64）；Scene 層場一第一版已出（`demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S1_2026-12-02.md`，3 個場景，未盲審）。下一步＝作者過目場一（尤其「手震」細節同 1.1／1.2 要唔要併），之後做場二；針帳（第 7 個 beat）仍待 Beat 層覆核。需要作者 input：YES
 
 > **單一步（2026-11-08，取代下面）：** 作者去 Workbench『Beat 審閱』頁（或睇 `BEAT_PATROL_FULL_ANALYSIS.md` 第 15 節）處理日常巡街＋實戰前練習嘅 14 項待決定（紅霞碎話、注射槍描述、先感受切片偏離、三個新建議、基地燈塔講法、市民立場、光幕範圍、燈塔主來源、擋鏡頭上限、美夜子陪行人群、總時長、俯視動畫）；之後設計戰後安全區→補給見底接駁，再用新流程補做頭四個 beat。需要作者 input：YES。
 

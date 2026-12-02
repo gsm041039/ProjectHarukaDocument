@@ -228,3 +228,12 @@ Guardrails：
 4. 如果只係例子／benchmark，放 Benchmarks，**唔升格成 category**；
 5. 如果係 canon 世界規則但未有視覺規格，標 **CANON-EXISTS + VISDEV GAP**；
 6. Final composite 前，所有必要 item 必須至少 FIRST-PASS，否則唔准靠 key art 即場發明。
+
+
+## 7. 2026-11-30 研究交接包整合註記（狀態以 `ART_DEVELOPMENT_DEPENDENCY_AUDIT.md` §11 為準）
+- VL-004：G29 第三格有一次試探，研究仍未正式開始（審計 H4）。
+- VL-005：第一級深度已有 G28–G30；下一級＝連續／拓撲（審計 B2）。
+- VL-009：G09（基底→注意力偏向→集體注視）係第一個試探，作者未評（審計 H5）。
+- VL-017：v1、v2 FAIL，v3 部分（審計 H8）。
+- 交接文件記「冷黑、高對比、低彩度、少量腥紅」為非現世底層方向，本檔同紀錄未見，待作者確認，未確認前唔當規則。
+- 30 張研究圖已收錄 `art/ConceptArt/VisDev_Research_2026-09/`。

@@ -70,3 +70,10 @@ Skill：story-sequence-boundary-designer（再加 story-room 角度方法）
 - 補給見底時要有一個微細血跡鋪墊（只為甲）。
 - 第二場尾放神秘身影；第三場唔加新教學。
 - 美夜子視線喺牙嗰刻唔向操（只為甲）。
+
+## 7. 對賬（2026-11-27，story-orchestrator＋story-work-flow，未改上面內容）
+TRACE：story-orchestrator／story-work-flow｜TARGETED（版本一致性、結構功能、節奏）｜揀：本層兩個未決定之後，beat 層有冇靜靜揀咗；跳過其餘角度（上面 16 角度已做，今次冇改內容）｜核對：本檔 §3／§5、`DEMO_AUDIENCE_EXPERIENCE.md` 作者選擇段、`BEAT_LAYER_V5_BATCH6_M2toM5.md` L240–250（M4）、`BEAT_LAYER_V5_BATCH7_PATROL_PRACTICE.md`、`SESSION_LEDGER.md` 2026-11-20 作者反饋｜盲審 無｜2026-11-27
+- 本層兩個決定（基地收尾甲／乙、紫音獨立／併入）**仍未經作者決定**（作者批核：PENDING）。
+- 版本一致性：之後寫嘅基地逐 beat 設計（M4）照「牙喺甜品局中間、之後仲有暖收尾」寫＝**實際照咗乙行**，但冇登記係揀咗乙；作者揀甲嘅話 M4／M5 要 REVALIDATE。
+- 過期位：2026-11-02 作者加咗「日常巡街」同「實戰前練習被打斷」兩個 beat（天台同街頭大戰之間，PROVISIONAL），本檔 §2 未反映；屬第一場尾定第二場頭未定，作者答完上面兩題後一併更新 §2。
+- 作者 2026-11-20 反饋：只處理影響劇情嘅設定——今次只問影響劇情走向嘅兩題，細節（beat 層 B5 併唔併、巡街 14 項）唔喺本層問。

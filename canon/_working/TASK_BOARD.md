@@ -9,7 +9,7 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 
 | ID | Task | 狀態 | Session | 相關文件 | 等作者？ | 更新日期 | 屬於 |
 |---|---|---|---|---|---|---|---|
-| T-001 | Demo Beat 層：由粗到幼重做（逐 beat 用 10 幾個角度；舊版全部留做參考） | 等作者 | — | `canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V4_1.md`、`canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V5_BATCH6_M2toM5.md` | YES | 2026-10-31 | Demo 試點・Beat 層 |
+| T-001 | Demo Beat 層：由粗到幼重做（2026-11-27 退返粗層重傾：demo＝展示用、三人版；逐場傾存在理由） | 等作者 | — | `canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V4_1.md`、`canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V5_BATCH6_M2toM5.md` | YES | 2026-11-27 | Demo 試點・Beat 層 |
 | T-002 | 紫音 voice discovery workshop＋表演文件（demo 新角色；Stage 5；微場景齊，auditor 已跑，夠用版達成暫定） | 完成 | — | `canon/_working/character-voice-workshops/shion_voice_discovery.md`、`canon/_working/character-performance-bibles/shion.md` | NO | 2026-10-17 | Demo 試點・人物底 |
 | T-003 | Haruka Workbench（網頁工作環境）建立 | 完成 | — | `tools/workbench/server.mjs`、`.claude/story_system/web-ui-protocol.md` | NO | 2026-10-15 | 工具 |
 | T-004 | Workbench「今日」頁加咩資訊（傾方向，唔改 code） | 進行中 | — | `tools/workbench/public/views/today.js` | YES | 2026-10-15 | 工具 |
@@ -23,6 +23,7 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 | T-012 | 苦難後心理／睇世界永久改變（好壞並存）：晴香・凜・紫音 DRAFT 已出，其餘角色未做 | 等作者 | — | `canon/_working/story_construction/PERMANENT_WORLDVIEW_SHIFT_HARUKA_RIN_SHION_DRAFT.md` | YES | 2026-10-25 | 全作・主題立場 |
 | T-013 | 屍骸真實外貌核對：黑鐵哥德係真、人形一律保留但扭曲程度唔同（DRAFT；2026-11-03 作者揀混合：全城同一過濾遮人形＋部分人隱約感覺，動機＝令人安心殺，完全崩壞型改人形扭曲；待定過濾由誰做、全部人邊界、同夜區設定點接、邊個有隱約感覺） | 等作者 | — | `canon/_working/story_construction/CORPSE_TRUE_FORM_HUMAN_SILHOUETTE_DRAFT.md` | YES | 2026-11-02 | 全作・世界設定核對 |
 | T-S01 | 分鏡 Studio：第一切片（劇情→AI 方案→比較採納→分鏡板→Preview→決定紀錄）；下一步見 STUDIO_DESIGN | 進行中 | — | `canon/_working/storyboard/STUDIO_DESIGN.md` | 否 | 2026-11-10 | 工具開發 |
+| T-024 | 美術：正式生圖開發（AI 做 Art Director）；主幹圖流程（物料庫→一次施法→身體侵蝕模板→世界強度階梯）；全作內容拆解 `ART_CONTENT_BACKLOG.md`＋生成隊列 `ART_GENERATION_QUEUE.md`；等作者生成 R05／R06 | 等作者 | — | `canon/_working/BETA_VISUAL_LANGUAGE_REGISTER.md`、`canon/_working/demo_pilot/PRODUCTION_GAP_AUDIT.md`、`canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md`、`canon/_working/story_construction/CORPSE_TRUE_FORM_HUMAN_SILHOUETTE_DRAFT.md` | YES | 2026-11-30 | 全作・美術 |
 | T-014 | 晴香創世身份太宏觀：已揀「創世只做觸發、主題放隊員對手戲」（DRAFT）；已暫定「晴香視角主角＋美夜子情感另一極」；美夜子人性化已揀「有用先值得留低＋想要漏出嚟」（DRAFT）；待傾三場對手戲位置同操嗰場載體 | 等作者 | — | `canon/_working/story_construction/TEAMMATE_FORGIVENESS_CREATOR_DRAFT.md` | YES | 2026-11-13 | 全作（跨幕）・主題立場 |
 | T-016 | 用熵平衡理論（canon 無）借代討論集體潛意識；已揀「只當內部設計指南」，草稿已落檔；待傾 Act IV 債務清零與否、護甲補償來源（DRAFT，未入 canon） | 進行中 | eb0bf79d | `canon/_working/story_construction/ENTROPY_BALANCE_COLLECTIVE_UNCONSCIOUS_DESIGN_GUIDE_DRAFT.md`、`canon/01_world_rules_and_costs.md` | YES | 2026-11-14 | 全作・世界觀 |
 | T-015 | 操嘅「過度自我監控／連改變都懷疑係表演／過度獨立」心理機制：作者貼咗一段心理對話做參考，傾點對應操（心理分析已落檔 DRAFT：`story_construction/MISAO_SELF_MONITORING_PSYCHOLOGY_DRAFT.md`，未入 canon）；另記一個押後題目：將「唔審判自己、容許混合動機」呢類練習內化成魔法／情緒系統嘅玩家可感知機制（作者 2026-11-14 提出，未開傾） | 暫停 | — | `canon/03_characters/ayakomoji_misao.md`、`canon/_working/story_construction/MISAO_SELF_MONITORING_PSYCHOLOGY_DRAFT.md`、`canon/_working/story_construction/INDIVIDUAL_CHARACTER_GROWTH_TRACKER.md` | NO | 2026-11-14 | 全作・角色心理（操） |
@@ -33,6 +34,7 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 | T-021 | Demo 試點・場景設計（每場想要咩／阻力／轉折／走位／對白定動作分工）；前置：Beat 層未批，先盤點；作者2026-11-23揀「先批 Beat 層」，場景設計等 T-001 批咗先開 | 暫停 | — | `canon/_working/demo_pilot/DEMO_PILOT_TRACKER.md`、`canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V4_1.md` | YES | 2026-11-22 | Demo 試點・場景設計 |
 | T-022 | AI 自主管理創作研究（幾時問／保存未決問題／下一輪思考／幾時收工）：研究現成 skill，隔離環境最小整合＋跨 Session 驗證；唔改 canon | 進行中 | — | `canon/_working/tasks/T-022.md`、`/d/Projects/_HarukaABTest6` | YES | 2026-11-24 | 工具・創作自主管理 |
 | T-023 | AI 故事資料架構研究＋小型 prototype（自主推進；限量樣本；含真實創作驗證；唔改 canon） | 完成 | — | `canon/_working/tasks/T-023.md`、`canon/_working/narrative_data_architecture/` | NO | 2026-11-26 | 工具・AI 敘事資料架構 |
+| T-025 | 宏觀查：點解魔法少女要怕俾人認出身份（光幕已模糊樣貌；全作只有晴香偶像雙重身份係真秘密；demo 已改「怕大人知會倒低」；美夜子擋鏡頭已揀「本能擋歡呼＋藉口掩蓋代價」） | 完成 | — | `story_kb/threads/identity_secrecy.md`、`canon/02_glossary.md`、`canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | NO | 2026-12-01 | 全作・世界設定核對 |
 
 ## Archive
 

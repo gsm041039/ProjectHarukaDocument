@@ -11,7 +11,7 @@ PROTOCOL_VERSION: 1
 - **顯示文字一律唔用編號（2026-10-16 作者再強調）**：作者睇到嘅所有字——正文、AskUserQuestion 嘅 `header`／`question`／`label`／`description`、所有 `ui:` 卡、`ui:next` 建議、對話標題、步驟清單——都唔准有內部編號或版本名。包括：問題／決定編號（QQ-／CDL-）、事件／beat 編號（E-09、M5、B7、G4）、盲審格編號（D-17-G4）、文件版本名（v4.1、V5、Batch 6）、Stage／Phase 編號、角度編號。改用佢實際係乜：「M5」→「demo 最尾大家喺基地嗰場」；「Batch 6 vs v4.1」→「後來寫嘅逐場詳細版 vs 之前修正過嘅版本」；「CDL-125」→「美夜子見鏡頭就擋嘅設定」。編號只寫入 state files。網頁 server 會截住有編號嘅選項卡退返要求重寫（`server.mjs` 嘅 `CODE`）。
 
 - 要作者揀嘅嘢（候選方向、批唔批、範圍）**預設用 AskUserQuestion 工具**。網頁會畫成可以剔嘅選項卡，連「其他／自己寫」同「唔揀，直接講」兩個出口。
-- 選項文字照 `story-orchestrator`「Plain-Language Explanation Rule」同「Candidates-First Rule」：`label` 用候選嘅自然名稱（唔係 A/B/C，唔係內部編號），`description` 用一兩句白話講會發生咩＋代價。詳細嘅五項解釋（發生咩／點解／代價／放棄咗咩／真正分別）放喺問之前嘅正文或 `ui:author-decision` 卡。
+- 選項文字照 `story-orchestrator`「Plain-Language Explanation Rule」同「Candidates-First Rule」：`label` 用候選嘅自然名稱（唔係 A/B/C，唔係內部編號），`description` 用一兩句白話講會發生咩＋代價，**同埋點解有呢個選項（背後思路：由咩推出嚟、想解決咩）**（作者 2026-11-28）。詳細嘅五項解釋（發生咩／點解／代價／放棄咗咩／真正分別）放喺問之前嘅正文或 `ui:author-decision` 卡。
 - 限制：每次 1–4 條問題、每條 2–4 個選項、`header` ≤ 12 字。推薦嗰個放第一，label 尾加「（建議）」。
 - 開放式問題（真係需要作者提供新資訊）照舊用自由文字問，唔好硬塞選項。
 - Sub-agent 用唔到 AskUserQuestion；sub-agent 唔直接同作者講嘢，問題交返 orchestrator。
