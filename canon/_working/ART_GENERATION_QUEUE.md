@@ -8,7 +8,8 @@
 | 輪 | 圖 | 解決咩 | 對應 | 狀態 |
 |---|---|---|---|---|
 | R11 | 屍骸真貌：雜兵 vs 精英 | 戰鬥最常見兩級；濾鏡版已有（戰鬥員／半溶） | CB-005 | `PROMPT_ISSUED` |
-| R14 | 晴香魔法少女形態：第二幕→第三幕→第四幕侵蝕（第一次套用基準喺真角色身上） | 作者 2026-12-01 評 R13 無用；`haruka.md` L327–355 視覺演變表 | CB-301 | `PROMPT_ISSUED` |
+| R17b | 維多利亞之淚：眼淚形大鐘（廣場全景＋鐘底仰視＋地下紅光） | 全作最大地標；之後四狀態、處決場、決戰場跟佢 | CB-401 | `PROMPT_ISSUED` |
+| R16 | 世界強度階梯：同一間課室四級（日常→願望覆層→空間唔對→非現世滲漏） | 所有地點背景嘅共通規則：現實可以變形到幾盡、星空幾時先出 | 之後全部地點稿 | `PROMPT_ISSUED` |
 | R08 | 屍骸：維多利亞之淚下嘅怪物外觀 vs 真貌 | 玩家同市民見到嘅屍骸未有設計（作者 2026-12-01 指出） | CB-016、CB-001、CB-003 | `SUPERSEDED`（作者 2026-12-01：歌德黑刺＝真貌，怪物外觀要另一套語言；方向揀緊） |
 
 
@@ -211,6 +212,89 @@ AVOID: visible human face on the monster, humanoid monster, zombie, rotting fles
 Negative：`human face on monster, humanoid monster, zombie, rotting flesh, gore, blood, tentacles, insect, dragon, wolf, generic beast, galaxy background, pixel glitch, chromatic aberration, rgb split, scanlines, photoreal, watermark, text artifacts`
 評估：怪物完全冇人形但一睇係同一套黑鐵／星空／碎鏡物料；求救型同拒絕型靠姿態分得開；鏡中真貌同參考稿一致；疊圖令人明白「人喺入面」。
 解鎖：所有屍骸怪物外觀（雜兵／精英、六個變體、兒童屍骸、屍骸潮）。
+
+## R17b 維多利亞之淚：眼淚形大鐘（HYPOTHESIS）
+依據：作者 2026-12-04「眼淚形狀嘅大鐘」；07 L315–335（日區上空人造太陽、導管通地底、地底紅光、帝國廣場）；06 L849（休眠態乳白＋微藍、磨砂玻璃）。Reference：`art/ConceptArt/Environment/6edf58de-b841-4733-be42-26ccf4094c31.png`（只繼承廣場位置）。
+
+```
+Anime TV series location concept sheet, clean line art with flat cel-shaded color, 16:9, bright idealised daytime. Reference image is for the city plan only (circular plaza at the hub of radiating boulevards, beside a lake).
+
+THE LANDMARK: "Victoria's Tear", a COLOSSAL BELL shaped like a teardrop: narrow pointed top, body swelling downward into a wide rounded lip, open mouth facing down. It is unmistakably a BELL and unmistakably a TEARDROP at the same time. Made of milky white frosted glass with a faint blue glow; soft light pours from inside it, so it also works as the city's artificial sun. It hangs high in the sky over the plaza. Long thin translucent conduits run from it down into the ground.
+
+SETTING: "Imperial Plaza" in a city whose bones are 1980s-1990s Hong Kong: dense tenements and shop signs ring the plaza, later wrapped with translucent violet glass canopies and white-and-gold trim. Calm smiling residents and tourists taking family photos, tiny against the bell.
+
+LAYOUT: left two thirds = wide street-level view with the bell above; right top = view from directly underneath, looking up into the glowing mouth (what hangs inside is only soft light); right bottom = cut-away of the ground with a faint red glow deep below where the conduits end. Small solid black silhouette of the bell against the skyline.
+
+MOOD: beautiful and pleasant; unease only from its size, hanging over everyone, and the shadowless light.
+
+AVOID: clock face, clock hands, gears, rust, bronze church bell, machinery, black gothic thorns, battle, ruins, night, cyberpunk, glitch, photoreal, watermark, text artifacts.
+```
+Negative：`clock face, clock hands, crystal ball, solid crystal gem, bronze bell, gear, rust, machinery, black thorns, battle, ruins, night, cyberpunk, glitch, scanlines, photoreal, watermark, text artifacts`
+
+評估準則：①剪影同時讀到鐘同眼淚；②唔似普通教堂銅鐘；③似太陽多過似樂器；④人喺鐘口下面有壓迫感但仲笑住影相；⑤遮住佢仍然係香港。
+
+## 【作廢】R17 三種造型（AI 當佢係水晶；作者 2026-12-04：係眼淚形大鐘）
+
+## R16 世界強度階梯：同一間課室四級（HYPOTHESIS）
+依據：continuation log §14.3 第 4 項（星空最後先出）。Reference：`art/ConceptArt/VisDev_Research_2026-09/02_World_Response_Stage/雙重曝光：同一間課室的四重世界.png`（只繼承機位、課室、香港窗景）。
+
+```
+Anime TV series background art settei sheet, clean line art with flat cel-shaded color, 16:9, four vertical panels side by side. Use the reference image ONLY for the classroom layout, camera angle and Hong Kong tenement view outside the windows.
+
+SAME ROOM, SAME CAMERA, SAME FURNITURE POSITIONS in all four panels. NO characters, no people.
+
+PANEL 1 - EVERYDAY: an ordinary 1990s Hong Kong classroom after school. Ceiling fan, green chalkboard, wooden desks, window grilles. Flat, slightly dull daylight. Nothing magical at all.
+
+PANEL 2 - WISH OVERLAY: the room is physically unchanged, but light and arrangement have been sweetened as if staged for someone: warm backlight, curtain lifting at the perfect moment, flowers on one desk, one goldfish floating gently past the window. Pretty and inviting.
+
+PANEL 3 - SPACE IS WRONG: the same objects, but distances and structure disobey: large parts of the floor are gone, desks stand on narrow concrete beams over a deep drop, one row of desks continues up the wall, the corridor outside the door is far too long, one window shows the view from a different height. No new fantasy objects. Calm, quiet, uneasy.
+
+PANEL 4 - OTHERWORLD LEAK: panel 3 plus the surface of reality splitting along a few seams: through the cracks, and only there, a deep starfield; the classroom edges unravel into black gothic thorn tracery growing in pointed arches. About 70 percent of the frame is still readably the same classroom.
+
+RENDERING: executable as TV anime background art, clear value separation, every panel readable at thumbnail size.
+
+AVOID: characters, monsters, gears, metal plates, rust, machinery, iron gates, crosses, starfield in panels 1-3, glitch, chromatic aberration, scanlines, photoreal, watermark, text artifacts.
+```
+Negative：`person, girl, monster, gear, rust, metal plate, machinery, iron gate, cross, cathedral replacing classroom, glitch, chromatic aberration, scanlines, photoreal, watermark, text artifacts`
+
+評估準則：①四格一眼係同一間房；②第 2 格唔改結構都覺得「有人安排過」；③第 3 格冇魔法物件都覺得唔對路；④星空只喺第 4 格裂縫入面；⑤角色放入去仍然讀得清（背景唔搶）。
+
+## 【擱置】R15 美夜子（作者 2026-12-03：美夜子唔需要做）
+依據：`miyako.md` 視覺要點（162cm 倒三角鋼條少年感；蒼白冷膚；深藍／冰藍高柏連體衣玻璃光澤、琉璃腰紗、馬尾尾部冰晶、手袖心口白羽毛、心口羽毛向上＋裙擺向上成 X 型輪廓、星（頭飾）月（耳環）；早期琉璃緞帶＋冰刀，後期雙持現代消光黑衝鋒槍、零裝飾；**龜裂＝紫黑色凍傷／壞死斑塊，唔係歌德尖刺**（刻意例外）；龜裂時髮色黯淡、焦距渙散；鏡中映出 Alpha 線冰封死相，現實外觀完整）。
+AI 暫定（可推翻）：衝鋒槍係設定刻意嘅衝突，保留；「無金屬」只適用於侵蝕本身，唔刪佢支槍。
+Reference：`art/ConceptArt/Characters/Miyako/ConceptArt_Miyako_MagicalGirl.png`。
+```
+Anime production character settei sheet, clean line art with flat cel-shaded color, light neutral grey paper background, small labels. Same character as the reference, same face and costume design. THREE stages left to right plus one mirror panel.
+
+CHARACTER: Miyako, 162 cm, lean boyish inverted-triangle build, very pale cool skin, tired half-lidded eyes. Magical ice-skater form: deep navy / ice-blue high-neck leotard with a glassy sheen, translucent ice-crystal waist cape like a skating skirt, ponytail with ice crystals at the tip, white frost-like feathers on sleeves and chest forming an X-shaped silhouette, star hair ornament, moon earring.
+
+STAGE 1 (early): glass ribbon that hardens into a blade, ice skate blades, ponytail swinging sharply, narrowed hunting-cat eyes, poised mid-glide stance.
+STAGE 2 (later): same costume, dual compact plain matte-black submachine guns with zero decoration (the clash with the dress is intentional), no ribbon, colder and heavier stance; first purple-black frostbite patches on the fingertips.
+STAGE 3 (cracking): NO thorns at all. Large purple-black FROSTBITE and necrosis patches spreading from fingers and toes up the limbs, thin frost crystals on the skin, dull hair, unfocused cloudy eyes, waist cape cracking like thin ice, shoulders sagging.
+MIRROR PANEL: Miyako stands in front of a mirror looking AWAY from it, her real body intact; the reflection shows her frozen dead: heavy purple-black frostbite, frost on skin, hollow glassy eyes, eyes closed to the world.
+
+No gothic thorns, no blood. TV anime cel shading, cold lighting.
+```
+Negative：`gothic thorns, black thorns, vines, blood, gore, wounds, gears, robot, magical decorations on guns, photoreal, watermark, text artifacts`
+評估（待）：同晴香黑刺語言一眼分得開；X 型輪廓同星月保留；第三階段遮住件衫都睇得出壞咗；鏡中同現實對比清楚。
+
+## R14b 晴香侵蝕第二版：侵蝕上身（HYPOTHESIS）
+> 狀態：已出圖，AI 評為基準：`art/ConceptArt/Characters/Haruka/Erosion_2026-12-03/R14b_晴香侵蝕_v2.png`。正式稿要修：第三幕仍有雙長辮（應為碎短髮）；左前臂侵蝕畀大拳套遮住（移上臂）；第二幕臉頰金線太淡。
+衍生自：`R14`（`art/ConceptArt/Characters/Haruka/Erosion_2026-12-03/R14_晴香侵蝕_v1.png`）
+第一版評估（AI，2026-12-03）。保留：三階段同一人、皇冠／愛心／腰帶、袖口花紋由粉紅蕾絲變黑刺蕾絲、腰側傷口透出公屋（最成功）。問題：①第二幕標籤寫金繼龜裂但圖上冇，等於原版；②身體皮膚全部乾淨，第三幕「身體局部尖刺化」冇畫出，黑刺只喺衫同膊頭；③第四幕變長髮華麗版，讀落似升級／黑化婚紗，冇空殼感同代價；④三個站姿表情一樣；⑤拳套似大荷葉袖口，唔似拳套。
+Reference：`R14_晴香侵蝕_v1.png`（衫同配色照跟）、`R07b_身體侵蝕模板_v2.png`（身體侵蝕做法）。
+```
+Edit the reference character sheet. Keep the same character, costume design, colours, three-stage layout and the waist-wound window. Change ONLY the following:
+
+STAGE 1: clearly visible thin glowing gold kintsugi cracks across one cheek, the collarbone, one shoulder and one thigh. Eyes flat like glass beads, no highlight. Posture still upright.
+STAGE 2: the erosion is ON HER BODY, not only the clothes: the whole left forearm and hand and the right lower leg are turned into symmetric black gothic thorn tracery (pointed arches), gold cracks running into black veins up the neck. Short ragged wolf cut. One shoulder drops, weight uneven, tired strained expression.
+STAGE 3: she looks like an empty shell, NOT a more glamorous upgrade: about half of her body is black gothic stone tracery; an open pointed-arch hollow in her chest showing a starry void; the dress is thinner and torn into black lace instead of bigger; long white hair hangs limp and flat; arms hang loose, head slightly tilted, blank gentle face looking past the viewer; a few of Yu's black fluid strands merging into her side.
+All stages: the gloves read clearly as padded BOXING GLOVES with heart emblem.
+
+No metal, no gears, no blood. TV anime cel shading.
+```
+Negative：`metal, gear, machinery, rust, blood, gore, glamorous power-up, wedding dress, clean flawless skin, identical poses, photoreal, watermark, text artifacts`
+評估（待）：遮住件衫淨睇個身都分得出三階段；第四幕睇落係「冇咗嘢」唔係「升咗級」。
 
 ## R14 晴香魔法少女形態：四幕侵蝕（HYPOTHESIS）
 依據：`haruka.md` L327–355（公主＋女武神＋拳擊手；愛心 motif；粉白深紫；高領長外套＋外露肩＋短裙；袖口下擺愛心放射花紋；後背大蝴蝶結＋垂落心形吊飾；視覺演變表：第二幕髮色暗淡＋玻璃珠眼＋早期龜裂紋章／第三幕碎剪短髮 Wolf Cut 帶刺＋魔法服破損＋身體局部歌德尖刺化／第四幕純白髮＋近透明瞳＋融合夕嘅黑色元素、空殼感加神性）；L344 傷口唔流血，透出集體潛意識（後巷、公屋、陌生人生活碎片）。套用基準：`R07b_身體侵蝕模板_v2.png`（金繼金線→黑刺→服裝原地變黑刺蕾絲）、`R06c`（魔法＝具現化可愛物件）。

@@ -4,6 +4,8 @@
 任何新 session、context 壓縮後、或者換電腦之後，都**不得**靠記憶直接續做。
 
 ## First read order on every fresh session
+**構思劇情要求（構思／幫我諗某段戲、某場、某條線）唔適用呢個次序：第一個工具調用直接係 `story-breaking`；下面文件、任務板同舊 threads 喺有初步構思之後先按需要讀。**
+
 1. `canon/_working/PROJECT_STATUS.md`
 2. `canon/_working/NEXT_ACTION.md`
 3. `canon/_working/QUESTION_QUEUE.md`
@@ -21,7 +23,7 @@
 - 唔可以未更新 state files 就宣稱本輪完成
 
 ## Skill 一定要叫＋一定可追溯（硬規則，2026-10-31 作者要求）
-- **叫 skill：** 任何故事工作（包括「繼續」「返主線」「改呢度」「睇下」）第一個動作＝叫 `story-work-flow` 歸位（`story-router` 規則）並出帶 `work` 嘅 `ui:status`；跟住按情況叫合適 skill（路由見 `story-router`；層級角度同批核關卡見 `story-orchestrator`「Angle Basis Rule」「Beat Layer Completeness Gate」）。**未叫＝未開工，唔可以出建議、問題卡或批核卡。** 例外只限純閒聊或純問 skill 規則本身，要一句講明。
+- **叫 skill：** 任何故事工作（包括「繼續」「返主線」「改呢度」「睇下」；**構思劇情要求除外：第一個動作＝`story-breaking`，歸位、`ui:status`、任務板喺交出構思嗰陣先處理**）第一個動作＝叫 `story-work-flow` 歸位（`story-router` 規則）並出帶 `work` 嘅 `ui:status`；跟住按情況叫合適 skill（路由見 `story-router`；層級角度同批核關卡見 `story-orchestrator`「Angle Basis Rule」「Beat Layer Completeness Gate」）。**未叫＝未開工，唔可以出建議、問題卡或批核卡。** 例外只限純閒聊或純問 skill 規則本身，要一句講明。
 - **可追溯：** 每個層級產出、建議、批核卡背後要有 `TRACE` 行：`用咗 skill｜角度模式（TARGETED／FULL）｜揀咗角度＋點解｜跳過角度＋點解風險低｜核對咗邊啲原文（檔:行）｜盲審 有／無｜日期`。寫入產出檔檔頭＋`QUESTION_MATRIX.md` 對應 row（寫明故事位置）＋`SESSION_LEDGER.md`。只喺 chat 提過＝冇做。
 - **層級批核：** 請作者批一層（Act／Sequence／Beat／Scene…）之前，必先有覆蓋狀態行（過咗幾多角度、盲審有冇做、幾多格仍然薄、版本一致性核對結果）。未完成標 `INCOMPLETE_SCAN`，只可出補件卡，唔可出批核卡。唔可以用「完整考慮晒」一句帶過。
 
@@ -72,6 +74,7 @@ Script（對白 / 鏡頭 / timing）
 - `QUESTION_MATRIX.md` = 多角度拆題表，可追溯問題來源
 
 ## Mode rules
+- 構思某段戲／某場／某條線（創作要求）-> `story-breaking` 直接創作，唔係搵返現有場景叫作者揀
 - Story ideation / outline / arc / reveal / theme / section development -> Story Room / Question Engine
 - Source inventory / register / sectioning / audit -> Canon Pipeline
 - Candidate / duplicate / conflict / ownership / author gate -> Atom Gate

@@ -2,11 +2,11 @@
 
 ## Purpose
 
-> **工作流管家先行（2026-10-19，作者要求）：** 任何工作要求開工前，先用 `story-work-flow`：歸位（屬於工作樹邊度，冇就喺 TASK_BOARD 開新工作）、出帶 `work` 嘅 `ui:status`；新工作先拆步驟（份量輕／中／重、◆ 停低）畀作者批；之後一步一步做，每步出 `ui:step`，跟作者定嘅節奏停低或者繼續。故事內容照舊由本 skill／專科 skill 處理。
+> **工作流管家先行（2026-10-19，作者要求）：** 任何工作要求（構思劇情除外，直接 `story-breaking`）開工前，先用 `story-work-flow`：歸位（屬於工作樹邊度，冇就喺 TASK_BOARD 開新工作）、出帶 `work` 嘅 `ui:status`；新工作先拆步驟（份量輕／中／重、◆ 停低）畀作者批；之後一步一步做，每步出 `ui:step`，跟作者定嘅節奏停低或者繼續。故事內容照舊由本 skill／專科 skill 處理。
 Classify the user's request and select a workflow mode. The router must keep the assistant useful: not too verbose, not too passive.
 
 ## Default Entry (Patch 3)
-Ordinary natural-language story requests route into `story-orchestrator` first — the user should never need to know which specialist skill to invoke manually. Direct specialist invocation is only for the AI's own internal routing after the orchestrator (or a mode below) has already classified the task.
+Ordinary natural-language story requests (except story ideation, which goes straight to `story-breaking`) route into `story-orchestrator` first — the user should never need to know which specialist skill to invoke manually. Direct specialist invocation is only for the AI's own internal routing after the orchestrator (or a mode below) has already classified the task.
 
 ## Modes
 
@@ -79,10 +79,10 @@ Use when the user wants a whole Act / Sequence developed, restructured or "broke
 - 發展／重構呢一幕、呢段點行會更好
 - 有冇更好嘅安排、可唔可以挑戰大綱
 - 幫我 break 呢段故事、出兩條故事路線
-- 想一段戲有人味／生活感／日常氣氛、加角色相處細節（→ story-breaking「生活質感」）
+- 構思某段戲／某場／某條線（→ story-breaking 直接創作，唔係搵返現有場景叫作者揀）
 
 Call chain:
-`context-manager → source-recovery-gate (as needed) → story-breaking → story-co-design-discussion for author decisions`
+`story-breaking (first; it gathers only the facts it needs, compares with outline/threads after ideating) → story-co-design-discussion for author decisions`
 
 Rules:
 - Creative exploration, not audit: do NOT apply the 28-angle Registry, Gap Admission Gate or Existing Carrier First to the routes themselves; ideas are `OPPORTUNITY` candidates. Facts still go through source recovery.

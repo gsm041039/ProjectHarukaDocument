@@ -199,7 +199,7 @@ def cmd_threads():
         print(f"{f.name} [{head.get('status','?')}] {head.get('title','')} | next: {head.get('next','')} | updated: {head.get('updated','')}"); n += 1
     print(f'{n} thread(s)')
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('--about', nargs='*'); ap.add_argument('--as-of'); ap.add_argument('--from', dest='frm'); ap.add_argument('--to'); ap.add_argument('--kind', nargs='*')
+    ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('--about', nargs='*'); ap.add_argument('--as-of', choices=ORDER); ap.add_argument('--from', dest='frm', choices=ORDER); ap.add_argument('--to', choices=ORDER); ap.add_argument('--kind', nargs='*')
     ap.add_argument('--plans', action='store_true'); ap.add_argument('--superseded', action='store_true'); ap.add_argument('--only-superseded', action='store_true'); ap.add_argument('--id'); ap.add_argument('--grep'); ap.add_argument('terms', nargs='*'); ap.add_argument('--top', type=int)
     a = ap.parse_args()
     {'fill': cmd_fill, 'check': cmd_check, 'threads': cmd_threads, 'facts': lambda: cmd_facts(a), 'probe': lambda: (cmd_probe(a), _oq_pointer(a))}.get(a.cmd, lambda: (cmd_q(a), _oq_pointer(a)))()

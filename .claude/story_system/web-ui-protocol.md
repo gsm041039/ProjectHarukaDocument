@@ -26,7 +26,7 @@ PROTOCOL_VERSION: 1
 |---|---|---|
 | `mini-log` | 每次主要回應尾（取代純文字 Mini Log 嘅顯示；markdown 版照寫） | `skills_used[]`, `done[]`, `pending[]`, `blocked[]`, `next` |
 | `author-decision` | Director-Facing Display Format 嘅問題 | `happened`, `why_now`, `my_view`, `consequences`, `question`, `options[]`（`name`, `what_happens`, `why`, `cost`, `given_up`, `difference`）, `recommended` |
-| `status` | **每個對話開始做嘢、同埋轉做另一件工作嗰陣必出**（網頁會釘喺對話頂做「🛠️ 做緊」條，冇就唔顯示） | `doing`（白話：而家做緊咩）, `because`, `stop_at?`, `layer?`, `task`（白話：屬於邊件工作，例如「Demo 試點・場景設計」；唔用內部編號）, `work`（**機器用、唔顯示**：TASK_BOARD 嘅 task ID，或者 pipeline `<tracker 檔>#Stage N`；網頁靠佢將對話永久掛去嗰件工作，對話頂「📋 工作進度」卡就顯示嗰件工作嘅狀態同進度。冇對應 task 就先喺 TASK_BOARD 開一個） |
+| `status` | **每個對話開始做嘢、同埋轉做另一件工作嗰陣必出**（構思劇情要求：交出構思嗰陣先出，唔好為咗佢先讀任務板）（網頁會釘喺對話頂做「🛠️ 做緊」條，冇就唔顯示） | `doing`（白話：而家做緊咩）, `because`, `stop_at?`, `layer?`, `task`（白話：屬於邊件工作，例如「Demo 試點・場景設計」；唔用內部編號）, `work`（**機器用、唔顯示**：TASK_BOARD 嘅 task ID，或者 pipeline `<tracker 檔>#Stage N`；網頁靠佢將對話永久掛去嗰件工作，對話頂「📋 工作進度」卡就顯示嗰件工作嘅狀態同進度。冇對應 task 就先喺 TASK_BOARD 開一個） |
 | `progress` | 層／階段有變（入咗新 layer、開始新 stage）時；網頁右邊「而家喺邊」面板會亮起對應層 | `layer`（baseline／act／sequence／beat／scene／dialogue／script）, `stage`, `task?` |
 | `step` | **開始同做完每一步嗰陣**（`story-work-flow`）：對話頂步驟列即刻轉；`weight` 會令網頁換 model（`ui_config.json` `step_models`，重／◆ 最低 sonnet，作者手揀 model 就唔換） | `work`, `step`（`Stage N`）, `status`（in_progress／done／waiting／blocked）, `weight?`（輕／中／重）, `gate?` |
 | `next` | **每次主要回應尾必出**（放喺 mini-log 之後）：2–4 個建議下一步，作者撳一下就會送出 | `suggestions[]`（`label` 白話動作名, `why` 一句點解建議＋代價, `prompt?` 撳咗之後送畀你嘅完整指示），`discuss?` 有呢欄＝呢個建議係開一場自動討論：網頁開設定頁預填 `{topic, range, stop, links[{id,title,file}], skill?, roles?[]}`，作者撳開始先收費；幾時建議、點砌見 `story-auto-discussion` skill） |

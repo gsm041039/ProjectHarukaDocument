@@ -810,3 +810,203 @@ src: chat 作者回覆 2026-12-02
 text:
 > 「2」（三個候選：外部觸發先郁／冇食早餐嘅伏筆／手微抖；作者揀第二個）
 note: 場一出門時早餐擺喺枱面冇食；之後第 5、11 個 beat 嘅「冇食早餐啫」有種低。CDL-350 係操同美夜子，唔涉晴香，冇衝突（AI 已核）。驚係咪仍要另外睇到、早餐點呈現（擺低定食一啖）＝Scene 層，未定。作者同時提出：學校輕互動／氣氛 beat 幾時諗（見場景稿）。
+
+## F-FB-66 作者意圖：「因為我唔開心嘅時候都想有人咁對自己」呢類說話，要經歷過大傷痛先講得出——唔係晴香，得美夜子
+kind: author_intent
+about: 美夜子, 晴香
+time: A1-A4
+status: current
+authority: FB 作者選項卡自己寫 2026-12-04（未登記為決定）
+revisable: open
+src: chat 作者回覆 2026-12-04
+text:
+> 「我認為係經歷過大傷痛既人先講得出,好明顯晴香唔係, 我認為係得美夜子講得出」
+note: 只係講邊個講得出呢句；講畀邊個聽、喺邊場、幾時講，作者未定。
+
+## F-FB-67 作者描述：維多利亞之淚係眼淚形狀嘅大鐘
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-04（canon 07／06 未寫呢個造型，未 writeback）
+revisable: open
+src: chat 作者回覆 2026-12-04
+text:
+> 「???維多利亞之淚係好似眼淚形狀既大鍾」
+note: AI 讀「大鍾」＝鐘（bell），唔係時鐘；懸掛方式、會唔會響、幾時響未定。
+
+## F-FB-67 作者揀：廢棄地鐵站嗰晚美夜子唔答「點解」，好後先講出「我唔開心嘅時候都想有人咁對自己」嗰個意思（暫定）
+kind: author_intent
+about: 美夜子, 晴香
+time: A2-A4
+status: current
+authority: FB 作者選項卡 2026-12-04（暫定；未登記為決定，唔入 canon）
+revisable: open
+see: F-FB-66
+src: chat 作者選項卡 2026-12-04
+text:
+> 「嗰晚唔答，好後先講（建議）」
+note: 地鐵站嗰晚指 CDL-191 嗰場。幾時講、對住邊個講（晴香可唔可以仲聽到）、確實字句未定；嗰晚晴香有冇開口問、美夜子點帶過屬 Scene 層，未定。
+
+## F-FB-68 作者確認：demo 冇彩同桐生健；成個學校得健知道同記得晴香變過身
+kind: author_intent
+about: 晴香, 桐生健, 彩, 世界
+time: A1
+status: current
+authority: FB 作者 chat 2026-12-04（demo 範圍；未 writeback canon）
+revisable: open
+see: rule-reality-stitching
+src: chat 作者回覆 2026-12-04
+text:
+> 「demo 入面，彩同桐生健唔存在, 成個學校得健係知道同記得晴香變過身」
+note: AI 讀法：demo 冇咗健，所以 demo 學校入面冇人知道或記得晴香變過身（同現實縫合設定相容）。連帶：美夜子想消除健記憶、晴香阻止兼貼膠布嗰場（CDL-088 膠布哲學第一層）唔喺 demo。
+
+## F-FB-69 作者揀：demo 返學過場——同學記得有魔法少女、傾佢，但唔知係晴香；晴香被笑走得最快
+kind: author_intent
+about: 晴香, 世界
+time: A1
+status: current
+authority: FB 作者 chat 2026-12-04（demo 範圍；未 writeback canon）
+revisable: open
+see: F-FB-68, rule-reality-stitching
+src: chat 作者回覆 2026-12-04
+text:
+> 「啱,用「走先嗰個」，放入返學過場, 仲有佢地有討論魔法少女既事,因為佢地係記得,只係唔知係晴香」
+note: 更正 AI 之前當「旁觀者唔記得有人救」係未核：佢哋記得有魔法少女。「晴香笑住認」係 AI 提出、作者接受嘅構思。對白字句屬 Scene／Dialogue 層，未定。
+
+## F-FB-68 作者反饋：暖說話只借思路（普通說話底下係講者自己嘅傷），唔好照搬同一個場面；紫音「你只係行開咗一陣啫」較好
+kind: feedback
+about: 紫音, 操, 美夜子
+time: A1-A4
+status: current
+authority: FB 作者回覆 2026-12-04（欣賞唔等於批准；唔入 canon）
+revisable: open
+see: F-FB-66
+src: chat 作者回覆 2026-12-04
+text:
+> 「我唔係想你跟我一樣個背景,你係可以用依個思路,但係唔係情況一皮」「紫音嗰句好啲」
+note: 紫音嗰句係 AI 提嘅草稿場面（有人怪自己行開咗），未定位、未批。
+
+## F-FB-51 作者意圖：主題要強調「允許自己悲傷」；晴香同彩分裂出另一人格嘅重要原因之一＝冇允許到自己悲傷
+kind: author_intent
+about: 晴香, 夕, 彩, 黑奏
+time: A1|A2|A3|A4
+status: current
+authority: FB 作者對話 2026-12-05（尚未登記為決定）
+revisable: open
+src: chat 2026-12-05
+text:
+> 「我想個主題強調強樣嘢就係要允許自己可以悲傷（或者係用更通用說法）,而且要加入重要劇情係晴香同彩之所以會產生另一個人格好大原因就係冇允許到自己既悲傷」
+note: 討論同出處見 threads/permission_to_grieve.md。措辭、同總主題「態度 vs 命運」嘅關係、劇情落點未定。
+
+## F-FB-52 作者回答：「容許自己難過」比原有主題更易講、更易寫成故事，唔一定取代；晴香都係冇允許自己悲傷先會分裂，可能要加佢死頂嘅情節
+kind: author_intent
+about: 晴香, 夕
+time: A1|A2|A3|A4
+status: current
+authority: FB 作者選項卡自由回答 2026-12-05（尚未登記為決定）
+revisable: open
+src: chat 2026-12-05（T-026）
+text:
+> 「可以討論，因為更令讀明白或者係更易寫成故事，唔一定要取代，只係𠵱個方向比原有更易講，我認為晴香都係冇允許到自己悲傷先會係咁，可能要加入佢死頂嘅情節？」
+note: 暫定讀法＝「容許自己難過」做講故事嘅前台主題，「態度」做底層（未批）。相容位：04_timeline L61 夕＝Alpha 記憶被剝離；haruka.md L71／L81（CDL-355/347）；haruka.md L125 後段第一次為自己喊（現成 payoff）。
+
+## F-FB-53 作者揀：晴香五歲同後段都死頂；難點＝五歲小朋友唔俾自己喊嘅原因好難表達，要更多鋪排
+kind: author_intent
+about: 晴香
+time: A1|A2|A3|A4
+status: current
+authority: FB 作者選項卡自由回答 2026-12-05（尚未登記為決定）
+revisable: open
+src: chat 2026-12-05（T-026）
+text:
+> 「1，但係有個難題就係好難表達一個5歲小朋友有咩原因唔俾自己喊，可能要更多鋪排」
+note: 五歲具體原因同鋪排未定；候選見 threads/permission_to_grieve.md。
+
+## F-FB-54 作者回答：膠布約定＋「喊咗佢就唔返」兩樣一齊；但五歲難有「唔喊」呢個心理毛病，應該係長期影響，可能背景要再慘啲
+kind: author_intent
+about: 晴香
+time: A3|A4
+status: current
+authority: FB 作者選項卡自由回答 2026-12-05（尚未登記為決定）
+revisable: open
+src: chat 2026-12-05（T-026）
+text:
+> 「1加2，但係唔喊𠵱個性格應該係長期心理影響先令佢有𠵱個性格，好難講得通5歲有𠵱個心理毛病，一係背景設定要再多啲慘啲」
+note: 約定方向已揀；長期成因（重複儀式 vs 加重背景）未定。
+
+## F-FB-55 作者揀：五歲晴香忍住唔喊嘅長期成因＝重複嘅溫柔儀式（唔加重童年背景）
+kind: author_intent
+about: 晴香, 美夜子
+time: A3|A4
+status: current
+authority: FB 作者選項卡 2026-12-05（尚未登記為決定）
+revisable: open
+src: chat 2026-12-05（T-026）
+text:
+> 「重複嘅溫柔儀式（建議）」
+note: Alpha 線：姊姊成日出門，貼膠布「貼住就唔好喊，我返嚟幫你撕」，次次返嚟；最後一次喺面前死，晴香繼續忍→改寫世界＋夕。後段自己撕、第一次為自己喊（haruka.md L125）。未定：姊姊出門原因；美夜子記唔記返；花子同死點呈現。
+
+## F-FB-70 作者答：晴香膠布約定入面，姊姊成日出門＝返學；主題討論要喺全作層面傾，唔好鑽細位
+kind: author_intent
+about: 晴香, 美夜子, 主題
+time: A3|A4
+status: current
+authority: FB chat 2026-12-06（尚未登記為決定）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「姊姊點解成日出門?因為要返學囉.仲有依個明明係重要大討論黎,你講D咁細既位?」
+note: Alpha 線美夜子 26 歲（04_timeline L52），「返學」係教書定讀研未定，唔阻方向。日日返學＝儀式次數多、極日常。
+## F-FB-71 作者：由成個魔法少女制度講「允許悲傷」——消滅屍骸係好心做壞事，情緒冇正確釋放
+kind: author_intent
+about: 主題, 魔法少女制度, 屍骸
+time: A1|A2|A3|A4
+status: current
+authority: FB chat 2026-12-06（尚未登記為決定）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「魔法少女所做既事(消滅魔法屍骸)係好心做壞事,即係佢地其實係一直令世界/人既情緒冇得到正確既釋放,因為晴香既心願令世界產生唔希望別人難過既魔法少女」「依家中間未有任何連結或者設定可以討論依個命題」
+note: 「冇喊嘅眼淚唔會消失」作者表示唔明，改講白話。
+## F-FB-72 作者收主幹：晴香「唔想任何人再喊」嘅願望寫入成個魔法；制度層根基仲要加強
+kind: author_intent
+about: 主題, 晴香, 魔法少女制度
+time: A1|A2|A3|A4
+status: current
+authority: FB chat 2026-12-06（作者收主幹；尚未登記為決定，未寫 canon）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「「晴香唔俾自己喊嘅約定寫入咗成個魔法」呢條主幹，我收, 應該話佢係唔想任何人再喊」「未有好強既根基,要再討論強化連接現有設定」
+## F-FB-73 作者同意三層責任；要一條可追查、正反都解釋到、黑奏睇穿利用嘅「打屍骸冇釋放」規則
+kind: author_intent
+about: 主題, 黑奏, 屍骸, 魔法少女制度
+time: A1|A2|A3|A4
+status: current
+authority: FB chat 2026-12-06（尚未登記為決定，未寫 canon）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「要再有更清楚可追查既rule最好結果左右要解釋到, 仲有依個位係令黑奏計劃成功既位或者係世界變得更近未日既位, 係黑奏睇得到而利用」
+> 「帝國本身想壓住情緒；晴香嘅願望令呢件事變成世界規則；每個人再自己揀用唔用…」「同意」
+## F-FB-74 作者定向：黑奏由頭刻意設計打屍骸抬高水位；要核時間線衝突
+kind: author_intent
+about: 黑奏, 屍骸, 時間線
+time: A1|A2|A3|A4
+status: current
+authority: FB chat 2026-12-06（尚未登記為決定，未寫 canon）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「黑奏由頭刻意設計，核對返同現有時間線有冇衝突」
+## F-FB-75 作者定向：愛莉濾心做主題核心，同晴香、黑奏做鏡像；要討論黑奏害死花子美夜子嘅舊稿同新設定有冇關
+kind: author_intent
+about: 愛莉, 晴香, 黑奏, 主題
+time: A1|A2|A3|A4
+status: current
+authority: FB chat 2026-12-06（尚未登記為決定，未寫 canon）
+revisable: open
+src: chat 2026-12-06（T-026）
+text:
+> 「將愛莉濾心做主題核心，同晴香、黑奏做鏡像, 仲有可以討論黑奏檔案有一段舊稿講佢害死花子同美夜子係唔係同新設定有關係」

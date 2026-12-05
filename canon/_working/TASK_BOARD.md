@@ -31,7 +31,7 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 | T-018 | 全作宏觀診斷：提出所有故事問題同漏洞（7 條根因，DRAFT）；待作者揀先攻邊條上游 | 等作者 | — | `canon/_working/story_construction/HOLISTIC_PROBLEM_GAP_SWEEP_2026-11-14.md` | YES | 2026-11-18 | 全作（跨幕）・宏觀審視 |
 | T-019 | 情緒設定深化（DRAFT 討論）：①「觀察自我→理解痛苦→走出傷痛」點具現化；②大石壓落嚟／內心空洞／心如刀割／滲出嚟嘅情緒點具現化；③情緒力量強弱係咪「內心強大」、點定義（借榮格個體化強度？）；承接 T-015 押後題目（將練習內化成玩家可感知機制）；已揀：個體化強度＝同自己痛苦嘅距離同接觸質素、具現化目的＝令玩家認出「我都試過」、載體＝晴香睇到旁人（DRAFT）；待作者講清大石／空洞意思 | 進行中 | — | `canon/_working/story_construction/EMOTION_EMBODIMENT_INDIVIDUATION_STRENGTH_DRAFT.md`、`canon/12_philosophy_and_systems.md`、`canon/01_world_rules_and_costs.md`、`canon/_working/story_construction/MISAO_SELF_MONITORING_PSYCHOLOGY_DRAFT.md` | YES | 2026-11-20 | 全作・情緒系統 |
 | T-020 | 00_Story_Brief.html 按最新 canon＋決定紀錄同步（story-static-site-sync；先快照、出改動清單、分類安全／要批） | 完成 | — | `00_Story_Brief.html`、`00_Story_Brief.md`、`canon/_working/CANON_DECISION_LOG.md` | NO | 2026-11-22 | 工具・Brief 同步 |
-| T-021 | Demo 試點・場景設計（每場想要咩／阻力／轉折／走位／對白定動作分工）；前置：Beat 層未批，先盤點；作者2026-11-23揀「先批 Beat 層」，場景設計等 T-001 批咗先開 | 暫停 | — | `canon/_working/demo_pilot/DEMO_PILOT_TRACKER.md`、`canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V4_1.md` | YES | 2026-11-22 | Demo 試點・場景設計 |
+| T-021 | Demo 試點・場景設計（每場想要咩／阻力／轉折／走位／對白定動作分工）；前置：Beat 層未批，先盤點；作者2026-11-23揀「先批 Beat 層」，場景設計等 T-001 批咗先開 | 進行中 | — | `canon/_working/demo_pilot/DEMO_PILOT_TRACKER.md`、`canon/_working/demo_pilot/beat_rederive_v4/BEAT_LAYER_V4_1.md` | YES | 2026-11-22 | Demo 試點・場景設計 |
 | T-022 | AI 自主管理創作研究（幾時問／保存未決問題／下一輪思考／幾時收工）：研究現成 skill，隔離環境最小整合＋跨 Session 驗證；唔改 canon | 進行中 | — | `canon/_working/tasks/T-022.md`、`/d/Projects/_HarukaABTest6` | YES | 2026-11-24 | 工具・創作自主管理 |
 | T-023 | AI 故事資料架構研究＋小型 prototype（自主推進；限量樣本；含真實創作驗證；唔改 canon） | 完成 | — | `canon/_working/tasks/T-023.md`、`canon/_working/narrative_data_architecture/` | NO | 2026-11-26 | 工具・AI 敘事資料架構 |
 | T-025 | 宏觀查：點解魔法少女要怕俾人認出身份（光幕已模糊樣貌；全作只有晴香偶像雙重身份係真秘密；demo 已改「怕大人知會倒低」；美夜子擋鏡頭已揀「本能擋歡呼＋藉口掩蓋代價」） | 完成 | — | `story_kb/threads/identity_secrecy.md`、`canon/02_glossary.md`、`canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | NO | 2026-12-01 | 全作・世界設定核對 |
@@ -43,3 +43,4 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 
 
 
+| T-026 | 全作主題：允許自己悲傷；晴香／夕、彩／黑奏分裂源自冇得悲傷（作者 2026-12-05 提出） | 等作者 | — | `story_kb/threads/permission_to_grieve.md` | YES | 2026-12-05 | 全作・主題 |

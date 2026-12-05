@@ -465,3 +465,4 @@ TRACE：story-work-flow、story-orchestrator｜TARGETED｜揀咗：因果鏈、�
 | DEMO3-B15 | Demo 新第 15 個 beat（`BEAT15_GROUP_PHOTO_TOOTH_WALKTHROUGH_2026-12-02.md`、`DEMO_BEAT_LIST.md`）| 28 行 FULL＋搵缺口＋接駁＋跨度＋開場位置＋點解係而家＋冇後面 beat 測試 | 見檔 §10；NOT_RELEVANT：15（私人課室）、23（過場） | 作者揀 F-FB-56 | 2026-12-02 |
 
 | DEMO3-SEQ | Demo 三人版 Sequence 層（`DEMO_SEQUENCE_MAP_3P_2026-12-02.md`、`DEMO_BEAT_LIST.md`）| TARGETED：結構、節奏、知情、因果、玩家操作、製作量、功能重複 | NOT_RELEVANT：導演／對白／美術（Sequence 層不入）；玩家操作 NEEDS_AUTHOR | 作者揀四場；F-FB-62／63 | 2026-12-02 |
+| M-THEME-GRIEVE-01 | 全作主題／晴香、彩分裂成因（`story_kb/threads/permission_to_grieve.md`） | TARGETED：Theme、Growth、Reveal、Canon、Setup/Payoff | 方向已揀（膠布約定＋重複儀式）；姊姊出門原因、記返時機、結局「陪痛唔代痛」未定 | F-FB-51–55 | OPEN（DRAFT） |
