@@ -1,4 +1,6 @@
 # Demo 分場層（Sequence）三人版
+
+> **REVALIDATE_REQUIRED（2026-12-08）：** beat 清單加咗主題線內容（見 `DEMO_BEAT_LIST.md` 本 beat 行），本檔正文未跟。
 `[DRAFT / 暫定 — pending full-story beat lock]` ｜ PILOT ｜ 2026-12-02 ｜ 作者批核：2026-12-02 批暫定版（F-FB-64）；針帳待 Beat 層覆核
 衍生自：`DEMO_BEAT_LIST.md`
 取代：`DEMO_SEQUENCE_MAP.md`（2026-10-27 四人版，含紫音入隊，已過時）

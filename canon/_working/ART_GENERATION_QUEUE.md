@@ -8,7 +8,7 @@
 | 輪 | 圖 | 解決咩 | 對應 | 狀態 |
 |---|---|---|---|---|
 | R11 | 屍骸真貌：雜兵 vs 精英 | 戰鬥最常見兩級；濾鏡版已有（戰鬥員／半溶） | CB-005 | `PROMPT_ISSUED` |
-| R17b | 維多利亞之淚：眼淚形大鐘（廣場全景＋鐘底仰視＋地下紅光） | 全作最大地標；之後四狀態、處決場、決戰場跟佢 | CB-401 | `PROMPT_ISSUED` |
+| R17g | 維多利亞之淚：長身黑色、散發光芒 | 機械聖堂方向大致啱，只改形狀、顏色、光 | CB-401 | `PROMPT_ISSUED` |
 | R16 | 世界強度階梯：同一間課室四級（日常→願望覆層→空間唔對→非現世滲漏） | 所有地點背景嘅共通規則：現實可以變形到幾盡、星空幾時先出 | 之後全部地點稿 | `PROMPT_ISSUED` |
 | R08 | 屍骸：維多利亞之淚下嘅怪物外觀 vs 真貌 | 玩家同市民見到嘅屍骸未有設計（作者 2026-12-01 指出） | CB-016、CB-001、CB-003 | `SUPERSEDED`（作者 2026-12-01：歌德黑刺＝真貌，怪物外觀要另一套語言；方向揀緊） |
 
@@ -213,7 +213,118 @@ Negative：`human face on monster, humanoid monster, zombie, rotting flesh, gore
 評估：怪物完全冇人形但一睇係同一套黑鐵／星空／碎鏡物料；求救型同拒絕型靠姿態分得開；鏡中真貌同參考稿一致；疊圖令人明白「人喺入面」。
 解鎖：所有屍骸怪物外觀（雜兵／精英、六個變體、兒童屍骸、屍骸潮）。
 
-## R17b 維多利亞之淚：眼淚形大鐘（HYPOTHESIS）
+## R17g 維多利亞之淚：長身黑色、散發光芒（HYPOTHESIS）
+依據：F-FB-81、F-FB-82。第一次結果（`art/ConceptArt/Environment/R17g_試1_唔過_闊身銀金.png`）唔過：仍然闊身（闊≈高）、銀灰配大量金、光由天上落。改法：**唔俾參考圖**（沿用舊圖構圖會鎖死闊身同金色），顏色同比例寫喺最前，拆走兩側外拱。
+
+```
+A TALL, NARROW, JET-BLACK tower that radiates light. Anime TV series key art, clean detailed line art with cel shading, 16:9, one single image.
+
+PROPORTION: the tower is shaped like one elongated water drop, twice as tall as it is wide. It stands in the centre and occupies only the middle third of the frame width, but nearly the full frame height: long tapering needle tip, smooth continuous teardrop outline, modest rounded belly low down, narrow rounded base. No side wings, no outer arches or buttresses sticking out beyond the drop outline.
+
+COLOR: the whole structure is BLACK metal, black gears, black bells, black hooded statues. Only hair-thin dull gold edges separate the layers. No silver, no golden surfaces.
+
+DESIGN: a clockwork gothic cathedral. Its surface is layered horology: deep interlocking gears, stacked pointed arches, a long central pendulum, rows of bells, tiers of hooded guardian statues, one great rose-window clock on the belly, a tall portal at the top of a narrow ceremonial stair.
+
+LIGHT: the tower itself is the only light source, an artificial sun. White-gold light blazes from the clock and from inside through every gap, and long straight rays burst outward from BEHIND AND WITHIN the tower in all directions into a dim grey-violet daytime sky. No sunlight or sunbeams from above or from the clouds.
+
+SCENE: frontal symmetrical low view; hundreds of tiny people stand in silent rows with heads bowed; two rows of tall candelabra along the axis; Hong Kong 1980s-1990s tenements and violet glass canopies on both sides, hills behind. Wide open sky on both sides of the tower. Reverent and overwhelming.
+```
+Negative：`wide building, dome, bell shape, onion, side arches, flying buttresses, silver, golden tower, white statues, sunbeams from sky, sun rays from top, thorns, horror, night, neon, text, watermark`
+
+評估準則：①塔高約為闊嘅兩倍，兩邊見到大片天；②第一眼係黑色；③光線由塔中心向外放射；④仲睇到機械層次；⑤仍然係水滴、仍然係香港。
+
+## 【作廢】R17f（作者 2026-12-08：要長身、黑色、有光芒；方向大致啱）
+## R17f 機械大聖堂（勿再生成；內容由 R17g 沿用）
+依據：F-FB-78～81。R17e 結果：水滴輪廓、大尺度、玫瑰窗鐘面、深槍灰配金可留；唔過：表面太平滑冇機械感、底部分格令主圖唔係一張完整畫、仲未似宗教建築咁莊嚴（正面一座大門配空廣場，似紀念館）。Reference：`art/ConceptArt/Environment/R17e_維多利亞之淚_v1_太平滑.png`（**只跟上半部大圖嘅水滴輪廓、玫瑰窗鐘面位置、香港廣場**）。
+
+```
+Anime TV series key location art, clean detailed line art with cel shading, 16:9, ONE single full-frame image, no panels, no inset strip. Reference image: keep only the water-drop silhouette, the rose-window clock position and the Hong Kong plaza from the large upper picture.
+
+THE LANDMARK: "Victoria's Tear", a colossal clockwork cathedral shaped as one water drop. The WHOLE building is in frame, pointed tip to rounded bottom, with only a little sky above the tip. Dark gunmetal with aged brass and thin gold.
+
+MECHANICAL COMPLEXITY (essential, nothing smooth): the entire surface is built from layered horology. Gothic tracery IS the mechanism: huge interlocking gear wheels set deep inside the arches, rose windows made of concentric rotating rings, vertical shafts and piston rods running up the ribs like organ pipes, a giant pendulum visible in a tall central slit, escapements, counterweights on heavy chains, rows of small bells in open galleries, flying buttresses that are jointed mechanical arms. Several depths of structure: you see into the interior through openwork. Precise, ordered, symmetrical, like an astronomical clock the size of a mountain.
+
+RELIGIOUS SOLEMNITY: it is a place of worship. Strict frontal one-point symmetry; a long wide ceremonial stair rising to a towering multi-layered portal; tiers of identical hooded guardian statues in niches; the great rose-window clock above the portal glows as a halo-like sun, the single strongest light; shafts of pale light fall through high haze onto the plaza; two straight rows of tall unlit-flame candelabra line the central axis; hundreds of tiny people stand in silent ordered rows facing it with heads bowed. Low camera on the central axis. Sky subdued and pale, the plaza in deep calm shadow. Reverent, silent, overwhelming.
+
+SETTING: Hong Kong 1980s-1990s tenements and violet glass canopies small along both far edges, hills behind.
+
+AVOID: smooth plain surfaces, simple arches only, split panels, cropped tip, cheerful tourists, flowers, banners, real-world religious symbols, crosses, rust, scrap metal, steampunk pipes and goggles clutter, factory, horror, ruins, battle, blood, night, neon, photoreal, text, watermark.
+```
+Negative：`smooth surface, minimalist, split panels, inset strip, cropped tower, cone, flat base, floating sun, cross, tourists, selfie, pink flowers, rust, scrap metal, factory, random pipes, goggles, ruins, battle, blood, night, neon, photoreal, text, watermark`
+
+評估準則：①遠睇仍然係一滴水；②近睇每層都係機械，唔係貼上去嘅齒輪裝飾；③第一眼係聖堂唔係工廠；④成座塔入鏡、仍然覺得巨大；⑤人群似朝拜；⑥遮住塔仍然係香港。
+
+## 【作廢】R17e（作者 2026-12-08：太平滑、唔夠宗教莊嚴）
+## R17e 巨大莊嚴版（作廢，勿生成；輪廓同尺度方向已吸收入 R17f）
+依據：F-FB-78／79／80。R17d 結果：水滴輪廓過；歌德窗花紋沿弧線行過；鐘面嵌入窗花過。唔過：好似廣場上一座小亭（尺度）、白金花巧似婚禮蛋糕（華麗）、粉紅花同合照嘅旅遊氣氛（唔莊嚴）。Reference：①城市地圖（只跟廣場位置）；②R17d 生成圖（`art/ConceptArt/Environment/R17d_維多利亞之淚_v1_太細太華麗.png`，**只跟水滴輪廓同窗花沿弧線行**，唔跟尺度、白金配色、人群氣氛）。
+
+```
+Anime TV series location concept art, clean line art with flat cel-shaded color, 16:9, a single wide establishing shot plus a bottom strip. Reference 1 is the city plan only. Reference 2: keep ONLY the water-drop silhouette and the way gothic tracery flows along its curve; do NOT keep its small scale, its white-and-gold prettiness or its cheerful tourist mood.
+
+THE LANDMARK: "Victoria's Tear", a COLOSSAL metal gothic building in the exact silhouette of a water drop / teardrop: a slender pointed tip, widest belly about one third above the ground, fully rounded bottom touching the plaza on a small rounded footprint. It must feel IMMENSE and SOLEMN, like a cathedral, a mausoleum and a sun at once. Camera at ground level, very low, looking up: the tower is HUGE and fills most of the frame height, its upper tip cut off by the top edge of the image; surrounding tenements only reach up to its lower third. People are tiny dark figures, the size of ants, standing in a vast, empty, ordered plaza paved in strict concentric rings.
+DESIGN: austere and monumental, NOT pretty. Heavy, thick, deep-set gothic tracery: tall narrow pointed arches, strong vertical ribs running up the curve like cathedral piers, deep shadows inside the carving. Very few decorative flowers or gold ornaments; gold only as thin lines. A single huge arched doorway at the foot. Strict symmetry, stillness, silence. One antique clock face high on the belly, built into the tracery as a rose-window dial, aged and restrained, no modern clock. Soft cold light seeps from the tall windows; the tower is the city's artificial sun but must look severe, not cheerful.
+
+SKY AND MOOD: bright daytime but cool and still, thin high haze, long hard shadows across the plaza; awe and quiet pressure, the feeling of being watched kindly by something far larger than you. No tourists taking selfies, no pink flowers, no banners in the foreground.
+
+SETTING: Hong Kong 1980s-1990s tenements, shop signs and violet glass canopies only at the far edges of the plaza, small and quiet.
+
+BOTTOM STRIP: the SAME tower at the same huge scale as three tall silhouettes against the skyline in three colorways: (1) cool brushed pale silver with thin gold lines, (2) dark gunmetal with thin gold lines, (3) aged bronze-gold with pale tracery.
+
+AVOID: small pavilion scale, cone, tent, pyramid, flat base, separate floating sun or ring, wedding-cake ornament, thick gold decoration, pink flowers, cheerful crowd, selfies, modern wall clock, rust, gears, exposed machinery, scrap metal, black thorns, ruins, battle, blood, night, neon, glass ball, glitch, photoreal, watermark, text artifacts, caption boxes.
+```
+Negative：`small scale, pavilion, cone, tent, pyramid, flat base, floating sun, halo ring, wedding cake, heavy gold ornament, pink flowers, cheerful tourists, selfie, photo taking, banner in foreground, caption box, modern wall clock, rust, gear, exposed machinery, scrap metal, thorn growth, ruins, battle, blood, night, neon, glass ball, glitch, chromatic aberration, scanlines, photoreal, watermark, text artifacts`
+
+評估準則：①人同塔大細懸殊，一眼知道塔係壓住成個廣場；②頂尖出框；③雕紋深同重，似大教堂，唔似首飾；④冇旅遊歡樂感，但仲係美、唔係恐怖；⑤剪影仍然係水滴；⑥三個顏色睇得出邊個最莊嚴；⑦遮住細節仍然係香港。鐘面今次暫定玫瑰窗款（同窗花最一致），作者可改。
+
+## 【作廢】R17d 水滴形（作者 2026-12-07：太細、太華麗、唔夠莊嚴；輪廓同鐘面方向保留）
+## R17d 水滴形＋三款鐘面（作廢，勿生成；輪廓同鐘面方向已吸收入 R17e）
+依據：F-FB-78／79（作者 2026-12-07：金屬、整體係水滴形、鐘面唔好現代、授權重新設計）；R17c 結果可保留嘅：歌德窗花紋、銀白配金嘅質感、廣場同香港背景、市民影相。Reference：①`art/ConceptArt/Environment/6edf58de-b841-4733-be42-26ccf4094c31.png`（只跟廣場位置）；②R17c 生成圖（只跟窗花紋質感同廣場氣氛，**唔跟錐形輪廓同鐘面**）。
+
+```
+Anime TV series location concept sheet, clean line art with flat cel-shaded color, 16:9, bright idealised daytime. Reference 1 is the city plan only (circular plaza at the hub of radiating boulevards, beside a lake). Reference 2: keep ONLY the gothic tracery material and the plaza mood; do NOT keep its wide cone or tent silhouette and do NOT keep its clock.
+
+THE LANDMARK: "Victoria's Tear", a COLOSSAL METAL BUILDING whose whole body is the exact silhouette of a WATER DROP / TEARDROP standing upright: a very slender, gently curving pointed tip at the top, the widest and roundest belly about one third above the ground, and a fully ROUNDED bottom like a drop of water that has just landed, touching the plaza on a small rounded footprint. NO flat wide base, NO cone, NO tent, NO pyramid, NO stepped sides. The silhouette alone must read as a tear.
+The surface is polished pale silver-white metal covered in gothic tracery: pointed-arch windows glowing softly from inside, ribbed vault lines flowing along the curve of the drop, rose-window patterns. It is a building: a tall arched entrance at the foot, slender conduits leaving the base into the ground. It glows gently from within like an artificial sun; do NOT draw a separate sun, ring or halo in the sky.
+One large ANTIQUE clock face is set into the upper belly, built into the tracery, hand-crafted and old: NOT a modern wall clock, no plain Arabic numerals, no plain thin hands.
+
+SETTING: "Imperial Plaza" in a city whose bones are 1980s-1990s Hong Kong: dense tenements and shop signs ring the plaza, wrapped with translucent violet glass canopies and white-and-gold trim. Calm smiling residents and tourists, tiny against the tower.
+
+LAYOUT: top two thirds = wide street-level view. Bottom strip = THREE CLOSE-UPS of the clock face as THREE DIFFERENT DESIGNS, each framed by the same tracery:
+(A) ASTRONOMICAL: concentric engraved rings with sun, moon and star symbols, a long ornate single hand.
+(B) ROSE-WINDOW DIAL: the dial itself is a rose window, hours marked by petals, no numerals, two hands with trefoil tips.
+(C) CATHEDRAL ROMAN: aged gold dial, engraved Roman numerals, sunburst hour marks, heavy ornamental gothic hands.
+
+MOOD: magnificent, gentle, pleasant; unease only from its scale and the shadowless light.
+
+AVOID: cone, tent, pyramid, flat base, separate floating sun or ring, modern wall clock, Arabic numerals, rust, gears, exposed machinery, scrap metal, black thorns, ruins, battle, blood, night, cyberpunk neon, glass ball, glitch, photoreal, watermark, text artifacts.
+```
+Negative：`cone, tent, pyramid, wide flat base, stepped sides, floating sun, halo ring, modern wall clock, arabic numerals, rust, gear, exposed machinery, scrap metal, thorn growth, ruins, battle, blood, night, cyberpunk, glass ball, crystal gem, glitch, chromatic aberration, scanlines, photoreal, watermark, text artifacts`
+
+評估準則：①遮住所有細節淨睇剪影，一眼係水滴；②底部圓、唔係平底；③歌德窗花紋貼住弧形行，唔係貼喺錐面；④鐘面古舊、似手工、融入窗花；⑤塔自己發光似太陽，天上冇另外太陽；⑥三款鐘面分得開、作者揀得出；⑦遮住佢仍然係香港。顏色：今次暫定銀白配金，黑金屬同金銅留待造型過咗再比。
+
+## 【作廢】R17c 金屬大鐘建築（作者 2026-12-07：畫成錐形唔係水滴形、鐘面太現代）
+## R17c 金屬大鐘建築（作廢，勿生成）
+依據：作者 2026-12-07「金屬眼淚形狀嘅大鐘，有鐘面，有歌德紋飾嘅大鐘建築」；07 L315–335（日區上空人造太陽、導管通地底、地底紅光、帝國廣場）；01 L142（Alpha 線停建嘅係「廢棄金屬結構」，同金屬一致）。**06 L849 嘅「磨砂玻璃」同作者描述有出入，今次跟作者，暫唔改 canon。** Reference：`art/ConceptArt/Environment/6edf58de-b841-4733-be42-26ccf4094c31.png`（只繼承廣場位置）。
+
+```
+Anime TV series location concept sheet, clean line art with flat cel-shaded color, 16:9, bright idealised daytime. Reference image is for the city plan only (circular plaza at the hub of radiating boulevards, beside a lake).
+
+THE LANDMARK: "Victoria's Tear", a COLOSSAL METAL BUILDING in the shape of a teardrop-shaped great bell: narrow pointed spire at the top, body swelling downward into a wide rounded base. It reads at once as a teardrop, a bell and a gothic cathedral tower. The whole surface is metal, covered in gothic tracery: pointed arches, ribbed vaulting lines, rose-window patterns, buttress-like fins, openings through which a soft light glows from inside. One large CLOCK FACE is set into the front of the body, simple and graceful, the dial design secondary. It stands in the centre of the plaza, towering over the whole district like an artificial sun, with slender conduits running from its base into the ground.
+
+SETTING: "Imperial Plaza" in a city whose bones are 1980s-1990s Hong Kong: dense tenements and shop signs ring the plaza, wrapped with translucent violet glass canopies and white-and-gold trim. Calm smiling residents and tourists taking family photos, tiny against the tower.
+
+LAYOUT: top two thirds = wide street-level view of the tower and plaza. Bottom strip = the SAME tower in THREE COLORWAYS as small silhouettes against the skyline: (1) polished pale silver-white with gold tracery, (2) near-black dark metal with faint gold tracery, (3) warm gold-bronze with white tracery. Same form in all three.
+
+MOOD: magnificent, gentle, pleasant; unease only from its scale and the shadowless light.
+
+AVOID: rust, gears, exposed machinery, scrap metal, black thorns growing on it, ruins, battle, blood, night, cyberpunk neon, a plain church bell without teardrop shape, a floating crystal, glitch, photoreal, watermark, text artifacts.
+```
+Negative：`rust, gear, exposed machinery, scrap metal, thorn growth, ruins, battle, blood, night, cyberpunk, glass ball, crystal gem, plain church bell, glitch, chromatic aberration, scanlines, photoreal, watermark, text artifacts`
+
+評估準則：①一眼同時讀到眼淚、大鐘、歌德建築；②鐘面存在但唔搶；③金屬但唔似廢鐵／機器；④似太陽多過似教堂；⑤三個顏色版本揀得出邊個啱帝國；⑥遮住佢仍然係香港。
+
+## 【作廢】R17b 玻璃眼淚大鐘（作者 2026-12-07：係金屬、有鐘面、歌德紋飾嘅建築）
+## R17b 玻璃眼淚大鐘（作廢，勿生成）
 依據：作者 2026-12-04「眼淚形狀嘅大鐘」；07 L315–335（日區上空人造太陽、導管通地底、地底紅光、帝國廣場）；06 L849（休眠態乳白＋微藍、磨砂玻璃）。Reference：`art/ConceptArt/Environment/6edf58de-b841-4733-be42-26ccf4094c31.png`（只繼承廣場位置）。
 
 ```

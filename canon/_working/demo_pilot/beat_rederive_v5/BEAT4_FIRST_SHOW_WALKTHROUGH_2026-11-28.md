@@ -1,4 +1,6 @@
 # Demo 新 beat 清單第 4 個：第一場細戰（第一次上台）——逐 beat 講解（後台完整紀錄）
+
+> **REVALIDATE_REQUIRED（2026-12-08）：** beat 清單加咗主題線內容（見 `DEMO_BEAT_LIST.md` 本 beat 行），本檔正文未跟。
 `[DRAFT / 暫定 — pending full-story beat lock]` ｜ PILOT ｜ 2026-11-28
 衍生自：`demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md`
 依據：`demo_pilot/beat_rederive_v4/BEAT_LAYER_V5_BATCH7_PATROL_PRACTICE.md`（舊練習 PR1）、`BEAT_LAYER_V5_BATCH4_B1toB4.md`（舊街戰開場 B1、血糖危機 B2）、`CANON_DECISION_LOG.md`、`canon/01_world_rules_and_costs.md`、`story_construction/ACT_I_OUTLINE.md`

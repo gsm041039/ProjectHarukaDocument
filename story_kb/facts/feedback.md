@@ -823,7 +823,7 @@ text:
 > 「我認為係經歷過大傷痛既人先講得出,好明顯晴香唔係, 我認為係得美夜子講得出」
 note: 只係講邊個講得出呢句；講畀邊個聽、喺邊場、幾時講，作者未定。
 
-## F-FB-67 作者描述：維多利亞之淚係眼淚形狀嘅大鐘
+## F-FB-77 作者描述：維多利亞之淚係眼淚形狀嘅大鐘
 kind: author_intent
 about: 世界
 time: A1-A4
@@ -833,7 +833,7 @@ revisable: open
 src: chat 作者回覆 2026-12-04
 text:
 > 「???維多利亞之淚係好似眼淚形狀既大鍾」
-note: AI 讀「大鍾」＝鐘（bell），唔係時鐘；懸掛方式、會唔會響、幾時響未定。
+note: 2026-12-07 作者再更正（見下一條）；AI 最初讀成玻璃水晶鐘、無鐘面，係錯。
 
 ## F-FB-67 作者揀：廢棄地鐵站嗰晚美夜子唔答「點解」，好後先講出「我唔開心嘅時候都想有人咁對自己」嗰個意思（暫定）
 kind: author_intent
@@ -1014,3 +1014,138 @@ text:
 - kind: author_intent｜authority: FB｜revisable: open｜status: 問題，未決定
 - 作者問：黑奏害死花子同美夜子，會唔會又可以話同黑奏有關？（我先前建議舊稿作廢；作者想睇有冇其他連法）
 - 出處：canon/04_timeline_canon.md L52-56（Alpha 102 年意外，已改為無黑奏參與）、L36-37（彩 79 年被捕、24 年囚禁）
+
+### F-FB-77 作者定向：每個魔法少女有一個直觀嘅大身體症狀（2026-12-07）
+- kind: author_intent｜about: 魔法少女, 身體代價｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 原則：症狀係正常人都會有、一眼睇得明嘅身體損傷（掉牙、失明、啞），唔係超自然變化（我提過嘅瓷化、石像作廢）；落喺角色最怕／最愛／最用力守住嘅位。
+- 症狀係後期先發現嘅反轉，一開始角色同觀眾都唔知。味覺喪失降做全體共同嘅細代價。
+- 已定：操＝牙（現有設定）；晴香＝失明（接納後視力返唔返＝未定）；凜＝慢慢永久失聲（因為鍾意唱歌）；美夜子＝雙腳漸漸失力（佢係冰上溜冰手形態，唔用瓷化、老化極慢）；紫音＝狂笑停唔到（見下）。
+- 愛莉：作者暫唔討論。
+- 出處：chat 2026-12-06／07
+
+### F-FB-78 作者定向：紫音症狀＝狂笑停唔到，分三階段（2026-12-07）
+- kind: author_intent｜about: 紫音｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 階段：先係戰鬥後停唔到 → 慢慢發展到平日都會 → 最後戰鬥時同戰鬥後都控制唔到。
+- AI 提議（未採納）：帶實質損傷（喘唔到氣、喉嚨出血、面肌抽筋、笑到暈）；同凜失聲成對（一個發唔到聲、一個收唔到聲）；前期被誤讀成戰鬥興奮。
+- 依據：iwakura_akane.md L223（笑代替喊三代）、L211（戰鬥成癮戰後戒斷）
+- 出處：chat 2026-12-07
+
+### F-FB-79 作者決定：晴香永久失明；愛莉冇身體代價（2026-12-07）
+- kind: author_intent｜about: 晴香, 愛莉, 身體代價｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 晴香接納後視力唔會返，永久失明。
+- 愛莉冇身體症狀：佢只有極少時間係魔法少女，而且已經接納。
+- AI 備註（未採納）：同世界規則「晴香與愛莉心理完整例外」一致；晴香失明係接納之前已累積嘅傷，接納只係令佢唔再加重，唔係逆轉（四層代價本身係不可逆）。
+- 出處：chat 2026-12-07
+
+### F-FB-80 作者確認：接納令症狀唔再加深，已失去嘅唔會返（2026-12-07）
+- kind: author_intent｜about: 晴香, 身體代價, 接納｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 作者答覆 AI 提議「接納令失明唔再加深，但已經失去嘅唔會返」後，跟住講「處理語彩」，視為同意。
+- 出處：chat 2026-12-07
+
+### F-FB-81 作者決定：語彩（黑奏）症狀＝失去痛覺，屬於成個身體；佢對他人痛苦冷漠源自失痛覺（2026-12-07）
+- kind: author_intent｜about: 語彩, 黑奏, 彩, 身體代價｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 作者原話：「用失去痛覺，屬於成個身體，仲有咁佢先會變得對其他痛苦咁冷漠」
+- AI 備註（未採納）：同 aya.md L340-349 現行成因（情感辨識缺失、刻意忘記螢教嘅一課、修正主義係防衛）並存：失痛覺＝「做唔到」嘅身體根；唔肯學＝「唔肯」嘅選擇。要處理：會令黑奏責任感減少，同現行「刻意選擇」嘅重量有張力；失痛覺幾時開始（6 歲吸收彩痛苦起／24 年研究期）未定。
+- 出處：chat 2026-12-07
+
+### F-FB-82 作者決定：黑奏失去痛覺喺廿四年被囚研究期先出現（2026-12-07）
+- kind: author_intent｜about: 黑奏, 身體代價｜time: always｜authority: FB（未登記為決定，未寫 canon）｜revisable: open｜status: current
+- 作者原話：「廿四年被囚研究期先出現」（答 AI 問：失痛覺係六歲起，定被囚研究期先出現）
+- AI 備註（未採納）：被囚研究期（aya.md L350-362「起源」段）係天生痛苦吸收器官被確認可轉化成力量嘅時期，同 Emo-Visor 同源；失痛覺可掛喺呢段。之前黑奏曾經有感覺，「刻意忘記螢嗰一課」變成先有選擇、後有身體固定。
+- 出處：chat 2026-12-07
+
+## F-FB-78 作者描述：維多利亞之淚＝金屬、眼淚形、有鐘面、有歌德紋飾嘅大鐘建築
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-07（canon 06 L849 寫「磨砂玻璃」同呢個有出入，未 writeback；01 L142 已有「廢棄金屬結構」一詞）
+revisable: open
+src: chat 作者回覆 2026-12-07
+text:
+> 「佢係一個金屬眼淚形狀既大鐘,係有個鐘面咁,你明唔明,佢係一個有歌德芯紋既眼淚形大鐘建築」
+note: 係建築（唔係浮空水晶）。「芯紋」AI 讀作歌德窗花紋（tracery）。鐘面顯示咩、顏色（銀白／黑鐵／金）、點樣發光（人造太陽）、狀態變化點用金屬表達＝未定。06 L849 四狀態寫玻璃質感，要作者決定改寫定保留做內層。
+
+## F-FB-79 作者更正：維多利亞之淚整體係水滴形，鐘面唔好現代
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-07（圖：R17c 結果）
+revisable: open
+src: chat 作者回覆 2026-12-07
+text:
+> 「唔得,佢係整個眼淚既形狀,即係水滴形咁,仲有佢個鐘面唔係咁現代,你明唔明,你可以再設計下」
+note: R17c 畫成闊底錐形（似帳篷／金字塔）＝錯；鐘面係現代掛牆鐘＝錯。歌德窗花紋、銀白配金、香港廣場背景作者冇話唔要。鐘面作者授權 AI 重新設計（暫定，作者揀）。
+
+## F-FB-80 作者更正：維多利亞之淚要大、要莊嚴，唔好細同華麗
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-07（圖：R17d 結果）
+revisable: open
+src: chat 作者回覆 2026-12-07
+text:
+> 「唔得,太細,太華麗,唔夠莊嚴感」
+note: 水滴輪廓同鐘面嵌入窗花方向作者冇反對（AI 讀作可保留）。要改：尺度（要壓住成個廣場）、華麗度（白金婚禮蛋糕感）、氣氛（要莊嚴）。作者未指定顏色。
+
+## F-FB-76 作者意圖：demo 要有幾個位試下講唔講到主題，唔使講晒，當劇本測試
+kind: author_intent
+about: Demo, 主題
+time: A1
+status: current
+authority: FB chat 2026-12-08（尚未登記為決定）
+revisable: open
+src: chat 2026-12-08
+text:
+> 「依家我認為依個少少既demo都係要有少少位係試下講唔講到個主題,唔需要完全講到整個,只係當係劇本test既程度」
+note: 試邊個主題、放邊幾個位未定。
+
+## F-FB-81 作者更正：維多利亞之淚要有複雜機械感，要一張完整大圖，莊嚴得似宗教建築
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-08（圖：R17e 結果）
+revisable: open
+src: chat 作者回覆 2026-12-08
+text:
+> 「依家太平滑, 應該係有複雜機械feel.仲有依家要整張圖既shot,都係唔夠莊嚴, 佢應該係莊嚴都好似宗教建築」
+note: AI 讀法（未確認）：「整張圖既shot」＝成張圖得一個大鏡頭、成座塔入鏡，唔要底部小圖。推翻 AI 之前對呢座塔嘅「唔要齒輪／外露機械」限制（該限制本來屬侵蝕／屍骸／心之匣）。鏽同廢鐵作者冇提。
+
+## F-FB-82 作者：維多利亞之淚形狀要長啲唔好咁圓，要黑色，有光芒散發；機械聖堂方向差唔多啱
+kind: author_intent
+about: 世界
+time: A1-A4
+status: current
+authority: FB 作者 chat 2026-12-08（圖：R17f 結果）
+revisable: open
+src: chat 作者回覆 2026-12-08
+text:
+> 「我形狀係要長D,唔係咁圓,方向差唔多,但係想佢係黑色, 而且有光芒散發」
+note: 「方向差唔多」＝機械聖堂方向大致接受，唔等於定稿。光色、四狀態未定。同 06 L849「乳白＋微藍」休眠色有出入，writeback 要作者批。
+
+## F-FB-83 作者揀：demo 主題小總結暫時靠人哋（有人喺度就得），唔係晴香自己容許自己
+kind: author_intent
+about: Demo, 主題, 晴香, 操
+time: A1
+status: current
+authority: FB chat 2026-12-08（暫定；尚未登記為決定）
+revisable: open
+src: chat 2026-12-08
+text:
+> 「講得唔錯,依家個demo暫時係靠人哋先」
+note: 對象係提出（學校哄人唔使驚）→加重（貼膠布叫人唔好喊、自己話冇事）→小總結（基地認驚、操唔哄佢、推甜品）呢條線。逐位擺放未定，未寫入 beat 清單。
+
+## F-FB-84 作者批：demo 主題三下嘅擺法寫入 beat 清單；場一收貨
+kind: author_intent
+about: Demo, 主題, 晴香
+time: A1
+status: current
+authority: FB chat 2026-12-08（草稿層批准，唔係 canon）
+revisable: open
+src: chat 2026-12-08
+text:
+> 「擺法啱，寫入 beat 清單，跟住返去改場一」「收貨，落場二」
+note: 場一收貨包括貓唔接「驚」字、用急救袋答，以及晴香跟住哄同學兩個 AI 暫定。

@@ -53,4 +53,5 @@
 | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | beat | `canon/_working/story_construction/ACT_I_OUTLINE.md` | CURRENT |
 | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP_3P_2026-12-02.md` | sequence | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | CURRENT |
 | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S1_2026-12-02.md` | scene | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP_3P_2026-12-02.md` | CURRENT |
+| `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S2_2026-12-08.md` | scene | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP_3P_2026-12-02.md` | CURRENT |
 | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_SEQUENCE_MAP.md` | sequence | `canon/_working/demo_pilot/beat_rederive_v5/DEMO_AUDIENCE_EXPERIENCE.md` | SUPERSEDED |

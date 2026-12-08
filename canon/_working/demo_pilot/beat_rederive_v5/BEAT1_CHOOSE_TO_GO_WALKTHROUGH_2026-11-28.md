@@ -1,4 +1,6 @@
 # Demo 新 beat 清單第 1 個：揀去唔去——逐 beat 講解（後台完整紀錄）
+
+> **REVALIDATE_REQUIRED（2026-12-08）：** beat 清單加咗主題線內容（見 `DEMO_BEAT_LIST.md` 本 beat 行），本檔正文未跟。
 `[DRAFT / 暫定 — pending full-story beat lock]` ｜ PILOT ｜ 2026-11-28
 衍生自：`demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md`
 依據：`demo_pilot/beat_rederive_v4/BEAT_LAYER_V5_BATCH1_R2.md`（舊 N1 當晚獨處、N2 天台到場）、`CANON_DECISION_LOG.md`、`canon/03_characters/haruka.md`

@@ -1,5 +1,7 @@
 # NEXT_ACTION
 
+> **單一步（2026-12-08）：** 作者睇 demo 場景層場二（`demo_pilot/beat_rederive_v5/DEMO_SCENE_LAYER_S2_2026-12-08.md`），收貨先落場三（大戰）。需要作者 input：YES。
+
 > 🧰 **工具（2026-10-15）：** 以後經 Haruka Workbench（`Workbench_Start.bat`）做下面嗰條單一步；故事單一步本身冇變。協議見 `.claude/story_system/web-ui-protocol.md`。
 > 🎨 **並行線（2026-11-30，美術 T-024）：** 已建 `ART_CONTENT_BACKLOG.md`（全作內容拆解）同 `ART_GENERATION_QUEUE.md`。下一步＝作者生成隊列入面 R05（易撞物料對照）＋R06（一次施法完整過程），交圖評估；R07 身體侵蝕模板已備。需要作者 input：YES。
 > 🧭 **並行線（2026-11-27，知識接地試點，未 commit）：** 已整合＝`story-breaking`→`story_kb`（threads／probe／facts 按時段／未有唯一答案提示於 q、probe、facts 三個入口）、`kb.py check` 帶過時雷達、CLAUDE.md／writeback／fact-map-builder 已接駁。未解限制＝只覆蓋 5 人物；雷達唔識無共同編號嘅真相改變；`.agents` 嘅 router／orchestrator 同 `.claude` 差異大未處理；多任務穩定性未驗證（最近一次全新 session 未用 facts，已補 probe 提示但未重測）。下一步＝作者決定 4 條未有唯一答案問題（`canon_fact_map/pilot_2026-11/OPEN_QUESTIONS.md`，唔阻技術工作）。需要作者 input：YES。

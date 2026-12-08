@@ -1,4 +1,6 @@
 # Demo 新 beat 清單第 14 個：冇人課室變基地——逐 beat 講解（後台完整紀錄）
+
+> **REVALIDATE_REQUIRED（2026-12-08）：** beat 清單加咗主題線內容（見 `DEMO_BEAT_LIST.md` 本 beat 行），本檔正文未跟。
 `[DRAFT / 暫定 — pending full-story beat lock]` ｜ PILOT ｜ 2026-12-01
 衍生自：`demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md`
 依據：`BEAT13_NIGHT_SCHOOL_INFILTRATION_WALKTHROUGH_2026-12-01.md`、`BEAT12_REBOUND_NO_SHOTS_SCHOOL_PLAN_WALKTHROUGH_2026-12-01.md`、`DEMO_SEQUENCE_MAP.md`、`CANON_DECISION_LOG.md`、`canon/03_characters/ayakomoji_misao.md`、`canon/03_characters/miyako.md`、`canon/03_characters/haruka.md`

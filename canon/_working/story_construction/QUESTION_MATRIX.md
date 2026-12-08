@@ -466,3 +466,5 @@ TRACE：story-work-flow、story-orchestrator｜TARGETED｜揀咗：因果鏈、�
 
 | DEMO3-SEQ | Demo 三人版 Sequence 層（`DEMO_SEQUENCE_MAP_3P_2026-12-02.md`、`DEMO_BEAT_LIST.md`）| TARGETED：結構、節奏、知情、因果、玩家操作、製作量、功能重複 | NOT_RELEVANT：導演／對白／美術（Sequence 層不入）；玩家操作 NEEDS_AUTHOR | 作者揀四場；F-FB-62／63 | 2026-12-02 |
 | M-THEME-GRIEVE-01 | 全作主題／晴香、彩分裂成因（`story_kb/threads/permission_to_grieve.md`） | TARGETED：Theme、Growth、Reveal、Canon、Setup/Payoff | 方向已揀（膠布約定＋重複儀式）；姊姊出門原因、記返時機、結局「陪痛唔代痛」未定 | F-FB-51–55 | OPEN（DRAFT） |
+
+| DEMO3-SCENE-S2 | Demo 場景層場二（`DEMO_SCENE_LAYER_S2_2026-12-08.md`、`DEMO_BEAT_LIST.md` 第 3–6 行） | TARGETED：主題、因果、知情、世界規則、節奏、功能重複、製作量 | 2.2／2.4 過載已分主次；同學片段同光幕模糊相容；針帳仍待 Beat 層；玩法跳過（作者留後） | DRAFT 2026-12-08 |
