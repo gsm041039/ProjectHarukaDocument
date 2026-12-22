@@ -871,7 +871,7 @@ Beta 線本質的核心敘事隱喻。
 ### <a id="term-emotional-amplifier"></a>晴香的情緒增幅器（Emotional Amplifier）
 晴香天生與集體潛意識高度連結的「潛力之種」被詛咒污染後形成。
 
-天生的潛力之種被來自未來的因果打擊（成年晴香發動禁忌力量，被黑奏惡意污染，穿越時間擊中 5 歲晴香）暴力催化扭曲，變成極不穩定、動輒毀天滅地的「高共鳴性情緒增幅器」。能放大周圍情緒到失控程度，雙重性質既是光源也是炸彈。
+天生的潛力之種喺 5 歲嗰場事故中，被未來夕第二次改變現實嘅回湧（[因果之環](01_world_rules_and_costs.md#rule-causal-loop)，CDL-431；舊「被黑奏惡意污染」講法作廢）暴力催化扭曲，變成極不穩定、動輒毀天滅地的「高共鳴性情緒增幅器」。能放大周圍情緒到失控程度，雙重性質既是光源也是炸彈。
 
 **See also**: [Haruka](03_characters/haruka.md) | [Grief Storm](#term-grief-storm)
 
@@ -1094,14 +1094,10 @@ Beta 線本質的核心敘事隱喻。
 - 影響/代價：過度依賴共鳴會加深個體邊界模糊，強化[共感的詛咒](#term-curse-of-empathy)。
 - See also：[絕對共感](#term-absolute-empathy) | [態度 vs. 命運](#term-attitude-vs-fate) | [時間線](04_timeline_canon.md)
 
-### <a id="term-soul-traversal"></a>Soul Traversal（靈魂橫越）
-- 一句定義：[黑奏](03_characters/aya.md#section-kurokane)獨有的跨時間線能力——死亡後保留完整記憶穿越至下一條時間線，以便在新循環中繼續執行收割計劃。
-- 重要性：它使黑奏成為整個多時間線格局中唯一擁有完整歷史記憶的角色；也是她被永恆詛咒困住的根本機制——她修正時間線的能力本身，即是她無法逃脫的牢籠。
-- 機制說明：借來的因果力量每個循環耗盡後，必須重新製造晴香的絕望才能補充。黑奏無法自願退出此收割循環——「修正主義者的詛咒」：試圖修正的系統，反過來將修正者困在永恆收割中。
-- 例子：
-  - 每條時間線是新的實驗——調整變量、優化策略——也是同一個永恆囚籠的下一間牢房。
-- 代價：每一次橫越都完整記得所有失敗，所有被她殺死的人，所有她試過但失敗的方法——記憶本身是最殘酷的懲罰。
-- See also：[黑奏 Canon Sheet](03_characters/aya.md#section-kurokane) | [跨時間線能量收割](03_characters/aya.md#section-kurokane) | [靈魂共鳴](#term-soul-resonance) | [靈魂滲漏](#term-soul-leakage)
+### <a id="term-soul-traversal"></a>~~Soul Traversal（靈魂橫越）~~【作廢 CDL-432】
+- 黑奏**冇**跨時間線能力：唔會死後帶住記憶穿越去下一條時間線，亦冇「收割循環」詛咒。
+- 現行設定：黑奏貼近[集體潛意識](#term-collective-unconscious)（最深潛者之一），可以讀到入面沉積嘅記憶。
+- See also：[黑奏 Canon Sheet](03_characters/aya.md#section-kurokane)
 
 ### <a id="term-causal-debt"></a>因果債務（Causal Debt）
 - 一句定義：每次強行改寫或縫合現實都會累積的系統性反噬成本，最終必須由某個主體償還。

@@ -13,7 +13,7 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 | T-002 | 紫音 voice discovery workshop＋表演文件（demo 新角色；Stage 5；微場景齊，auditor 已跑，夠用版達成暫定） | 完成 | — | `canon/_working/character-voice-workshops/shion_voice_discovery.md`、`canon/_working/character-performance-bibles/shion.md` | NO | 2026-10-17 | Demo 試點・人物底 |
 | T-003 | Haruka Workbench（網頁工作環境）建立 | 完成 | — | `tools/workbench/server.mjs`、`.claude/story_system/web-ui-protocol.md` | NO | 2026-10-15 | 工具 |
 | T-004 | Workbench「今日」頁加咩資訊（傾方向，唔改 code） | 進行中 | — | `tools/workbench/public/views/today.js` | YES | 2026-10-15 | 工具 |
-| T-005 | 操×無名男孩「自然感」方向（已揀，DRAFT）＋非講出嚟載體人物層討論（DRAFT；已拉返正題：警戒對比自然＋世界日常溫柔；速寫簿撞位降支線）；待補男孩自身細節 | 等作者 | — | `canon/03_characters/ayakomoji_misao.md`、`canon/_working/story_construction/MISAO_NAMELESS_BOY_CARRIERS_DRAFT.md`、`canon/_working/QUESTION_QUEUE.md` | YES | 2026-11-20 | Act I |
+| T-005 | 操×無名男孩「自然感」方向（已揀，DRAFT）＋非講出嚟載體人物層討論（DRAFT；已拉返正題：警戒對比自然＋世界日常溫柔；速寫簿撞位降支線）；待補男孩自身細節；2026-12-09 加傾「操推開男孩又想佢嚟」心理（已揀男孩認真信唔使、偷睇時冇欺凌；落檔 DRAFT，待揀事件候選） | 等作者 | — | `canon/03_characters/ayakomoji_misao.md`、`canon/_working/story_construction/MISAO_NAMELESS_BOY_CARRIERS_DRAFT.md`、`canon/_working/story_construction/MISAO_PUSH_PULL_DRAFT.md`、`canon/_working/QUESTION_QUEUE.md` | YES | 2026-12-09 | Act I |
 | T-006 | 隊員對晴香創世者身份嘅反應（美夜子＋紫音早知、價值觀衝突；DRAFT，未入 canon） | 等作者 | — | `canon/_working/story_construction/TEAMMATE_FORGIVENESS_CREATOR_DRAFT.md` | YES | 2026-10-18 | 全作（跨幕） |
 | T-007 | 新 setting：夕變貓（朔養住，「異世界行者」，有 Alpha 記憶，朔想利用佢搵美夜子真相；朔前期似壞人）創作草稿；已揀同一個體＋壓抑讀數＋揾朔做外面嘅手，「夕代食祝福」只作解讀；已揀：貓借朔入返晴香（直播奪控＝入體）、光幕＋壓抑做鎖、貓入體後消失、貓唔主動搵晴香（草稿 §3.12–3.18）；已揀 X（夕 Act I 全程體外，幕末改接觸；草稿 §3.22）；已採：夕居集體潛意識、貓＝壓抑能量具現物、朔通行＋情報（草稿 §3.28）；漏洞 D–J 已暫定處理、朔聽貓已揀（Alpha 牽連）；2026-11-14 宏觀審視已出，三條上游已揀（草稿 §3.33–3.35）；2026-11-20 核對發現朔公開攔路撞 canon、貓審判場同鏡前攤牌功能重疊（§3.36，待揀甲乙丙） | 等作者 | — | `canon/_working/story_construction/YU_CAT_SAKU_ISEKAI_WALKER_DRAFT.md`、`canon/_working/story_construction/YU_CAT_HOLISTIC_REVIEW_2026-11-14.md`、`canon/03_characters/yu.md`、`canon/03_characters/saku.md` | YES | 2026-11-20 | 全作・世界觀 |
 | T-009 | 聲線重做：操／美夜子／晴香按新 workflow（證據重分級、缺口微場景、自稱表、auditor）；①–④ 完成，等作者揀句 | 等作者 | — | `canon/_working/tasks/T-009.md`、`canon/_working/demo_pilot/VOICE_EVIDENCE_REGRADE_T009.md`、`canon/_working/demo_pilot/VOICE_EVIDENCE_REVIEW.md` | YES | 2026-10-19 | Demo 試點・人物底 |
@@ -35,6 +35,9 @@ NEXT_ACTION 仍然係「唯一單一步」；呢度係「而家有幾多條線�
 | T-022 | AI 自主管理創作研究（幾時問／保存未決問題／下一輪思考／幾時收工）：研究現成 skill，隔離環境最小整合＋跨 Session 驗證；唔改 canon | 進行中 | — | `canon/_working/tasks/T-022.md`、`/d/Projects/_HarukaABTest6` | YES | 2026-11-24 | 工具・創作自主管理 |
 | T-023 | AI 故事資料架構研究＋小型 prototype（自主推進；限量樣本；含真實創作驗證；唔改 canon） | 完成 | — | `canon/_working/tasks/T-023.md`、`canon/_working/narrative_data_architecture/` | NO | 2026-11-26 | 工具・AI 敘事資料架構 |
 | T-025 | 宏觀查：點解魔法少女要怕俾人認出身份（光幕已模糊樣貌；全作只有晴香偶像雙重身份係真秘密；demo 已改「怕大人知會倒低」；美夜子擋鏡頭已揀「本能擋歡呼＋藉口掩蓋代價」） | 完成 | — | `story_kb/threads/identity_secrecy.md`、`canon/02_glossary.md`、`canon/_working/demo_pilot/beat_rederive_v5/DEMO_BEAT_LIST.md` | NO | 2026-12-01 | 全作・世界設定核對 |
+| T-027 | 創作閒談：有分量嘅角色說話（暖句子、「地獄爬上嚟」嗰句）落檔 | 完成 | — | `canon/_working/2026-12-09_WEIGHTED_LINES_DISCUSSION_LOG.md`、`story_kb/threads/weighted_lines.md` | NO | 2026-12-09 | 全作 |
+| T-028 | 心靈極致褻瀆強化：借鏡黎明卿「實驗褻瀆／將人當彈藥」，轉化為無血肉嘅極致心靈描寫（情緒設定／帝國／黑奏行為） | 進行中 | — | `canon/01_world_rules_and_costs.md`、`canon/07_entities_and_devices.md`、`canon/03_characters/aya.md` | YES | 2026-12-12 | 全作・世界觀 |
+| T-029 | 心理機制與劇情轉折設定討論：增加「心理融合」設定（如美夜子／凜復活放大創傷、角色心理限制、難題、突發爆發點），令劇情不只由大事件帶動 | 進行中 | — | `canon/01_world_rules_and_costs.md`、`canon/12_philosophy_and_systems.md`、`canon/03_characters/miyako.md`、`canon/03_characters/rin.md` | YES | 2026-12-21 | 全作・世界觀 |
 
 ## Archive
 

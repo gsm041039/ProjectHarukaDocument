@@ -65,16 +65,16 @@ time: A1
 status: current
 authority: SS aya.md
 revisable: revisable
-src: canon/03_characters/aya.md:466-471 | canon/03_characters/aya.md:476-478
+src: canon/03_characters/aya.md:464-469 | canon/03_characters/aya.md:474-476
 text:
-> 〔canon/03_characters/aya.md:466-471〕
+> 〔canon/03_characters/aya.md:464-469〕
 > 1. **充電線**：黑奏力量源自晴香「改變現實」時逸散的因果能量；「彩」=連結通道，必須貼近晴香持續充能
 > 2. **挖礦**：復活螢需要高純度帶 Alpha 線創傷色彩的「情感貨幣」；夕攻擊晴香產生的痛苦是最高品質原料；貼近晴香=近距離即時收割
 > 3. **節點校準**：晴香是復活儀式的中央節點候選人；黑奏需親自微調其情緒頻率，確保儀式啟動時狀態完美匹配
 >
 > 每次對晴香施加的「測試」（打翻飯盒、天台嘲諷、E-1.5 接管）= 三大需求的精密執行，不是惡趣味。
 >
-> 〔canon/03_characters/aya.md:476-478〕
+> 〔canon/03_characters/aya.md:474-476〕
 > 養殖極限情感數據。推動[凜](rin.md)走向兵器化、加速[紫音](iwakura_akane.md)的墮落、利用[秋穗](akiho.md)的愧疚。每一個悲劇都是黑奏「放養策略」的一部分——讓少女們在希望與絕望間循環，產出最高純度的情緒能量。
 >
 > 核心策略：不直接摧毀，而是讓她們自我摧毀。黑奏從不親手動手——她只是移除安全網，然後觀察。
@@ -113,9 +113,9 @@ status: disputed
 authority: SS aya.md（工作中文件，內部時間矛盾）
 revisable: open
 note: 標題「第二幕後段」同「見 Timeline 114 年 4 月」互相矛盾（Act II 範圍係 113 年 4 月至 114 年 3 月）。亦未核實呢個設定有冇被後來決定取代，使用前要先查。
-src: canon/03_characters/aya.md:480-482
+src: canon/03_characters/aya.md:478-480
 text:
-> 〔canon/03_characters/aya.md:480-482〕
+> 〔canon/03_characters/aya.md:478-480〕
 > #### 第二幕後段：搶奪原初之苦
 >
 > 黑奏把愛莉從「承受痛苦的人」改造成「擴散痛苦的節點」。事件細節見 [Timeline](../04_timeline_canon.md#section-114-april)。
@@ -209,8 +209,8 @@ src: canon/04_timeline_canon.md:53-55
 text:
 > 〔canon/04_timeline_canon.md:53-55〕
 > - <a id="event-fence-encounter"></a>**鐵絲網偶遇**（CDL-288）：分歧事件發生前夕，5 歲晴香路過帝國實驗設施外圍，偶然目睹鐵絲網另一邊滿身傷痕、抱著爛熊公仔的彩正被守衛拖走。晴香在潛意識中許下天真願望：「如果有一個好強的人可以永遠保護佢就好了。」此許願成為創世能量的因果信標，在改變現實爆發時精準賦予黑奏人格魔法力量。此事件係 Act III 黑奏三段擊處刑的核心揭示，**敘事上扣起至 Act III 結尾**，不提前披露。
-> - <a id="event-sisters-execution"></a>**家庭意外遇難**：花子與美夜子在同一事故中同時遇難，晴香在場目睹（**DFT-01 定案：花子與美夜子同時死亡，非先後**）<!-- CDL-290 override：死因改為意外，無黑奏參與；CDL-006/007封閉循環設計作廢 -->
-> - <a id="event-first-reality-change"></a>**第一次[改變現實](02_glossary.md#term-reality-change)**：晴香的悲痛透過靈樹（天然潛意識接口）引爆，創世因果能量湧出，將 Alpha 線覆寫為 Beta 線高魔世界；能量逆流擊中黑奏（具 Alpha 創傷共振條件），結合鐵絲網許願的因果信標，賦予黑奏魔法力量與 Soul Traversal 能力
+> - <a id="event-sisters-execution"></a>**家庭意外遇難**：花子與美夜子在同一事故中同時遇難，晴香在場目睹（**DFT-01 定案：花子與美夜子同時死亡，非先後**）。當時睇落係意外；真正源頭係十二年後（Beta 線）夕第二次改變現實嘅回湧（[因果之環](01_world_rules_and_costs.md#rule-causal-loop)，CDL-431；揭露時機未定，唔可提前披露）<!-- CDL-290：無黑奏參與；CDL-006/007封閉循環設計作廢；CDL-431：補回意外嘅源頭 -->
+> - <a id="event-first-reality-change"></a>**第一次[改變現實](02_glossary.md#term-reality-change)**：晴香的悲痛透過靈樹（天然潛意識接口）引爆，創世因果能量湧出，將 Alpha 線覆寫為 Beta 線高魔世界；能量逆流擊中黑奏（具 Alpha 創傷共振條件），結合鐵絲網許願的因果信標，賦予黑奏魔法力量
 
 ## F-KH-13 現行安排：晴香 Act III 以殉道者姿態獨自承擔，偽高潮以失敗告終（句子細節作者要求唔好當定案）
 kind: plan

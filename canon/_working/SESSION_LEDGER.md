@@ -1,5 +1,14 @@
 # SESSION_LEDGER
 
+## 黑奏極致修正主義終點收斂（2026-12-11，CDL-435）
+- TRACE：story-writeback｜TARGETED（Theme、Character Growth、Canon/Continuity）｜核對 `canon/03_characters/aya.md`（L370–378）、`02_glossary.md`（L782–788）、`00_series_bible.md`（L106–148）｜盲審 無｜2026-12-11
+- 作者確認唔需要「徹底消滅全人類情緒」，共振地獄（痛楚公有化、消除選擇）已足夠。已更新 `canon/03_characters/aya.md` §極致修正主義的演化、`CANON_DECISION_LOG.md`（CDL-435）、`PROJECT_STATUS.md`、`SESSION_LEDGER.md`。
+
+## 凜「痛苦同快樂都冇所謂」心理討論與 Writeback（2026-12-11，CDL-434）
+- TRACE：story-orchestrator＋story-breaking＋story-writeback｜TARGETED（Character Growth、Canon/Continuity、Narrative Validation）｜跳過 Gameplay／Production：心理層｜核對 `canon/03_characters/rin.md`（L118–231）、`canon/03_characters/aya.md`（L340–385）｜盲審 無｜2026-12-11
+- 作者揀：接收快樂有刺激但冇「好／壞」標籤（微調 `rin.md` 行為鉤 1）；Act I 重組後已係底色，Act II–III 再加深；並要求將心理整理寫入凜角色檔。
+- Writeback：`canon/03_characters/rin.md`（痛覺信徒覺醒、最後嘅溫柔、行為鉤 1 & 3）、`CANON_DECISION_LOG.md`（CDL-434）、`PROJECT_STATUS.md`、`story_kb/facts/feedback.md`（F-FB-93/94）、`story_kb/threads/rin_broken_scale.md`。未動：`aya.md` L358 對照句；具體場戲候選仍係 DRAFT。
+
 ## 全作宏觀問題總掃（2026-11-14，T-018）
 - 2026-11-20 作者批文件同步：已改 04_timeline、05_story_outline、10_gameplay_bible、09_information_design、02_glossary、01_world_rules、06_visual_bible、yu.md、ACT_III_OUTLINE；CDL-419／420；未寫入：縫合／淚分工、三層認知、「多謝你」對象（待作者）。
 - TRACE：story-holistic-supervisor／SYSTEMIC／見 `HOLISTIC_PROBLEM_GAP_SWEEP_2026-11-14.md` 檔頭｜盲審 無｜三份 2026-09 Gap Map 未逐條對賬（STATUS_UNVERIFIED）。
@@ -3797,3 +3806,26 @@
 - TRACE：story-work-flow｜TARGETED 7 角度｜跳過 對白鏡頭玩法｜核對 BEAT_LIST 3–6、BEAT3／4／5 walkthrough｜盲審 無｜2026-12-08
 - [x] T-024：R17g 第一次出圖唔過（闊身、銀金、光由天落；可能用咗舊段落）→ 改寫做唔帶參考圖嘅完整 prompt（2026-12-08）
 - 場二段間核對：補回漏咗嘅「問點解拉走→藉口」；記三個未寫位（天台→街時間、晴香回應警告、當晚）。
+
+- 2026-12-08 T-026：作者講明要晴香 Beta 行為→Alpha 花子美夜子之死嘅因果之環；story-breaking；核對 world rules L439-476、L575-596、timeline L54、outline L291-325；提兩個候選（偽高潮抹痛湧返去／親身返去救）；記 F-FB-83 同 thread，未改 canon。
+
+- 2026-12-08 T-026：作者定向集體潛意識超越時間；問夕／其他時間線／結局回事故日；核對 yu.md、world rules L648；提合併草稿，記 F-FB-84 同 thread，未改 canon。
+
+- 2026-12-09 T-026：全面核對時間類設定（canon、Brief、decision log、backup）；更正兩個之前講法；記 F-FB-85 同 thread。待清理：glossary L874 逆流舊稿、timeline L290 重置舊稿、Soul Traversal 地位。
+
+- 2026-12-09 T-026：作者定因果之環由夕第二次改變現實造成、黑奏無跨時間線能力、二十年主觀（F-FB-86）；問寫唔寫入 canon。
+
+
+- 2026-12-09 T-026 writeback（story-writeback；作者選項卡「三樣一齊寫」）：CDL-431 因果之環、CDL-432 黑奏無跨時間線能力、CDL-433 二十年主觀。改 04_timeline、01_world_rules、02_glossary、aya.md、05_outline、12_philosophy、00_Story_Brief、CANON_DECISION_LOG；修 5 張知識卡引文行號，kb check 140/0；過時雷達 4 條因 CDL-433 重申 CDL-326 而亮，內容冇變。登記 QQ-239。
+  - TRACE：story-writeback｜TARGETED（canon 一致性、時序、下游揭露）｜略過製作／玩法（只寫事實）｜核對 timeline L50-362、glossary L874/L1097、aya L398-447、world rules L590-623、outline L27-291｜盲審 無｜2026-12-09
+  - [ ] 未處理：彩 aya.md 許願內容「救出」vs 時間線「保護」不一致；Brief 既視感／其他時間線描述未覆核；ACT_III/IV outline 內舊「134 年」「Soul Traversal」未掃。
+- 2026-12-09 T-026：writeback 後續討論因果之環下游（story-breaking 延續）；讀 outline L295-325、yu.md L155-170；草稿記 thread，未改 canon。
+
+- 2026-12-09 T-027：作者叫落檔——有分量嘅暖句子同「地獄爬上嚟」嗰句寫入 `story_kb/threads/weighted_lines.md`（DRAFT）；補 F-FB-88；撞號嘅暖說話反饋由 F-FB-68 改做 F-FB-87。未改 canon，主線下一步不變。
+  - 作者要求獨立文件：由對話紀錄整理 `canon/_working/2026-12-09_WEIGHTED_LINES_DISCUSSION_LOG.md`；修正撮要誤寫「阿哥」→弟弟。
+  - TRACE：story-work-flow（歸位落檔；之前討論 story-orchestrator／story-breaking）｜TARGETED（角色傷口、聲線、canon 一致）｜略過製作／玩法（未落場）｜依據角色檔，本次落檔冇重核原文｜盲審 無｜2026-12-09
+
+- 2026-12-09 T-026：作者問夕負擔由晴香分擔；核對 yu.md L84-88、world rules 單一靈魂；草稿記 thread／F-FB-87，未改 canon。
+
+- 2026-12-09 T-005：作者傾操推開無名男孩又想佢嚟又唔想；已揀男孩認真信咗「唔使」、操偷睇時剛好冇欺凌；作者鍾意「唔識佢個名」。落檔：新 `story_construction/MISAO_PUSH_PULL_DRAFT.md`（DRAFT）、`story_kb/threads/misao_boy_push_pull.md`、`feedback.md`（F-FB-89／90／91）；TASK_BOARD T-005、LAYER_MANIFEST 已更新。未改 canon，主線下一步不變。
+  - TRACE：story-orchestrator＋story-breaking｜TARGETED（人物成長、關係權力、知情、因果鏈、canon 連貫、真人感）｜略過玩法／導演／製作量｜核對 `ayakomoji_misao.md` L91–111、L406，`CANON_DECISION_LOG.md` L8｜盲審 無｜2026-12-09

@@ -51,8 +51,8 @@
 
 - 5 歲的[晴香](03_characters/haruka.md)（97+5=102）與 26 歲的[美夜子](03_characters/miyako.md)（76+26=102）為感情深厚的親姊妹
 - <a id="event-fence-encounter"></a>**鐵絲網偶遇**（CDL-288）：分歧事件發生前夕，5 歲晴香路過帝國實驗設施外圍，偶然目睹鐵絲網另一邊滿身傷痕、抱著爛熊公仔的彩正被守衛拖走。晴香在潛意識中許下天真願望：「如果有一個好強的人可以永遠保護佢就好了。」此許願成為創世能量的因果信標，在改變現實爆發時精準賦予黑奏人格魔法力量。此事件係 Act III 黑奏三段擊處刑的核心揭示，**敘事上扣起至 Act III 結尾**，不提前披露。
-- <a id="event-sisters-execution"></a>**家庭意外遇難**：花子與美夜子在同一事故中同時遇難，晴香在場目睹（**DFT-01 定案：花子與美夜子同時死亡，非先後**）<!-- CDL-290 override：死因改為意外，無黑奏參與；CDL-006/007封閉循環設計作廢 -->
-- <a id="event-first-reality-change"></a>**第一次[改變現實](02_glossary.md#term-reality-change)**：晴香的悲痛透過靈樹（天然潛意識接口）引爆，創世因果能量湧出，將 Alpha 線覆寫為 Beta 線高魔世界；能量逆流擊中黑奏（具 Alpha 創傷共振條件），結合鐵絲網許願的因果信標，賦予黑奏魔法力量與 Soul Traversal 能力
+- <a id="event-sisters-execution"></a>**家庭意外遇難**：花子與美夜子在同一事故中同時遇難，晴香在場目睹（**DFT-01 定案：花子與美夜子同時死亡，非先後**）。當時睇落係意外；真正源頭係十二年後（Beta 線）夕第二次改變現實嘅回湧（[因果之環](01_world_rules_and_costs.md#rule-causal-loop)，CDL-431；揭露時機未定，唔可提前披露）<!-- CDL-290：無黑奏參與；CDL-006/007封閉循環設計作廢；CDL-431：補回意外嘅源頭 -->
+- <a id="event-first-reality-change"></a>**第一次[改變現實](02_glossary.md#term-reality-change)**：晴香的悲痛透過靈樹（天然潛意識接口）引爆，創世因果能量湧出，將 Alpha 線覆寫為 Beta 線高魔世界；能量逆流擊中黑奏（具 Alpha 創傷共振條件），結合鐵絲網許願的因果信標，賦予黑奏魔法力量
 - 晴香的天真願望「如果家姐變做貓仔就唔會受傷」直接觸發美夜子的[避難所詛咒](02_glossary.md#term-sanctuary-curse)；機制條文見 [World Rules](01_world_rules_and_costs.md#section-alpha-beta)
 
 ### <a id="section-beta-line-history"></a><a id="event-beta-reset"></a>Beta 線重設
@@ -114,8 +114,8 @@
 | **[Act II](05_story_outline_canon.md#section-act-2)** | 113 年 5 月底-114 年 3 月 | Phase D（末日序曲）/ 英雄の刑場 / 幕末三段 | 世界擴張 → 營造史詩期待 |
 | ↓幕間插入 | 113 年 8 月中旬-114 年 2 月底 | 沉默之聲 | 純視覺緩衝（無對白）|
 | **[Act III](05_story_outline_canon.md#section-act-3)** | 114 年 3 月初-5 月底 | Phase G/H（地下突圍+月光對峙）/ Phase I（恐怖家家酒）/ Phase J（帝國廣場+偽高潮）| 引爆結構詭計 → 偽高潮 → 坍塌 |
-| 二十年守望 | 114 年 5 月底-134 年 7 月 | — | 晴香沉入集體潛意識；夕維持肉身 |
-| **[Act IV](05_story_outline_canon.md#section-act-4)** | 134 年 7 月- | 母愛的琥珀 / 膠布哲學第四層 / 靈魂共鳴 / 強制索回 | 回答存在問題 → 主題閉環 |
+| 二十年守望（晴香主觀） | 114 年 5 月底起，客觀只數日 | — | 晴香沉入集體潛意識；夕維持肉身 |
+| **[Act IV](05_story_outline_canon.md#section-act-4)** | 114 年（J8 後數日）- | 母愛的琥珀 / 膠布哲學第四層 / 靈魂共鳴 / 強制索回 | 回答存在問題 → 主題閉環 |
 
 ---
 
@@ -275,31 +275,32 @@
 
 <!-- ═══ ACT III 結束（偽高潮坍塌）/ 二十年守望開始 ═══ -->
 
-### <a id="section-114-twenty-years"></a>114 年 6 月-134 年 6 月：二十年守望
+### <a id="section-114-twenty-years"></a>二十年守望（晴香主觀二十年；客觀只過數日）
 
 - <a id="event-alpha-days"></a>**Alpha 線的幾日**：夕在重建的 Alpha 線度過數日，發現內心創傷無法被治癒——證明「過去無法被修正，只能被接納」
 - <a id="event-disillusion"></a>**幻滅與還原**：夕試圖撥回 Beta 線，造成時間線裂痕
+- <a id="event-causal-loop"></a>**因果之環（CDL-431）**：夕呢次（全作第二次）改變現實嘅回湧穿返去帝國歷 102 年，成為花子與美夜子遇難嘅源頭，亦令五歲晴香嘅潛力之種扭曲成情緒增幅器（回湧喺接管定撥回邊一刻發生、角色幾時知，未定）
 - <a id="event-resonance-hell-2"></a>**[共振地獄](02_glossary.md#term-resonance-hell)第二階段**：[緋潮](02_glossary.md#term-scarlet-tide)爆發——時間線裂痕的副產品
 - <a id="event-faceless-truth"></a>**[無臉執行官](02_glossary.md#term-faceless-executor)真相**：揭露無臉執行官就是[秋穗](03_characters/akiho.md)嘅命運，全句——唔分主線定失敗時間線，呢個都係佢最終會變成嘅嘢（CDL-394）
 - <a id="event-twenty-year-vigil"></a>**二十年守望**：晴香意識被困於[集體潛意識](02_glossary.md#term-collective-unconscious)；夕維持身體機能，對抗黑奏侵蝕
 
 <!-- ═══ 二十年守望結束 / ACT IV 開始 ═══ -->
 
-### <a id="section-114-july-new"></a>134 年 7 月（新現實）：覺醒（Act IV 開場）
+### <a id="section-114-july-new"></a>覺醒（Act IV 開場；J8 後數日）
 
-- <a id="event-time-reset"></a>**時間重置**：世界重置回 114 年 7 月，只有晴香保留記憶
+- <a id="event-time-reset"></a>~~**時間重置**~~：舊稿「世界重置回 114 年 7 月」作廢（CDL-433）——冇世界重置，現實只過咗數日；二十年只係晴香主觀感受
 - <a id="event-post-story-begin"></a>**故事後段開端**：晴香甦醒於新現實；愛莉成為魔法少女；朔轉變為「解放者」
 - <a id="event-amber-of-love"></a>**母愛的琥珀**：晴香被困於「完美世界」——花子還活著，美夜子是普通少女
 
-### <a id="section-114-august"></a>134 年 8 月：自我整合
+### <a id="section-114-august"></a>自我整合
 
 - <a id="event-self-integration"></a>**自我整合**：晴香選擇離開「母愛的琥珀」，將對母愛的渴望收回心中，完成覺醒。不是弒母——是整合
 - <a id="event-band-aid-layer4"></a>**[膠布哲學](02_glossary.md#term-band-aid-philosophy)第四層**（終極抉擇）：覺醒後第一個夜晚，晴香獨自站在廢墟高處，撕開手臂上「在夢境中不存在、但在現實中積累了二十年」的膠布，鮮血與淚水一起流下。核心台詞：「好痛。」（嘴角微笑）「但係依份痛……係我自己既。」弧光收束：從「遮蓋者」成為「直視者」——不再逃避傷口，選擇與痛苦共存並吸收。<!-- 見 05_story_outline_canon.md#director-band-aid-4th; Source: backup/screenwriter/05_Story_Outline_Director_Notes.md 行 63-74 -->
 - <a id="event-aeri-magical-girl-debut"></a>**愛莉作為魔法少女登場**：愛莉以魔法少女身份正式現身，填補晴香缺席留下的守護缺口；提供「同起點、異態度、異結果」的對照證據，支撐終局選擇可信度。<!-- 見 05_story_outline_canon.md#section-act4-key-events 節點 3 -->
 
-### <a id="section-114-september"></a>134 年 9 月：最終決戰
+### <a id="section-114-september"></a>最終決戰
 
-> **CDL-430（2026-11-20）**：本節事件現實時間為 J8 後數日（主觀二十年、客觀數日，CDL-326）；「134 年」僅標主觀／結局後年份，具體日期待 Act IV 設計重標。
+> **CDL-430／433**：本節事件現實時間為 J8 後數日（主觀二十年、客觀數日，CDL-326）；具體日期待 Act IV 設計。
 
 - <a id="event-final-battle"></a>**最終決戰**：晴香匯聚眾人「態度」的力量
 - <a id="event-resonance-hell-3"></a>**[共振地獄](02_glossary.md#term-resonance-hell)第三階段**：黑奏試圖開啟全人類的[情緒視覺](02_glossary.md#term-emotional-qualia)；晴香做出第三選擇——既不開啟也不完全關閉，守護「不確定中的信任」
@@ -328,8 +329,8 @@
 | [希望背叛](#event-hope-betrayal) | 114 年 5 月 | 英雄敘事正式斷裂，進入存在命題 | [晴香](03_characters/haruka.md) |
 | [母愛的琥珀](#event-amber-of-love) | 114 年 7 月 | 晴香從逃避回到承擔，完成自我整合前置 | [晴香](03_characters/haruka.md) |
 | [靈魂共鳴](#event-soul-resonance) | 114 年 9 月 | 逝者態度跨越生死，完成主題驗證 | 晴香、操、紫音 |
-| [膠布哲學第四層](#event-bittersweet-ending) | 134 年 7 月後 | 晴香接受「世界本身就是不完美的膠布」——最終主題收束 | [晴香](03_characters/haruka.md) |
-| [愛莉魔法少女登場](#event-post-story-begin) | 134 年 7 月 | 愛莉作為魔法少女正式現身，接續守護缺口 | [愛莉](03_characters/aeri.md)、[晴香](03_characters/haruka.md) |
+| [膠布哲學第四層](#event-bittersweet-ending) | Act IV（J8 後數日起） | 晴香接受「世界本身就是不完美的膠布」——最終主題收束 | [晴香](03_characters/haruka.md) |
+| [愛莉魔法少女登場](#event-post-story-begin) | 114 年（J8 後數日） | 愛莉作為魔法少女正式現身，接續守護缺口 | [愛莉](03_characters/aeri.md)、[晴香](03_characters/haruka.md) |
 
 ## <a id="section-eternal-return"></a>VI. 永劫回歸：時間循環
 
@@ -349,7 +350,7 @@
 
 ### <a id="event-haruka-ascension"></a>晴香的命運（Forced Ascension）
 
-- **被強制索回時刻**：帝國歷 134 年 9 月（修正：原寫114年9月與上方 section header「134年9月：最終決戰」不一致，Round 037 廿年空白時序修訂遺漏此處，2026-07-05 統一更正）
+- **被強制索回時刻**：Act IV 末（客觀 J8 後數日；舊稿「134 年 9 月」作廢，CDL-433）
 - **核心**：創世者的責任——無法選擇命運，但選擇讓結局成為救贖而非詛咒
 
 ---
@@ -358,8 +359,8 @@
 - 涵蓋帝國歷 0-134 年（+後）
 - 關鍵事件節點：110+
 - Alpha/Beta 分歧點：**帝國歷 102 年**（見 [Decision Log：CF-002](99_decision_log.md#decision-cf002)）
-- 故事主線：帝國歷 113-134 年
-- 幕別：Act I（113/3-5月）/ Act II（113/5月底-114/3月）/ Act III（114/3-5月底）/ 二十年守望（114/6月-134/7月）/ Act IV（134/7月-）
+- 故事主線：帝國歷 113-114 年（如保留二十年後嘅結局場景，另計）
+- 幕別：Act I（113/3-5月）/ Act II（113/5月底-114/3月）/ Act III（114/3-5月底）/ 二十年守望（晴香主觀；客觀數日）/ Act IV（114 年，J8 後數日起）
 
 **See also**: [Story Outline](05_story_outline_canon.md) | [World Rules — Alpha/Beta](01_world_rules_and_costs.md#section-alpha-beta) | [Character Index](03_character_index.md)
 
