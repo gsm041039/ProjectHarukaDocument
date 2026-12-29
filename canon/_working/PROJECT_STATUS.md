@@ -1,4 +1,6 @@
 # PROJECT_STATUS
+
+> **2026-12-29：** `00_Story_Brief.html` 已同步到 CDL-435（含補返彩犧牲位置）；見 `BRIEF_SYNC_MANIFEST_2026-12-29.md`。主線單一步不變。
 - **2026-12-11 黑奏修正主義終點收斂（CDL-435）**：作者確認移除「徹底消滅情緒本身」，`canon/03_characters/aya.md` 已收斂為以共振地獄（強制痛楚公有化、消除選擇）為終點；共振地獄與經歷／螢／覺醒／晴香之深化討論進行中。
 - **2026-12-11 凜心理深化 writeback（CDL-434）**：作者確認「痛苦同快樂都冇所謂（磨平好壞軸）」、接收快樂有刺激無好壞標籤、Act I 重組後已係底色、正負刺激同波幅＋介意有冇害人＋肌肉記憶避開人群，已 writeback `canon/03_characters/rin.md`；具體場戲候選仍留 `story_kb/threads/rin_broken_scale.md`（DRAFT）。`aya.md` L358 對照措辭未動。
 - **2026-12-09 創作閒談落檔（T-027，DRAFT）**：有分量嘅暖句子同「地獄爬上嚟」嗰句記入 `story_kb/threads/weighted_lines.md`；未定位、未批、未改 canon；主線下一步不變。

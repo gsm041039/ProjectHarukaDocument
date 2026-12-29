@@ -4427,6 +4427,242 @@
       text-align: center;
       padding: 3px 0;
     }
+
+    /* ── 易讀性小改善（2026-12-29） ── */
+    a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid #c4b5fd;
+      outline-offset: 2px
+    }
+
+    #readProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      background: linear-gradient(90deg, #7c3aed, #db2777);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 1000;
+      pointer-events: none
+    }
+
+    #backToTop {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid #4c1d95;
+      background: #1a1425;
+      color: #e9d5ff;
+      font-size: 20px;
+      cursor: pointer;
+      z-index: 900
+    }
+
+    #backToTop[hidden] {
+      display: none
+    }
+
+    @media(max-width:680px) {
+      #story .story-strip, .story-strip {
+        grid-template-columns: 1fr !important
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto !important
+      }
+    }
+
+    @media print {
+      #readProgress, #backToTop {
+        display: none
+      }
+    }
+
+    /* ── 版面美化（2026-12-29） ── */
+    @media(min-width:769px) {
+      .char-imgs {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important
+      }
+    }
+
+    .char-imgs > * {
+      min-width: 0
+    }
+
+    .char-img-item,
+    .char-img-item:only-child {
+      height: auto !important;
+      min-height: 0 !important;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      background: #100c1a
+    }
+
+    .char-img-item img {
+      object-fit: contain !important;
+      object-position: center !important
+    }
+
+    .char-img-item:hover img {
+      transform: none
+    }
+
+    .story-node[data-jump-to] {
+      padding-bottom: 30px
+    }
+
+    .sidebar .sb-label {
+      font-size: 12px;
+      color: #a78bfa
+    }
+
+    #sbSearch {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      padding: 10px 12px;
+      background: var(--sbg)
+    }
+
+    #sbSearch input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid #4c1d95;
+      background: #0f0a15;
+      color: #f1ecff;
+      font: inherit;
+      font-size: 14px
+    }
+
+    #sbResults {
+      max-height: 60vh;
+      overflow-y: auto
+    }
+
+    #sbResults button {
+      display: block;
+      width: 100%;
+      text-align: left;
+      margin-top: 4px;
+      padding: 8px 10px;
+      border: 0;
+      border-radius: 8px;
+      background: rgba(124, 58, 237, .12);
+      color: #e9d5ff;
+      font: inherit;
+      font-size: 13px;
+      line-height: 1.5;
+      cursor: pointer
+    }
+
+    #sbResults button:hover {
+      background: rgba(124, 58, 237, .32)
+    }
+
+    #sbResults small {
+      display: block;
+      color: #a0a0a0
+    }
+
+    .search-hit {
+      outline: 2px solid #f472b6;
+      outline-offset: 4px;
+      border-radius: 6px
+    }
+
+    @media(max-width:600px) {
+      header h1, h1 {
+        font-size: 22px !important;
+        line-height: 1.4
+      }
+
+      h1 > span {
+        text-align: left
+      }
+    }
+
+    @media(max-width:768px) {
+      #sbSearch {
+        padding-top: 14px
+      }
+    }
+
+    /* ── 閱讀次序（2026-12-29） ── */
+    #reader-map.reader-dashboard { padding-top: 28px !important }
+    .reader-dashboard .dash-head { display: block }
+
+    .read-path {
+      margin: 6px 0 18px;
+      padding: 16px 18px;
+      border: 1px solid #6d28d9;
+      border-radius: 14px;
+      background: rgba(124, 58, 237, .12)
+    }
+
+    .read-path ol {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 10px 0;
+      padding: 0;
+      counter-reset: step
+    }
+
+    .read-path li { margin: 0; counter-increment: step }
+
+    .read-path li a {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #2a1b4f;
+      color: #f1ecff;
+      text-decoration: none
+    }
+
+    .read-path li a::before {
+      content: counter(step) ". ";
+      color: #c4b5fd
+    }
+
+    .read-path > span { font-size: 12.5px; color: var(--muted) }
+
+    .deep-fold > summary { cursor: pointer; list-style-position: outside }
+    .deep-fold > summary h3 { display: inline; border: 0; margin-right: 10px }
+    .deep-fold > summary span { font-size: 12.5px; color: var(--muted) }
+    .deep-fold[open] > summary { margin-bottom: 12px }
+
+    .sec-hint {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted)
+    }
+
+    details[open] > summary .sec-hint { display: none }
+
+    #sbCastToggle {
+      display: block;
+      width: calc(100% - 24px);
+      margin: 4px 12px;
+      padding: 7px 10px;
+      border: 1px solid #3b2a6b;
+      border-radius: 8px;
+      background: transparent;
+      color: #c4b5fd;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer
+    }
   </style>
 </head>
 
@@ -4443,9 +4679,9 @@
 
     <div class="sb-label">01 入門理解</div>
     <a href="#what">這是什麼故事？</a>
+    <a href="#theme">主題</a>
     <a href="#why">為何創作</a>
     <a href="#directing">導演設計原則</a>
-    <a href="#theme">主題</a>
 
     <div class="sb-div"></div>
 
@@ -4516,8 +4752,8 @@
   <main class="content">
     <div class="hero">
       <h1 style="display:flex;align-items:center;gap:14px;justify-content:center"><img src="art/Others/Logo.png"
-          alt="Project Haruka Logo" style="height:1.1em;width:auto;vertical-align:middle">奇蹟魔法少女<a
-          href="#c-haruka">晴香</a> — Story Brief</h1>
+          alt="Project Haruka Logo" style="height:1.1em;width:auto;vertical-align:middle"><span>奇蹟魔法少女<a
+          href="#c-haruka">晴香</a> — Story Brief</span></h1>
       <div class="sub">一個不小心用情緒改寫了整個世界的少女，和她因此無法逃開的命運。</div>
       <div class="links">
         <a href="canon/00_series_bible.md">Series Bible</a>
@@ -4533,6 +4769,11 @@
           <p style="font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 8px">這是一份劇情百科。第一次讀：先看側欄「01 入門理解」，再按需要查角色與時間線。角色對外名字以本頁為準；未在本頁寫明的討論草稿，不算已定劇情。</p>
         </div>
       </div>
+      <nav class="read-path" aria-label="快速了解路線">
+        <strong>第一次讀？照呢個次序：</strong>
+        <ol><li><a href="#what">這是什麼故事</a></li><li><a href="#theme">主題</a></li><li><a href="#world">世界觀</a></li><li><a href="#chars">角色</a></li><li><a href="#story">故事流程</a></li><li><a href="#ending">結局</a></li></ol>
+        <span>角色卡同深入設定預設摺起，撳開先睇；搵嘢用側欄搜尋。</span>
+      </nav>
       <div class="dash-grid">
         <a class="dash-card" href="#what"><strong>01 入門理解</strong><span>故事是什麼、為何創作、主題句。適合第一次打開文件的人。</span></a>
         <a class="dash-card" href="#world"><strong>02 世界與系統</strong><span>日區/夜區、七法則、隱藏機制、名字系統、魔法少女制度。</span></a>
@@ -4576,6 +4817,36 @@
 
               </div>
             </article>
+            <article class="subcard flow-feature feature-logline">
+              <h3>Logline</h3>
+              <blockquote class="bq-dark">
+                <p>在一座被帝國管控情緒的城市，偶像<a href="#c-haruka">晴香</a>變身魔法少女、清剿情緒怪物。但她不知道：這個世界是她五歲時在恐懼中親手造出來的。</p>
+                <p>她體內住著五歲幼童<a href="#c-fei">菲</a>——被切割出去的陰影，獨自承載最痛的記憶。她的隊友<a href="#c-keishi">葉語彩</a>，其實與帝國暴君<a
+                    href="#c-keishi">刑思</a>同用一個身體。</p>
+                <p>
+                  帝國把所有少女的情緒拿來賣。而這一切剝削的根基，是晴香五歲時發動的「奇蹟」——一次改寫現實的行為，造出了整個魔法世界，也造出了所有剝削的來源。奇蹟可以改寫世界，但無法真正復活死者、無法消除痛苦、無法免除因果債。最後的問題只有一個：態度屬唔屬於自己——即使唔保證安慰、亦唔係單向勝利。
+                </p>
+              </blockquote>
+              <div class="dual" style="margin-top:20px">
+                <div class="box box-green">
+                  <h4>這個故事 IS</h4>
+                  <ul style="margin:0;padding-left:16px">
+                    <li>解構魔法少女類型的存在主義寓言——以甜美包裝殘酷，再反覆刺穿</li>
+                    <li>心理學的具現化：變身＝逃避 / 心理疾病，鏡子＝被壓抑的陰影</li>
+                    <li>最終訊息：態度永遠屬於自己；故事不保證它帶來解脫或安慰——面對同一種痛，有人講得出承擔，有人連自己都確認不到</li>
+                  </ul>
+                </div>
+                <div class="box box-red">
+                  <h4>這個故事 IS NOT</h4>
+                  <ul style="margin:0;padding-left:16px">
+                    <li>傳統熱血魔法少女（變身→打怪→勝利）</li>
+                    <li>單純的黑暗獵奇（為虐而虐）</li>
+                    <li>虛無主義（一切無意義）</li>
+                    <li>靠「打倒大反派」解決根本問題的故事</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
             <article class="subcard flow-table flow-short">
               <h3>玩家實際在做什麼</h3>
               <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 16px">
@@ -4617,39 +4888,81 @@
               </table>
               <p>玩家的選擇不會創造完美快樂結局，但會影響角色如何理解自己、他人如何記憶死者、以及<a href="#c-haruka">晴香</a>最終以什麼態度面對無法逃避的代價。融合之後她的意識是否仍可辨認、那一步算不算完全自由的選擇，故事刻意留白。</p>
             </article>
-            <article class="subcard flow-feature feature-logline">
-              <h3>Logline</h3>
-              <blockquote class="bq-dark">
-                <p>在一座被帝國管控情緒的城市，偶像<a href="#c-haruka">晴香</a>變身魔法少女、清剿情緒怪物。但她不知道：這個世界是她五歲時在恐懼中親手造出來的。</p>
-                <p>她體內住著五歲幼童<a href="#c-fei">菲</a>——被切割出去的陰影，獨自承載最痛的記憶。她的隊友<a href="#c-keishi">葉語彩</a>，其實與帝國暴君<a
-                    href="#c-keishi">刑思</a>同用一個身體。</p>
-                <p>
-                  帝國把所有少女的情緒拿來賣。而這一切剝削的根基，是晴香五歲時發動的「奇蹟」——一次改寫現實的行為，造出了整個魔法世界，也造出了所有剝削的來源。奇蹟可以改寫世界，但無法真正復活死者、無法消除痛苦、無法免除因果債。最後的問題只有一個：態度屬唔屬於自己——即使唔保證安慰、亦唔係單向勝利。
-                </p>
-              </blockquote>
-              <div class="dual" style="margin-top:20px">
-                <div class="box box-green">
-                  <h4>這個故事 IS</h4>
-                  <ul style="margin:0;padding-left:16px">
-                    <li>解構魔法少女類型的存在主義寓言——以甜美包裝殘酷，再反覆刺穿</li>
-                    <li>心理學的具現化：變身＝逃避 / 心理疾病，鏡子＝被壓抑的陰影</li>
-                    <li>最終訊息：態度永遠屬於自己；故事不保證它帶來解脫或安慰——面對同一種痛，有人講得出承擔，有人連自己都確認不到</li>
-                  </ul>
-                </div>
-                <div class="box box-red">
-                  <h4>這個故事 IS NOT</h4>
-                  <ul style="margin:0;padding-left:16px">
-                    <li>傳統熱血魔法少女（變身→打怪→勝利）</li>
-                    <li>單純的黑暗獵奇（為虐而虐）</li>
-                    <li>虛無主義（一切無意義）</li>
-                    <li>靠「打倒大反派」解決根本問題的故事</li>
-                  </ul>
-                </div>
-              </div>
-            </article>
           </div>
           <div class="bq-tip">
             <p>閱讀提示：本文會先用情感與世界直覺建立理解，再逐步解釋 Alpha / Beta 線、魔法少女系統、角色關係與結局。第一次閱讀時，不需要先記住所有術語；每個關鍵概念會在首次出現時即場解釋。</p>
+          </div>
+        </section>
+        <section class="sec dashboard-heavy" id="theme">
+          <h2>主題</h2>
+          <div class="section-lead">
+            <blockquote class="bq-dark">
+              <p><strong>主題句</strong>：「命運強加於你，無從逃避——態度永遠屬於自己，但故事唔承諾佢會帶嚟安慰。」</p>
+            </blockquote>
+            <div class="box box-amber" style="margin:16px 0;font-size:13.5px">
+              <strong>「態度」的精確定義</strong>：在本作中，「態度」不是樂觀口號，而是面對不可改變的痛苦時，一個人選擇逃避、控制、轉嫁，還是承認、承擔、繼續活下去的方式。它不保證好結果，但它是痛苦中僅存的主體性。
+              <p style="margin:8px 0 0;font-size:12.5px;opacity:.85">「命運」喺呢個世界唔係一句抽象修辭——佢就係情緒守恆、Alpha 線事實不可改、因果債務必須歸還呢批不可逆世界規則本身（詳見〈<a
+                  href="#laws">七個核心法則</a>〉）。「態度」就係喺呢啲規則之下，仍然屬於一個人自己嘅選擇空間。</p>
+            </div>
+          </div>
+          <div class="subsection-grid">
+            <article class="subcard flow-long" style="border-left:4px solid #7c3aed">
+              <h3>假甜 vs 真暖——本作最核心的情感矛盾</h3>
+              <p style="font-size:13.5px;line-height:1.85;margin:0 0 16px">
+                角色與觀眾要在故事中慢慢學識分辨：什麼是甜，什麼是真；什麼是逃避，什麼是真正能支撐人活下去的力量。這不是一道非此即彼的題——兩者都可以同時是真實的，但只有一種能讓人在痛苦中繼續行下去。</p>
+              <div class="dual">
+                <div class="box box-dark">
+                  <h4 style="color:#f9a8d4;margin-bottom:8px">假甜</h4>
+                  <p style="margin:0 0 10px;font-size:13.5px">魔法少女的夢幻形象、情緒商品、偶像光環、都市繁華——往往是好看、舒服、令人想依賴，甚至有一部份真實情感寄託的存在。
+                  </p>
+                  <p style="margin:0;font-size:13px;color:var(--muted)">
+                    它危險的地方在於：它會讓人活下去，但同時阻止人真正面對痛苦。它是一種甜美的延緩，一種有代價的逃避。</p>
+                </div>
+                <div class="box box-light">
+                  <h4 style="color:#a78bfa;margin-bottom:8px">真暖</h4>
+                  <p style="margin:0 0 10px;font-size:13.5px">
+                    永遠不是宏大、神聖、拯救式的。往往非常小、非常廉價、非常日常——一塊膠布、一粒糖、一句真正承認對方痛苦的話、一個可以暫時坐低呼吸的地方。</p>
+                  <p style="margin:0;font-size:13px;color:var(--muted)">
+                    它不立即改變世界，也不消除痛苦。但它讓人明白：自己不是完全孤立的，自己仍然值得被看見——而這份被承認，足以成為重新前進的火種。</p>
+                </div>
+              </div>
+            </article>
+            <article class="subcard flow-table flow-short">
+              <h3>四大子主題</h3>
+              <div class="tw table-wrap-ok">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>子主題</th>
+                      <th>核心命題</th>
+                      <th>代表角色</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>A：力量的代價</strong></td>
+                      <td>任何超凡力量都伴隨對人性的侵蝕</td>
+                      <td>所有魔法少女</td>
+                    </tr>
+                    <tr>
+                      <td><strong>B：完美的幻象</strong></td>
+                      <td>追求「無痛苦、無瑕疵」的非人道本質</td>
+                      <td>操、<a href="#c-keishi">刑思</a></td>
+                    </tr>
+                    <tr>
+                      <td><strong>C：身份的本質</strong></td>
+                      <td>內在態度比外在形態更能定義存在</td>
+                      <td>紫音、<a href="#c-miyako">美夜子</a></td>
+                    </tr>
+                    <tr>
+                      <td><strong>D：連結的價值</strong></td>
+                      <td>共情與守望是抵抗絕望的終極力量</td>
+                      <td>晴香、<a href="#c-saku">朔</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
           </div>
         </section>
         <!-- ═══════════════════════════════════════════════ 為何創作 -->
@@ -4936,78 +5249,6 @@
           </div>
         </section>
         <!-- ═══════════════════════════════════════════════ 主題 -->
-        <section class="sec dashboard-heavy" id="theme">
-          <h2>主題</h2>
-          <div class="section-lead">
-            <blockquote class="bq-dark">
-              <p><strong>主題句</strong>：「命運強加於你，無從逃避——態度永遠屬於自己，但故事唔承諾佢會帶嚟安慰。」</p>
-            </blockquote>
-            <div class="box box-amber" style="margin:16px 0;font-size:13.5px">
-              <strong>「態度」的精確定義</strong>：在本作中，「態度」不是樂觀口號，而是面對不可改變的痛苦時，一個人選擇逃避、控制、轉嫁，還是承認、承擔、繼續活下去的方式。它不保證好結果，但它是痛苦中僅存的主體性。
-              <p style="margin:8px 0 0;font-size:12.5px;opacity:.85">「命運」喺呢個世界唔係一句抽象修辭——佢就係情緒守恆、Alpha 線事實不可改、因果債務必須歸還呢批不可逆世界規則本身（詳見〈<a
-                  href="#laws">七個核心法則</a>〉）。「態度」就係喺呢啲規則之下，仍然屬於一個人自己嘅選擇空間。</p>
-            </div>
-          </div>
-          <div class="subsection-grid">
-            <article class="subcard flow-long" style="border-left:4px solid #7c3aed">
-              <h3>假甜 vs 真暖——本作最核心的情感矛盾</h3>
-              <p style="font-size:13.5px;line-height:1.85;margin:0 0 16px">
-                角色與觀眾要在故事中慢慢學識分辨：什麼是甜，什麼是真；什麼是逃避，什麼是真正能支撐人活下去的力量。這不是一道非此即彼的題——兩者都可以同時是真實的，但只有一種能讓人在痛苦中繼續行下去。</p>
-              <div class="dual">
-                <div class="box box-dark">
-                  <h4 style="color:#f9a8d4;margin-bottom:8px">假甜</h4>
-                  <p style="margin:0 0 10px;font-size:13.5px">魔法少女的夢幻形象、情緒商品、偶像光環、都市繁華——往往是好看、舒服、令人想依賴，甚至有一部份真實情感寄託的存在。
-                  </p>
-                  <p style="margin:0;font-size:13px;color:var(--muted)">
-                    它危險的地方在於：它會讓人活下去，但同時阻止人真正面對痛苦。它是一種甜美的延緩，一種有代價的逃避。</p>
-                </div>
-                <div class="box box-light">
-                  <h4 style="color:#a78bfa;margin-bottom:8px">真暖</h4>
-                  <p style="margin:0 0 10px;font-size:13.5px">
-                    永遠不是宏大、神聖、拯救式的。往往非常小、非常廉價、非常日常——一塊膠布、一粒糖、一句真正承認對方痛苦的話、一個可以暫時坐低呼吸的地方。</p>
-                  <p style="margin:0;font-size:13px;color:var(--muted)">
-                    它不立即改變世界，也不消除痛苦。但它讓人明白：自己不是完全孤立的，自己仍然值得被看見——而這份被承認，足以成為重新前進的火種。</p>
-                </div>
-              </div>
-            </article>
-            <article class="subcard flow-table flow-short">
-              <h3>四大子主題</h3>
-              <div class="tw table-wrap-ok">
-                <table>
-                  <thead>
-                    <tr>
-                      <th>子主題</th>
-                      <th>核心命題</th>
-                      <th>代表角色</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>A：力量的代價</strong></td>
-                      <td>任何超凡力量都伴隨對人性的侵蝕</td>
-                      <td>所有魔法少女</td>
-                    </tr>
-                    <tr>
-                      <td><strong>B：完美的幻象</strong></td>
-                      <td>追求「無痛苦、無瑕疵」的非人道本質</td>
-                      <td>操、<a href="#c-keishi">刑思</a></td>
-                    </tr>
-                    <tr>
-                      <td><strong>C：身份的本質</strong></td>
-                      <td>內在態度比外在形態更能定義存在</td>
-                      <td>紫音、<a href="#c-miyako">美夜子</a></td>
-                    </tr>
-                    <tr>
-                      <td><strong>D：連結的價值</strong></td>
-                      <td>共情與守望是抵抗絕望的終極力量</td>
-                      <td>晴香、<a href="#c-saku">朔</a></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </article>
-          </div>
-        </section>
         <!-- ═══════════════════════════════════════════════ 02 世界與系統 -->
         <div class="category-section">
           <h2 class="category-title">02 世界與系統</h2>
@@ -5040,29 +5281,6 @@
               </div>
               <p style="font-size:12px;color:var(--muted)">兩條線不是「真世界 vs 假世界」。Alpha 線是事件，Beta
                 線是那個人面對事件的方式——兩者同時都是真實的。詳細說明見下方「Alpha 線與 Beta 線」章節。</p>
-            </article>
-            <article class="subcard flow-short" style="grid-column:1/-1">
-              <h3>市民眼中的世界</h3>
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-                <div class="box box-light">
-                  <h4 style="margin:0 0 6px">市民知道的</h4>
-                  <p style="margin:0;font-size:13px">情緒力量公開存在，城市有「魔法屍骸」——曾經是人，情感耗盡後轉化，威脅街道廢墟中嘅市民，同洪水罪案一樣係需要處理嘅社會問題。但能親自使用嘅人極少：歷史記錄話夜區居民因靈樹能量殘留天生有輕微自發魔法（點燈/感知情緒/短暫觸碰集體潛意識，但唔可以戰鬥），日區居民完全冇。對大多數人，魔法係「別人嘅事」，只能睇直播旁觀。</p>
-                </div>
-                <div class="box box-light">
-                  <h4 style="margin:0 0 6px">佢哋睇到嘅魔法少女</h4>
-                  <p style="margin:0;font-size:13px">光幕濾鏡將滿身血污嘅戰鬥過濾成優雅揮劍嘅<abbr
-                      title="光幕濾鏡自動套在日區公開戰鬥畫面上的美化標籤，與「魔女狩獵」並為兩大輿論工具——不是官方魔法少女偶像認證制度；市民誤讀成英雄／偶像，帝國預設仍是捕獵／兵器化">維多利亞天使</abbr>，粉絲打賞送禮留言「你是我們的希望」。制度上從未有官方偶像認證——只有<a
-                      href="#c-haruka">晴香</a>經經理人被個別經營成個人品牌，其餘人被睇到純粹因為監控自動採集。</p>
-                </div>
-                <div class="box box-dark">
-                  <h4 style="margin:0 0 6px">帝國實際做嘅</h4>
-                  <p style="margin:0;font-size:13px">透過維多利亞之淚喺市民觀看直播時收割崇拜情緒做能源；裝置後門實時監控提取少女每次戰鬥嘅情緒燃燒數據，使用者通常毫不知情（秋穗嘅血糖錶係另一條線，佢自己一早知情）——少女越熱血，帝國數據越豐富。夜區從未見過「天使」，濾鏡只覆蓋日區，夜區睇到嘅一直係滿身傷痕、喺廢墟中發抖嘅孩子。</p>
-                </div>
-                <div class="box box-dark">
-                  <h4 style="margin:0 0 6px" id="world-spirit-tree-misread">隱藏真相</h4>
-                  <p style="margin:0;font-size:12px;color:var(--muted)">帝國發動靈樹戰爭嘅真實動機係奪取資源，唔係「為咗呢批天生有魔法嘅人口」——「靈樹能量殘留」係呢個世界連自己歷史記錄都深信不疑嘅解釋，真正機制係晴香102年「改變現實」嘅回填效應：奇蹟透過靈樹（現實與集體潛意識嘅樞紐）將前後自洽嘅歷史回溯編織返入去，令夜區居民嘅魔法親和力睇落好似「自古有之」。靈樹戰爭、帝國奪取資源嘅動機本身冇變，變嘅只係更深一層因果：夜區居民嘅天賦其實係晴香願望延伸嘅結果，同真正古代歷史難以分辨。此外除晴香外，美夜子/操/紫音/彩全部唔係偶像——被睇到純粹因監控自動採集，唔涉及制度性包裝。</p>
-                </div>
-              </div>
             </article>
             <article class="subcard flow-visual flow-short">
               <h3>地理設定：維多利亞城</h3>
@@ -5117,6 +5335,31 @@
                 <span><strong>Beta 意識形態侵蝕</strong>正在發生</span>
               </div>
 
+            </article>
+            <article class="subcard flow-short" style="grid-column:1/-1">
+              <details class="deep-fold">
+              <summary><h3>市民眼中的世界</h3><span>市民知道咩、帝國實際做咩、隱藏真相（深入設定）</span></summary>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+                <div class="box box-light">
+                  <h4 style="margin:0 0 6px">市民知道的</h4>
+                  <p style="margin:0;font-size:13px">情緒力量公開存在，城市有「魔法屍骸」——曾經是人，情感耗盡後轉化，威脅街道廢墟中嘅市民，同洪水罪案一樣係需要處理嘅社會問題。但能親自使用嘅人極少：歷史記錄話夜區居民因靈樹能量殘留天生有輕微自發魔法（點燈/感知情緒/短暫觸碰集體潛意識，但唔可以戰鬥），日區居民完全冇。對大多數人，魔法係「別人嘅事」，只能睇直播旁觀。</p>
+                </div>
+                <div class="box box-light">
+                  <h4 style="margin:0 0 6px">佢哋睇到嘅魔法少女</h4>
+                  <p style="margin:0;font-size:13px">光幕濾鏡將滿身血污嘅戰鬥過濾成優雅揮劍嘅<abbr
+                      title="光幕濾鏡自動套在日區公開戰鬥畫面上的美化標籤，與「魔女狩獵」並為兩大輿論工具——不是官方魔法少女偶像認證制度；市民誤讀成英雄／偶像，帝國預設仍是捕獵／兵器化">維多利亞天使</abbr>，粉絲打賞送禮留言「你是我們的希望」。制度上從未有官方偶像認證——只有<a
+                      href="#c-haruka">晴香</a>經經理人被個別經營成個人品牌，其餘人被睇到純粹因為監控自動採集。</p>
+                </div>
+                <div class="box box-dark">
+                  <h4 style="margin:0 0 6px">帝國實際做嘅</h4>
+                  <p style="margin:0;font-size:13px">透過維多利亞之淚喺市民觀看直播時收割崇拜情緒做能源；裝置後門實時監控提取少女每次戰鬥嘅情緒燃燒數據，使用者通常毫不知情（秋穗嘅血糖錶係另一條線，佢自己一早知情）——少女越熱血，帝國數據越豐富。夜區從未見過「天使」，濾鏡只覆蓋日區，夜區睇到嘅一直係滿身傷痕、喺廢墟中發抖嘅孩子。</p>
+                </div>
+                <div class="box box-dark">
+                  <h4 style="margin:0 0 6px" id="world-spirit-tree-misread">隱藏真相</h4>
+                  <p style="margin:0;font-size:12px;color:var(--muted)">帝國發動靈樹戰爭嘅真實動機係奪取資源，唔係「為咗呢批天生有魔法嘅人口」——「靈樹能量殘留」係呢個世界連自己歷史記錄都深信不疑嘅解釋，真正機制係晴香102年「改變現實」嘅回填效應：奇蹟透過靈樹（現實與集體潛意識嘅樞紐）將前後自洽嘅歷史回溯編織返入去，令夜區居民嘅魔法親和力睇落好似「自古有之」。靈樹戰爭、帝國奪取資源嘅動機本身冇變，變嘅只係更深一層因果：夜區居民嘅天賦其實係晴香願望延伸嘅結果，同真正古代歷史難以分辨。此外除晴香外，美夜子/操/紫音/彩全部唔係偶像——被睇到純粹因監控自動採集，唔涉及制度性包裝。</p>
+                </div>
+              </div>
+              </details>
             </article>
           </div>
         </section>
@@ -5252,7 +5495,7 @@
                   </p>
                 </div>
                 <div class="box box-dark">
-                  <h4 style="margin:0 0 8px">這個世界裡發生過兩次「奇蹟」</h4>
+                  <h4 id="two-miracles" style="margin:0 0 8px">這個世界裡發生過兩次「奇蹟」</h4>
                   <div class="tw table-wrap-ok" style="margin:0;font-size:12px">
                     <table>
                       <thead>
@@ -5269,7 +5512,7 @@
                           <td>整個 Beta 世界誕生，連同魔法少女制度、情緒屍骸、Emo-Visor——全部是這次奇蹟的副產品</td>
                         </tr>
                         <tr>
-                          <td><strong>菲被迫接管（Phase J）</strong></td>
+                          <td><strong>菲被迫接管</strong></td>
                           <td>晴香雙重支柱倒塌後，菲被迫接管身體、拒絕靈魂切除，嘗試修正世界</td>
                           <td>改寫成功卻填不上空洞；再改造成時間線裂痕與緋潮；客觀世界只過數日，晴香意識困在集體潛意識主觀二十年。呢次改寫嘅回湧仲穿越時間返到晴香五歲嗰日，成為花子同美夜子遇難嘅源頭——第一次奇蹟因呢次死亡而發生，第二次奇蹟造成呢次死亡</td>
                         </tr>
@@ -5474,7 +5717,7 @@
                     style="background:rgba(30,10,5,.6);border:1px solid rgba(146,64,14,.5);border-radius:7px;padding:11px 14px;margin-top:12px;font-size:11.5px">
                     <div style="color:#fcd34d;font-weight:700;margin-bottom:5px">渴求溫暖卻毀滅溫暖</div>
                     <div style="color:#b45309;font-size:11px;line-height:1.65">困禁中的
-                      靈魂殘絲本能地渴求正面情緒（愛、希望、歡樂）——這是燈塔效應（CDL-064）的動機根源。但屍骸本體是高濃度負面情緒容器：靠近魔法少女時，自身散發的「哀痛迴響」即時腐蝕接觸到的正面情緒，令其轉化為更多情緒廢料。<br><span
+                      靈魂殘絲本能地渴求正面情緒（愛、希望、歡樂）——這是燈塔效應的動機根源。但屍骸本體是高濃度負面情緒容器：靠近魔法少女時，自身散發的「哀痛迴響」即時腐蝕接觸到的正面情緒，令其轉化為更多情緒廢料。<br><span
                         style="color:#78350f;font-style:italic">越接近渴望的東西，越是在親手毀滅它。</span><br><span
                         style="font-size:10.5px;color:#6b3a08">燈塔效應 = 行為機制（本能獵殺）；渴求溫暖 = 動機層。兩者互補。</span>
                     </div>
@@ -6591,7 +6834,7 @@
           </div>
           <div class="char-grid">
             <p class="char-group-header">主角</p>
-            <details class="char-card" id="c-haruka" open style="border:2px solid #d97706">
+            <details class="char-card" id="c-haruka" style="border:2px solid #d97706">
               <summary class="char-head" style="background:linear-gradient(135deg,#7c3aed,#db2777);display:flex;align-items:center;gap:12px">
                 <img src="art/ConceptArt/Characters/Haruka/ConceptArt_Haruka_CasualWear_Head.png" alt="晴香 頭像"
                   style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top center;border:2px solid rgba(255,255,255,.55);box-shadow:0 2px 6px rgba(0,0,0,.35);flex-shrink:0" />
@@ -6615,7 +6858,7 @@
                   <div class="char-img-cap">偶像歌手服</div>
                 </div>
                 <div class="char-img-item">
-                  <img alt="晴香 魔法少女服" src="art/ConceptArt/Characters/Haruka/ConceptArt_Haruka_MagicalGirl.png" />
+                  <img alt="晴香 魔法少女服" src="art/ConceptArt/Characters/Haruka/ConceptArt_Haruka_MagicalGirl.jpg" />
                   <div class="char-img-cap">魔法少女服</div>
                 </div>
                 <div class="char-img-item" style="grid-column:1/-1">
@@ -6679,13 +6922,13 @@
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 童年、菲嘅滲漏同絕對共感</summary>
                     <div style="padding:6px 2px 2px">
                       <p style="font-size:13px;line-height:1.8;margin:0 0 8px">16歲平民追夢歌手，締約前已有「幽靈重量」：內部拉扯、記憶空白、低語、走到自己不記得決定要去嘅地方——佢以為可能係魔法可以治，後來先明白嗰係菲與Alpha滲漏。歌手身份由秋穗拍板，用音樂合法釋放情緒；經理人其後倒轉把戰鬥塞入呢條頻道。</p>
-                      <p style="font-size:13px;line-height:1.8;margin:0">佢天生係極不穩定嘅<abbr title="天生體質：她的情緒會無意識地放大周圍所有人的感受">情緒增幅器</abbr>，會將周圍嘅感受放大至失控程度。佢有一種與生俱來嘅能力——<abbr title="看穿他人情緒強度與心理弱點的能力，實際上是創世者的系統管理員權限；菲部分融合後進一步擴展為肉體狀態層+被困靈魂層雙層感知">絕對共感視界</abbr>：能直接感知任何人此刻嘅情緒脆弱點。呢聽落係天賦，對佢嚟講卻係詛咒——因為佢從不需要猜測別人需要咩，每一份溫柔背後都夾住「我早就睇穿咗你」嘅不平等；越關心別人，越孤獨。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0">佢天生係極不穩定嘅<abbr title="天生體質：她的情緒會無意識地放大周圍所有人的感受">情緒增幅器</abbr>，會將周圍嘅感受放大至失控程度（扭曲嘅源頭，係十二年後菲第二次改變現實嘅回湧穿返到佢五歲嗰日——詳見<a href="#two-miracles">兩次奇蹟</a>）。佢有一種與生俱來嘅能力——<abbr title="看穿他人情緒強度與心理弱點的能力，實際上是創世者的系統管理員權限；菲部分融合後進一步擴展為肉體狀態層+被困靈魂層雙層感知">絕對共感視界</abbr>：能直接感知任何人此刻嘅情緒脆弱點。呢聽落係天賦，對佢嚟講卻係詛咒——因為佢從不需要猜測別人需要咩，每一份溫柔背後都夾住「我早就睇穿咗你」嘅不平等；越關心別人，越孤獨。</p>
                     </div>
                   </details>
                   <details style="margin:0 0 10px">
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 拯救者情結點樣一步步逼出自私核心</summary>
                     <div style="padding:6px 2px 2px">
-                      <p style="font-size:13px;line-height:1.8;margin:0 0 8px">拯救者情結底層其實係「我要被需要，先可以確認自己值得存在」。四層種子跨全劇埋下（彩早段試探「你成日咁幫人，唔攰咩？」→菲噪訊「妳都想㗎」→紫音屍骸女王真痛指控「你幫人係咪為咗我哋，定係為咗你自己？」→Phase J總攤牌）——解答延後到接納過程：誠實承認自私核心，但依然揀繼續救人。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0 0 8px">拯救者情結底層其實係「我要被需要，先可以確認自己值得存在」。四層種子跨全劇埋下（彩早段試探「你成日咁幫人，唔攰咩？」→菲噪訊「妳都想㗎」→紫音屍骸女王真痛指控「你幫人係咪為咗我哋，定係為咗你自己？」→菲接管身體時總攤牌）——解答延後到接納過程：誠實承認自私核心，但依然揀繼續救人。</p>
                       <p style="font-size:13px;line-height:1.8;margin:0">「絕對共感視界」理論上照到自己狀態，但每次施力助人前會下意識避開自己嗰格——有能力睇到警號但選擇唔望。未處理嘅心理能量出口分兩邊：侵蝕自己感官（可樂失味），或直接餵畀菲。呢個叫<strong>壓抑稅</strong>——接納完成後會減輕，但故事刻意唔對「不斷犧牲自己」畀單一判決。</p>
                     </div>
                   </details>
@@ -6806,7 +7049,7 @@
                 </div>
                 <div class="design-form">
                   <div class="design-img"><img alt="晴香 魔法少女服"
-                      src="art/ConceptArt/Characters/Haruka/ConceptArt_Haruka_MagicalGirl.png" />
+                      src="art/ConceptArt/Characters/Haruka/ConceptArt_Haruka_MagicalGirl.jpg" />
                     <div class="design-img-cap">魔法少女形態</div>
                   </div>
                   <div class="design-notes">
@@ -6898,7 +7141,7 @@
                   <details style="margin:0 0 10px">
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 復活、避難所詛咒同「前輩」身份</summary>
                     <div style="padding:6px 2px 2px">
-                      <p style="font-size:13px;line-height:1.8;margin:0 0 8px">Alpha線家庭意外死亡（與母親花子同時）；Beta線因與花子爭執（花子反對佢與朔在一起）而發生車禍意外身亡，肉體被冰封11年。靈魂本應消散，但因美夜子對晴香嘅守護執念形成錨點，靈魂未曾消散。秋穗於103年令冰封肉體回復，喚醒咗被執念保存嘅靈魂。復活後失去記憶，被軍方改造成魔法少女兵器（Unit 01），與凜並肩作戰5年。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0 0 8px">Alpha線家庭意外死亡（與母親花子同時）；Beta線因與花子爭執（花子反對佢與朔在一起）而發生車禍意外身亡，肉體被冰封11年。靈魂本應消散，但因晴香嘅五歲願望同美夜子對晴香嘅守護執念形成錨點，靈魂以無形狀態保存喺集體潛意識最深處，未曾消散（黑貓係避難所詛咒嘅身體變形，唔係靈魂形態）。秋穗於103年令冰封肉體回復，喚醒咗被執念保存嘅靈魂。復活後失去記憶，被軍方改造成魔法少女兵器（Unit 01），與凜並肩作戰5年。</p>
                       <p style="font-size:13px;line-height:1.8;margin:0">目睹凜被光環處決嗰刻，晴香5歲許下「變成貓就不會受傷」嘅願望發動，強行將佢肉身轉化為黑貓。詛咒偏偏係「變成貓」而不是別的形態，正是因為晴香五歲當時許願嘅原話就是「如果家姐變做貓仔就唔會受傷」——救回佢嘅那份愛，同時也是綁住佢嘅那副枷鎖，呢個係「形態改變，連結不斷」成為佢整條弧線最深嘅諷刺。逃離軍方後，佢感應到晴香嘅魔法力量，以「前輩」身份接近，但晴香唔知道呢隻黑貓就是佢5歲時失去嘅親姐姐。</p>
                     </div>
                   </details>
@@ -7067,7 +7310,7 @@
               </details>
             </details>
             <div class="char-group-header">主線悲劇角色</div>
-            <details class="char-card" id="c-keishi" open>
+            <details class="char-card" id="c-keishi">
               <summary class="char-head" style="background:linear-gradient(135deg,#0f172a,#1e1b4b);display:flex;align-items:center;gap:12px">
                 <img src="art/ConceptArt/Characters/Aya/ConceptArt_Aya_CasualWear_Head.png" alt="葉語彩 頭像"
                   style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top center;border:2px solid rgba(255,255,255,.55);box-shadow:0 2px 6px rgba(0,0,0,.35);flex-shrink:0" />
@@ -7161,14 +7404,14 @@
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 六歲創傷同帝國嘅二十年囚禁研究</summary>
                     <div style="padding:6px 2px 2px">
                       <p style="font-size:13px;line-height:1.8;margin:0 0 8px">姐姐螢死去嘅地點磁場異常，帝國嘅戰場回收隊發現咗呢個異常，連同螢嘅遺體一併，將年幼嘅彩捕獲送入實驗室，當成活體樣本，展開長達二十多年嘅囚禁研究——早期嘅情緒壓抑技術原型，正是喺佢身上一次又一次試驗出嚟嘅。呢批殘忍嘅實驗數據，後來成為帝國全城「情緒毒品」嘅技術根源：刑思日後推行嘅全城成癮裝置，本質上正是將當年折磨自己嘅技術完成品，原封不動咁還俾成個帝國。</p>
-                      <p style="font-size:13px;line-height:1.8;margin:0">冇人教過佢咩才係「正確」嘅感受——除咗螢，而螢教過嘅唯一一課（學會面對失去），佢卻刻意選擇咗遺忘，因為記得就要承認愛會帶來毀滅性嘅失去。呢種對自己情感嘅徹底陌生，先係刑思成套「消滅情感即消滅痛苦」思想嘅真正根源——唔係佢想通咗嘅道理，而係佢逃避「我不知道自己感受著什麼」呢種恐懼嘅方式。某次意外嘅命運交會，令佢喺實驗室中覺醒咗真正嘅魔法力量，殺光所有實驗人員，奪取自由。長大後嘅刑思篡奪咗帝國皇位成為獨裁者，但最底層嘅真實動機，是為咗積累足夠嘅情感貨幣向集體潛意識換回螢嘅靈魂。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0">冇人教過佢咩才係「正確」嘅感受——除咗螢，而螢教過嘅唯一一課（學會面對失去），佢卻刻意選擇咗遺忘，因為記得就要承認愛會帶來毀滅性嘅失去。呢種對自己情感嘅徹底陌生，先係刑思成套「壓住失控嘅恐懼同惡意，就冇人會再死」思想嘅真正根源——唔係佢想通咗嘅道理，而係佢逃避「我不知道自己感受著什麼」呢種恐懼嘅方式。某次意外嘅命運交會，令佢喺實驗室中覺醒咗真正嘅魔法力量，殺光所有實驗人員，奪取自由。長大後嘅刑思篡奪咗帝國皇位成為獨裁者，但最底層嘅真實動機，是為咗積累足夠嘅情感貨幣向集體潛意識換回螢嘅靈魂。</p>
                     </div>
                   </details>
                   <details style="margin:0 0 10px">
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 刑思嘅力量本質——操控奇蹟</summary>
                     <div style="padding:6px 2px 2px">
                       <p style="font-size:13px;line-height:1.8;margin:0 0 8px">刑思嘅力量本質上並非源頭本身，而係L3冥河逸散出嚟嘅殘餘——需要彩持續貼近做「充電線」維持，力量始終有上限、會波動，只有大規模高濃度絕望先能短暫暴升。佢能力本質係<strong>操控奇蹟</strong>（扭曲、改導現存奇蹟級能量），而唔係自行產生能量——「識操控但唔能夠產生」正正係佢要收割情感貨幣、逼晴香再創世嘅計劃骨架。呢個殘餘不穩定，同晴香最終完整同源頭融合、獲得穩定永久力量嘅結局，形成全作最直接嘅對照。</p>
-                      <p style="font-size:13px;line-height:1.8;margin:0"><strong>窄而深的同理心</strong>：彩自己（不只刑思）對螢、其後對晴香可以極深，對廣泛陌生人嘅苦難則薄弱——刑思要收割情緒能量，必須親身感受到對方嗰份痛苦先轉成力，唔係被動抽數據；自己嗰口井封死，只能向外取人嘅痛。身份層（彩不再需要呢層保護→消散）與力量層（若真正學會處理自身感受→燃料斷）雙線自毀並行。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0"><strong>窄而深的同理心</strong>：彩自己（不只刑思）對螢、其後對晴香可以極深，對廣泛陌生人嘅苦難則薄弱——刑思要收割情緒能量，必須親身感受到對方嗰份痛苦先轉成力，唔係被動抽數據；自己嗰口井封死，只能向外取人嘅痛。身份層（彩不再需要呢層保護→消散）與力量層（若真正學會處理自身感受→燃料斷）雙線自毀並行。佢嘅終點唔係消滅全人類嘅情緒，而係「共振地獄」：強制痛楚公有化，傷人者即時承受同等痛楚，用恐懼鎖死傷害同選擇；Emo-Visor 就係情緒採集同麻醉嘅基建。佢冇跨時間線能力，只係貼近集體潛意識，讀得到入面沉積嘅記憶。</p>
                     </div>
                   </details>
                   <details style="margin:0 0 10px">
@@ -7186,7 +7429,7 @@
                   <details style="margin:0 0 10px">
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 帝國廣場——彩奪回身體、犧牲，同 Act IV 嘅真正覺醒</summary>
                     <div style="padding:6px 2px 2px">
-                      <p style="font-size:13px;line-height:1.8;margin:0">帝國廣場決戰（Act III 尾），彩用盡長年積蓄嘅全部意志奪回身體控制權——刑思第一次失去對身體嘅掌控。彩冇留返半分畀自己，燃燒自己靈魂填補天空裂痕、平息緋潮，為晴香犧牲。彩嘅靈魂被集體潛意識捕獲，投入永恆時間迴圈，每一個時間線都回到通風管道嗰夜，選擇陪住6歲嘅自己親身面對恐懼——承受失去螢嘅痛，先係彩真正嘅覺醒（Act IV）。刑思喺彩犧牲後仍然存在，失去保護對象後變得更失控，Act IV 共振地獄係佢最後最失控嘅嘗試；終局輪迴成功，彩對刑思講出：「多謝你保護咗我咁耐。但係……我想自己揀。」不是否定呢份愛，而是奪回選擇嘅權利——刑思因失去存在意義而消散，不是被擊敗。最終冇同晴香買到麵包——「下次呢？」永遠冇兌現；主動唔要先係接受失去。（輪迴成功點樣令刑思消散，待 Act IV 設計。）</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0">帝國廣場決戰（Act III 尾），彩用盡長年積蓄嘅全部意志奪回身體控制權——刑思第一次失去對身體嘅掌控。彩冇留返半分畀自己，燃燒自己靈魂填補天空裂痕、平息緋潮，為晴香犧牲。彩嘅靈魂被集體潛意識捕獲，投入永恆時間迴圈，每一個時間線都回到通風管道嗰夜，選擇陪住6歲嘅自己親身面對恐懼——承受失去螢嘅痛，先係彩真正嘅覺醒（Act IV）。刑思喺彩犧牲後仍然存在，失去保護對象後變得更失控，Act IV 共振地獄係佢最後最失控嘅嘗試；終局輪迴成功，彩對刑思講出：「多謝你保護咗我咁耐。但係……我想自己揀。」（字面對刑思講，意思同時包含螢——彩接受螢永遠唔會返嚟。）不是否定呢份愛，而是奪回選擇嘅權利——刑思因失去存在意義而消散，不是被擊敗。最終冇同晴香買到麵包——「下次呢？」永遠冇兌現；主動唔要先係接受失去。（輪迴成功點樣令刑思消散，待 Act IV 設計。）</p>
                     </div>
                   </details>
                   <div class="scene-grid">
@@ -7344,7 +7587,7 @@
             </details>
 
             <p class="char-group-header">核心軸心角色（直接影響主線走向）</p>
-            <details class="char-card" id="c-fei" open>
+            <details class="char-card" id="c-fei">
               <summary class="char-head" style="background:linear-gradient(135deg,#1a0f3a,#4c1d95)">
                 <span class="badge badge-core">核心軸心</span>
                 <div class="char-name">菲</div>
@@ -7387,7 +7630,7 @@
                   <div class="step-card"><span class="step-k">起點</span><strong>被困鏡中</strong><span>晴香五歲時被強行切離嘅陰影人格，獨自承載晴香不願面對嘅血腥記憶</span></div>
                   <div class="step-card"><span class="step-k">傷口</span><strong>憤怒於虛假嘅完美</strong><span>晴香用完美逃避，菲不斷策劃社會性死亡事件，強迫晴香直面自己就是災難源頭嘅真相</span></div>
                   <div class="step-card"><span class="step-k">轉變</span><strong>二十年守望</strong><span>晴香困喺集體潛意識期間，菲喺出面獨自維持身體機能、對抗刑思侵蝕，並唔畀晴香放棄</span></div>
-                  <div class="step-card"><span class="step-k">終點</span><strong>主動選擇整合</strong><span>Phase J用返自己最珍視嘅自由，主動揀擇留低——「我可以自由咁揀留喺呢度，我揀嘅係你」</span></div>
+                  <div class="step-card"><span class="step-k">終點</span><strong>主動選擇整合</strong><span>用返自己最珍視嘅自由，主動揀擇留低——「我可以自由咁揀留喺呢度，我揀嘅係你」</span></div>
                 </div>
                 <p style="font-size:12px;color:var(--muted);margin:0 0 10px"><strong>她喺故事中負責回答：</strong>晴香迴避接受嘅真實自我——整合菲，就係接受「我也是問題的一部分」。</p>
                 <div class="box box-dark" style="margin:0 0 12px;font-size:12.5px;padding:10px 14px">
@@ -7402,7 +7645,7 @@
                 <details style="margin:0 0 10px">
                   <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 鍾意自由——菲嘅正面特質</summary>
                   <div style="padding:6px 2px 2px">
-                    <p style="font-size:13px;line-height:1.8;margin:0">菲最珍視自己揀嘅權利，一直想要嘅唔止「被整合」，而係被承認做一個有得揀嘅獨立存在——呢個先解釋佢點解對「被消滅」咁抗拒。佢同晴香共享「淨係救返自己」嘅渴望，但唔代表菲嘅獨立性係假：兩個獨立個體可以擁有一模一樣嘅渴望。Phase J完全整合唔應讀成「承認自己冇獨立過」，而係菲用返自己最珍視嘅自由，主動揀擇整合。</p>
+                    <p style="font-size:13px;line-height:1.8;margin:0">菲最珍視自己揀嘅權利，一直想要嘅唔止「被整合」，而係被承認做一個有得揀嘅獨立存在——呢個先解釋佢點解對「被消滅」咁抗拒。佢同晴香共享「淨係救返自己」嘅渴望，但唔代表菲嘅獨立性係假：兩個獨立個體可以擁有一模一樣嘅渴望。完全整合唔應讀成「承認自己冇獨立過」，而係菲用返自己最珍視嘅自由，主動揀擇整合。</p>
                   </div>
                 </details>
                 <details style="margin:0 0 10px">
@@ -8039,7 +8282,7 @@
                   <p style="font-size:12px;color:var(--muted);margin:0 0 10px"><strong>她喺故事中負責測試：</strong>如果人生每個身份都由別人決定，最後自己選擇毀滅算唔算自由？</p>
                   <div class="box box-dark" style="margin:0 0 12px;font-size:12.5px;padding:10px 14px">
                     <strong
-                      style="color:#a78bfa">身份</strong>：凜在一次戰鬥中為掩護美夜子撤退而過度透支，被頸部「光環」扭斷脖子處決。刑思事後將其肉體還原至死前狀態並令她加入情緒管理局——記憶模糊是肉體復原嘅副作用，後期逐漸完整回復。靈魂帶有「頸椎斷裂即死」嘅死亡印記，令佢無法感受正面情緒，只能靠痛覺確認自己還活著。
+                      style="color:#a78bfa">身份</strong>：凜在一次戰鬥中為掩護美夜子撤退而過度透支，被頸部「光環」扭斷脖子處決。刑思事後將其肉體還原至死前狀態並令她加入情緒管理局——記憶模糊是肉體復原嘅副作用，後期逐漸完整回復。靈魂帶有「頸椎斷裂即死」嘅死亡印記。重組後長期浸喺痛入面，好同壞呢條軸已經磨平：快樂、溫暖同希望仍有訊號入到嚟，但冇「好／壞」標籤，痛苦亦一樣只係刺激，兩者都冇所謂。痛覺係最難被麻木濾走嘅訊號，所以佢靠痛確認自己還活著。佢自己好壞冇所謂，但仍然介意「有冇害到人」，對人嘅溫柔係真實而唔自知。
                   </div>
                   <details style="margin:0 0 10px">
                     <summary style="cursor:pointer;font-size:12.5px;color:#a78bfa;font-weight:600;padding:4px 0">▸ 點解凜會被徵召——刑思嘅容器搜尋</summary>
@@ -8077,7 +8320,7 @@
                         <div class="step-card"><span class="step-k">3 意識清零前</span><strong>太遲先想返</strong><span>極短一扇窗，第一次亦最後一次想要返治癒嘅可能性，但已經冇能力改變結局，嚟唔切講出嚟</span></div>
                       </div>
                       <p style="font-size:13px;line-height:1.8;margin:0 0 8px">光環處決一刻嘅釋然底下藏住未意識到嘅願望——如果唔再記得呢種痛會唔會輕鬆啲？呢個係佢冇抵抗抹除記憶嘅根本原因，但換嚟嘅係比痛更可怕嘅感官真空。自願兵器化前一刻，凜第一次用主動句式講述自己，紅線強迫症轉為平靜告別儀式——有記憶以嚟第一次由自己決定自己會變成乜嘢。揀Unit 00而非自殺，因為美夜子嘅「介錯人覺悟」保證咗「唔再係獨自面對虛無」。佢放棄嘅係相信「溫柔仍有意義」，唔係溫柔本身——呢係全條線最深嘅弔詭。</p>
-                      <p style="font-size:13px;line-height:1.8;margin:0"><strong>意識清零一刻的最後一拔</strong>：自願兵器化前一刻嘅告別儀式係凜有意識做嘅最後一個動作；但去到Unit 00-Null（意識完全清零）嗰一刻，身體會反射式咁再拔一下紅線——純粹係冇自我支撐嘅機械反射。兩個動作嘅對比先係最痛：之前嗰個平靜告別仍然係「凜」揀嘅，呢個本能拔動證明已經真係冇「凜」喺度揀任何嘢。美夜子在場見證，成為佢對「凜真係已經冇咗」最直接、最殘忍嘅視覺確認。</p>
+                      <p style="font-size:13px;line-height:1.8;margin:0"><strong>意識清零一刻的最後一拔</strong>：自願兵器化前一刻嘅告別儀式係凜有意識做嘅最後一個動作；但去到Unit 00-Null（意識完全清零）嗰一刻，身體會反射式咁再拔一下紅線——純粹係冇自我支撐嘅機械反射。兩次溫柔崩塌之後，連呢份「怕害到人」都熄埋；但即使意識接近清零，佢嘅身體仍然避開人多嘅地方，係肌肉記憶。兩個動作嘅對比先係最痛：之前嗰個平靜告別仍然係「凜」揀嘅，呢個本能拔動證明已經真係冇「凜」喺度揀任何嘢。美夜子在場見證，成為佢對「凜真係已經冇咗」最直接、最殘忍嘅視覺確認。</p>
                     </div>
                   </details>
                   <details style="margin:0 0 10px">
@@ -8460,7 +8703,7 @@
                 <p>
                   <strong>秋穗的雙胞胎妹妹、晴香和美夜子的母親（已故）。天才中的天才</strong>——所有人的目光、讚美與期待都投向她，令秋穗一生活在陰影之下，「必須超越花子」嘅執念深入秋穗骨髓。她永遠活喺秋穗嘅記憶裡，成為秋穗後來一切扭曲選擇嘅對標同執念。
                 </p>
-                <p>兩條時間線以不同形式死去：<strong>Alpha線</strong>——與女兒美夜子同時死於意外，5歲嘅晴香親眼目睹；<strong>Beta線</strong>——生下晴香時難產死亡，晴香從未見過自己嘅母親。兩條線嘅共同點：她嘅缺席係整個故事所有悲劇嘅最初起點。</p>
+                <p>兩條時間線以不同形式死去：<strong>Alpha線</strong>——與女兒美夜子同時死於意外，5歲嘅晴香親眼目睹（當時睇落只係意外；真正源頭係日後第二次改變現實嘅回湧）；<strong>Beta線</strong>——生下晴香時難產死亡，晴香從未見過自己嘅母親。兩條線嘅共同點：她嘅缺席係整個故事所有悲劇嘅最初起點。</p>
                 <div class="scene-grid">
                   <figure class="scene-figure"><img
                       src="art/ConceptArt/Scene/ConceptArt_Scene_4_HanakoDeathCreation.png" alt="花子的死亡瞬間——創世"
@@ -8506,7 +8749,7 @@
                   <div class="char-img-cap">石像</div>
                 </div>
                 <div class="char-img-item">
-                  <img alt="愛莉 魔法少女服（聖女騎士）" src="art/ConceptArt/Characters/Aeri/ConceptArt_Aeri_MagicalGirl.png" />
+                  <img alt="愛莉 魔法少女服（聖女騎士）" src="art/ConceptArt/Characters/Aeri/ConceptArt_Aeri_MagicalGirl.jpg" />
                   <div class="char-img-cap">魔法少女服（聖女騎士）</div>
                 </div>
                 <div class="char-img-item">
@@ -8636,7 +8879,7 @@
                 </div>
                 <div class="design-form">
                   <div class="design-img"><img alt="愛莉 聖女騎士形態"
-                      src="art/ConceptArt/Characters/Aeri/ConceptArt_Aeri_MagicalGirl.png" />
+                      src="art/ConceptArt/Characters/Aeri/ConceptArt_Aeri_MagicalGirl.jpg" />
                     <div class="design-img-cap">聖女騎士形態（魔法少女）</div>
                   </div>
                 </div>
@@ -8710,7 +8953,7 @@
                     <figure class="scene-figure"><img src="art/ConceptArt/Scene/ConceptArt_Scene_63_Saku_SeesUnit01.png"
                         alt="朔看見Unit 01的臉"
                         class="scene-desc-btn" data-title="朔看見Unit 01的臉——懷疑升級為接近確信的靜止瞬間"
-                        data-desc="Act II Phase D，愛莉潛意識風暴的混亂現場，朔破例現身介入危機處理。近距離目擊黑貓（美夜子）打鬥護人的一瞬，他的視線落在她左耳一枚小小的星形飾物上——同自己耳上那枚月亮耳環對應。他的表情不是震驚，是一個「懷疑升級到接近確信」的靜止，但仍未到百分之百確定。風暴平息後，他不動聲色地退回暗處，繼續他一直以來的觀察模式，不向任何人表露身份。" />
+                        data-desc="Act II，愛莉潛意識風暴的混亂現場，朔破例現身介入危機處理。近距離目擊黑貓（美夜子）打鬥護人的一瞬，他的視線落在她左耳一枚小小的星形飾物上——同自己耳上那枚月亮耳環對應。他的表情不是震驚，是一個「懷疑升級到接近確信」的靜止，但仍未到百分之百確定。風暴平息後，他不動聲色地退回暗處，繼續他一直以來的觀察模式，不向任何人表露身份。" />
                       <figcaption>朔看見Unit
                         01的臉——星形飾物的認證</figcaption>
                     </figure>
@@ -9279,7 +9522,7 @@
         <section class="sec reading-heavy" id="story">
           <h2>故事</h2>
           <div class="visual-note" style="margin-bottom:14px">
-            <strong>讀故事前，先知呢幾個詞代表咩：</strong>成個故事分四大幕（Act I、II、III、IV），下面再拆做六個階段（第一至六階段）——幕係大分段，階段係故事節奏嘅細分。你會不時見到「Phase J」（一個特定劇情節點嘅代號，晴香雙重支柱倒塌、菲接管身體嗰個時刻）、CDL/E-0x/SPEC#（內部劇情追蹤編號，讀故事時可以完全略過，唔需要理解）。淨係記住：<strong>Act I=虛假起點同隊伍成立，Act II=社會性崩壞同背叛，Act III=真相揭曉同犧牲，Act IV=承接結局</strong>，就夠應付下面全部內容。
+            <strong>讀故事前，先知呢幾個詞代表咩：</strong>成個故事分四大幕（Act I、II、III、IV），下面再拆做六個階段（第一至六階段）——幕係大分段，階段係故事節奏嘅細分。淨係記住：<strong>Act I=虛假起點同隊伍成立，Act II=社會性崩壞同背叛，Act III=真相揭曉同犧牲，Act IV=承接結局</strong>，就夠應付下面全部內容。
           </div>
           <div class="subsection-grid">
             <article class="subcard subcard-wide flow-medium visual-compressed story-phase-card">
@@ -9731,7 +9974,7 @@
                 <div class="story-node" role="button" tabindex="0" data-jump-to="#tl-keishi-truth"><strong>7.
                     刑思三重攻擊</strong><span>刑思如審判般由外向內逐層剝除晴香的自我防衛，一場攻擊、三個層次：①商品化——晴香的痛苦與崩潰早被消費，從未有人把她當人；②身份背叛——菲直播失控並非意外，是晴香親手創造的同伴用她的身體傷害了最想保護的人；③晨間斷層——每天早晨身邊所有人的大腦都短暫接觸
                     Alpha
-                    線真實痛苦，她的「愛」才是最殘忍的酷刑。最後刑思拿出最深層的底牌——鐵絲網偶遇：帝歷102年五歲的晴香曾隔著鐵絲網目睹彩被守衛拖走，那刻許下的善意願望，正正是三年後創世能量精準賦予刑思力量的因果信標。</span>
+                    線真實痛苦，她的「愛」才是最殘忍的酷刑。最後刑思拿出最深層的底牌——鐵絲網偶遇：帝歷102年五歲的晴香曾隔著鐵絲網目睹彩被守衛拖走，那刻許下的善意願望，正正是同一年創世能量精準賦予刑思力量的因果信標。</span>
                   <div class="node-chars"><a class="char-tag" data-char="keishi" href="#c-keishi">刑思</a><a
                       class="char-tag" data-char="haruka" href="#c-haruka">晴香</a></div>
                 </div>
@@ -9815,6 +10058,11 @@
                     <img src="art/ConceptArt/Scene/ConceptArt_Scene_109_YuRealityOverride.png" alt="菲嘗試重置世界"
                       style="max-width: 280px; max-height: 200px; border-radius: 6px; border: 1px solid rgba(124, 58, 237, 0.3);" />
                   </div>
+                </div>
+                <div class="story-node"><strong>2.5
+                    彩奪回身體與犧牲（Act III 尾）</strong><span>彩從刑思手中奪回身體控制權，為晴香燃燒自己靈魂，填補世界裂痕、償還因果債務；晴香目擊，Act III 喺呢度收尾。彩嘅靈魂被集體潛意識捕獲，入咗永恆輪迴；刑思仍然存在，留到 Act IV 終局先消散。</span>
+                  <div class="node-chars"><a class="char-tag" data-char="keishi" href="#c-keishi">語彩</a><a class="char-tag" data-char="haruka" href="#c-haruka">晴香</a></div>
+                  <div style="margin-top:12px;display:flex;justify-content:center;"><img src="art/ConceptArt/Scene/ConceptArt_Scene_195_Aya_FillsTheCracks.png" alt="彩填補裂縫——保護者人格退場，彩重新浮現主動承受螺旋痛苦" class="scene-desc-btn" data-title="彩填補裂縫——保護者人格退場，彩重新浮現主動承受螺旋痛苦" data-desc="刑思的保護者人格意義耗盡後靜靜退場，被長期壓抑的彩重新浮現。她沒有說任何英雄式台詞，只是主動選擇承受螺旋痛苦，用自己的靈魂填補世界的裂縫，讓晴香有機會走向最後的承接。" style="cursor:pointer;max-width:280px;max-height:200px;border-radius:6px;border:1px solid rgba(124,58,237,0.3)" /></div>
                 </div>
                 <div class="story-node"><strong>3.
                     主觀二十年</strong><span>菲的改變現實失敗後，晴香意識被拉入集體潛意識最深處 L3
@@ -9903,7 +10151,7 @@
                   </div>
                 </div>
                 </div>
-                <div class="story-node"><strong>5. 愛莉對彩</strong><span>愛莉與葉語彩正面交鋒——兩個同樣被創傷塑造的靈魂，用各自選擇的態度對撞。</span>
+                <div class="story-node"><strong>5. 愛莉對彩</strong><span class="pending-approval" title="彩嘅身體犧牲已移到 Act III 尾，呢場對峙由邊個出面、點樣發生，待 Act IV 設計">!</span><span>愛莉與葉語彩正面交鋒——兩個同樣被創傷塑造的靈魂，用各自選擇的態度對撞。</span>
                   <div class="node-chars"><a class="char-tag" data-char="airi" href="#c-airi">愛莉</a><a class="char-tag"
                       data-char="keishi" href="#c-keishi">語彩</a>
                   <div style="margin-top:12px;display:flex;justify-content:center;"><img src="art/ConceptArt/Scene/ConceptArt_Scene_194_Aeri_ConfrontsAya.png" alt="愛莉對彩——兩個同樣被創傷塑造的靈魂，用各自選擇的態度對撞" class="scene-desc-btn" data-title="愛莉對彩——兩個同樣被創傷塑造的靈魂，用各自選擇的態度對撞" data-desc="愛莉與彩正面對峙——兩個同樣被創傷深深塑造的靈魂，用各自截然不同的態度對撞。愛莉代表默默承受與守護，彩承載著被囚禁多年的複雜情感，這場交鋒更似兩種生存哲學的碰撞。" style="cursor:pointer;max-width:280px;max-height:200px;border-radius:6px;border:1px solid rgba(124,58,237,0.3)" />
@@ -9911,11 +10159,8 @@
                 </div>
                 </div>
                 <div class="story-node"><strong>6.
-                    彩填補裂縫</strong><span>彩從刑思手中奪回身體，原本被壓抑的彩重新浮現——她選擇主動承受螺旋痛苦，填補世界裂縫，讓晴香有機會走向最後的承接。（刑思從未消滅彩，只是長期壓制她；彩一直都在。刑思仍然存在，留到 Act IV 終局先消散。）</span>
-                  <div class="node-chars"><a class="char-tag" data-char="keishi" href="#c-keishi">語彩</a>
-                  <div style="margin-top:12px;display:flex;justify-content:center;"><img src="art/ConceptArt/Scene/ConceptArt_Scene_195_Aya_FillsTheCracks.png" alt="彩填補裂縫——保護者人格退場，彩重新浮現主動承受螺旋痛苦" class="scene-desc-btn" data-title="彩填補裂縫——保護者人格退場，彩重新浮現主動承受螺旋痛苦" data-desc="刑思的保護者人格意義耗盡後靜靜退場，被長期壓抑的彩重新浮現。她沒有說任何英雄式台詞，只是主動選擇承受螺旋痛苦，用自己的靈魂填補世界的裂縫，讓晴香有機會走向最後的承接。" style="cursor:pointer;max-width:280px;max-height:200px;border-radius:6px;border:1px solid rgba(124,58,237,0.3)" />
-                  </div>
-                </div>
+                    彩嘅真正覺醒，刑思消散</strong><span>彩喺永恆輪迴入面選擇陪住6歲嘅自己親身面對恐懼，承受失去螢嘅痛；輪迴成功，佢對刑思講出「多謝你保護咗我咁耐。但係……我想自己揀。」刑思唔係被擊敗，而係失去存在意義而消散。（彩嘅身體犧牲喺 Act III 尾已經完成；輪迴點樣令刑思消散，待 Act IV 設計。）</span>
+                  <div class="node-chars"><a class="char-tag" data-char="keishi" href="#c-keishi">語彩</a></div>
                 </div>
                 <div class="story-node"><strong>7.
                     三位一體永恆守護者</strong><span>力量的代價終須償還——晴香選擇與集體潛意識源頭融合，成為永恆情緒濾網，溫柔守護仍然存在的魔法屍骸；連她自己也未必分得清，這是否一次真正自由的選擇。</span>
@@ -9967,7 +10212,7 @@
               <details class="full-text">
                 <summary>Deep detail（只補strip未覆蓋嘅內容）</summary>
                 <div class="full-text-body">
-                  <p>愛莉↔彩對決嘅收束：彩喺嗰一刻從<a href="#c-keishi">刑思</a>掌控中奪回身體，主動燃燒自己靈魂，填補世界撕裂留低嘅因果裂縫——還清咗佢當初分裂出刑思、創造Beta線所積欠嘅一切債務。呢個選擇為<a href="#c-haruka">晴香</a>保留咗走向最後承接嗰條路。</p>
+                  <p>彩嘅身體犧牲喺 Act III 尾已經完成（見第五階段）；Act IV 仲佔住身體嘅係<a href="#c-keishi">刑思</a>，彩喺永恆輪迴入面完成真正覺醒。<a href="#c-airi">愛莉</a>呢邊嘅對峙點樣收束，待 Act IV 設計。</p>
                 </div>
               </details>
             </article>
@@ -10244,7 +10489,7 @@
                     <div style="color:#a5f3fc;font-size:12.5px">5 歲的<a href="#c-haruka"
                         style="color:#a5f3fc">晴香</a>目睹母親<a href="#c-hanako" style="color:#a5f3fc">花子</a>與姊姊<a
                         href="#c-miyako" style="color:#a5f3fc">美夜子</a>在同一意外中同時遇難。<br /><span
-                        style="display:block;margin-top:6px;opacity:.85">無魔法、無奇蹟——兩條生命就此終結。晴香在現實創傷中獨自成長。Alpha
+                        style="display:block;margin-top:6px;opacity:.85">無魔法、無奇蹟——兩條生命就此終結（當時睇落只係意外；源頭係十二年後第二次改變現實嘅回湧穿返嚟）。晴香在現實創傷中獨自成長。Alpha
                         線繼續正常推進，不存在魔法少女系統、不存在Emo-Visor制度，維多利亞之淚停滯廢棄。</span></div>
                   </div>
                   <div
@@ -10316,7 +10561,7 @@
                   <div style="color:#bfdbfe;font-size:13px"><a href="#c-rin" style="color:#bfdbfe">凜</a>為掩護<a
                       href="#c-miyako" style="color:#bfdbfe">美夜子</a>撤離，主動引開一枚 L3 光環，頸部被強行扭斷（「喀嚓」一聲）——這道聲音成為<a
                       href="#c-miyako">美夜子</a>終身的創傷觸發點；目睹凜死亡的瞬間，美夜子心理防線徹底崩潰，觸發晴香 5
-                    歲時刻在她靈魂上的「避難所詛咒」首次啟動，靈魂壓縮進黑貓體內，流落夜區
+                    歲時刻在她靈魂上的「避難所詛咒」首次啟動，身體變形成黑貓，流落夜區
                   </div>
                 </div>
               </div>
@@ -10348,7 +10593,7 @@
                       style="display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08)"><strong
                         style="font-size:11px;color:#7dd3fc">▸ 凜的重組</strong><br />
                       <a href="#c-keishi" style="color:#bfdbfe">刑思</a>將<a href="#c-rin"
-                        style="color:#bfdbfe">凜</a>的身體以現實覆寫技術完整還原，重塑為情緒管理局公務員——記憶被抹去，正面情感（喜悅／溫暖／希望）全部麻木，只剩語意層面理解；但身體記憶殘留：靠近<a
+                        style="color:#bfdbfe">凜</a>的身體以現實覆寫技術完整還原，重塑為情緒管理局公務員——記憶被抹去，好壞軸磨平（喜悅／溫暖／希望仍有訊號，但冇「好壞」之分，只剩語意同刺激）；但身體記憶殘留：靠近<a
                         href="#c-miyako" style="color:#bfdbfe">美夜子</a>時手指仍會不自主收緊，見到冰藍色仍心跳失序。</span>
                   </div>
                 </div>
@@ -10597,7 +10842,7 @@
                     </figure>
                     <figure class="scene-figure"><img
                         src="art/ConceptArt/Scene/ConceptArt_Scene_45_LightVeil_PublicEnemy.png" alt="天使變公敵"
-                        class="scene-desc-btn" data-title="天使變公敵——直播舞台上完美變身瞬間逆轉，左手化黑爪、雙眼空洞死寂，本能吸食圍觀者正面情緒" data-desc="直播舞台，晴香以完美的粉紅白色變身出現——然後在同一個畫面，左手變成黑色爪子，眼睛失去人的光芒變成空洞死寂，身體開始本能吸食圍觀者的正面情緒。光幕濾鏡被物理撕毀，碎成無數片，每一片都倒映出真實的扭曲身體。圍觀者瞬間從崇拜轉為恐懼，向後退、捂著臉、舉起手機錄影。直播鏡頭完整記錄了整個過程，社交媒體在同一瞬間爆炸。呢30秒係晴香「維多利亞天使」形象徹底崩塌、變成「情緒吸血鬼」嘅決定性轉捩點——之後晴香拒絕再變身，隊伍亦被迫轉入地下化生活。" />
+                        class="scene-desc-btn" data-title="天使變公敵——直播舞台上完美變身瞬間逆轉，左手化黑爪、雙眼空洞死寂，本能吸食圍觀者正面情緒" data-desc="直播舞台，晴香以完美的粉紅白色變身出現——然後在同一個畫面，左手變成黑色爪子，眼睛失去人的光芒變成空洞死寂，身體開始本能吸食圍觀者的正面情緒。直播現場嘅濾鏡終端被物理撕毀（撕破嘅係光幕落地嘅終端，唔係維多利亞之淚本體），光幕碎成無數片，每一片都倒映出真實的扭曲身體。圍觀者瞬間從崇拜轉為恐懼，向後退、捂著臉、舉起手機錄影。直播鏡頭完整記錄了整個過程，社交媒體在同一瞬間爆炸。呢30秒係晴香「維多利亞天使」形象徹底崩塌、變成「情緒吸血鬼」嘅決定性轉捩點——之後晴香拒絕再變身，隊伍亦被迫轉入地下化生活。" />
                       <figcaption>
                         天使變公敵——直播舞台上完美變身瞬間逆轉，左手化黑爪、雙眼空洞死寂，本能吸食圍觀者正面情緒</figcaption>
                     </figure>
@@ -10859,7 +11104,14 @@
                       <div style="color:#fce7f3;font-size:13.5px;line-height:1.8"><a href="#c-fei"
                           style="color:#fce7f3">菲</a>發現類 Alpha 分支不能治癒<a href="#c-haruka"
                           style="color:#fce7f3">晴香</a>，只像重播錄音。她嘗試修理並回到 Beta 線，但結果不是回復原本 Beta，而是創造出類似 Beta 的新 Beta
-                        分支，令現實裂縫擴大，緋潮危機正式埋下。</div>
+                        分支，令現實裂縫擴大，緋潮危機正式埋下。呢次改寫嘅回湧仲穿越時間返到 102 年，成為花子同美夜子遇難嘅源頭，亦令五歲晴香嘅潛力扭曲成情緒增幅器（因果之環）。</div>
+                    </div>
+
+                    <div class="tl-follow-card"
+                      style="background:#1a0842;border:1px solid #4c1d95;border-radius:8px;padding:11px 14px">
+                      <div style="font-size:9.5px;font-weight:800;letter-spacing:.1em;color:#c4b5fd;margin-bottom:6px">▸
+                        Act III 尾——彩奪回身體與犧牲</div>
+                      <div style="color:#e9d5ff;font-size:12.8px;line-height:1.75"><a href="#c-keishi" style="color:#e9d5ff">彩</a>奪回身體，為<a href="#c-haruka" style="color:#e9d5ff">晴香</a>燃燒靈魂填補裂痕；靈魂入咗永恆輪迴，刑思仍然存在。</div>
                     </div>
 
                     <div class="tl-follow-card"
@@ -10897,15 +11149,14 @@
                           title="來源：Act IV Outline 尚未開始設計，僅為現有草稿方向，未經作者最終批核">!</span></div>
                       <div style="color:#ffe4e6;font-size:12.8px;line-height:1.75"><a href="#c-haruka"
                           style="color:#ffe4e6">晴香</a>匯聚眾人「態度」的力量；<a href="#c-airi"
-                          style="color:#ffe4e6">愛莉</a>以聖女騎士之姿正式登場參戰；<a href="#c-keishi"
-                          style="color:#ffe4e6">彩</a>用靈魂填補世界裂痕，還清因果債務；刑思仍然存在，留到 Act IV 終局先消散；<a href="#c-haruka"
+                          style="color:#ffe4e6">愛莉</a>以聖女騎士之姿正式登場參戰；彩喺輪迴中完成真正覺醒，刑思失去存在意義而消散；<a href="#c-haruka"
                           style="color:#ffe4e6">晴香</a>與集體潛意識源頭融合，成為「三位一體的永恆守護者」（融合是主動抑或完全自由，刻意留白，見〈結局〉），魔法少女系統、屍骸、情緒毒品全部失效。
                       </div>
                     </div>
 
                     <div class="tl-follow-card"
                       style="background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.3);border-radius:8px;padding:9px 12px;color:#fcd34d;font-size:11px;line-height:1.6">
-                      ⚠ 以上 Act IV 兩段（甦醒／決戰）內容出自草稿方向，成熟度遠低於 Act I-III——<strong>Act IV Outline 全書仲未開始正式設計</strong>。日曆標「134」係舊草稿殘留；百科採用「客觀數日／主觀二十年」。此節僅供理解走向，唔應視為定案。
+                      ⚠ 以上 Act IV 兩段（甦醒／決戰）內容出自草稿方向，成熟度遠低於 Act I-III——<strong>Act IV Outline 全書仲未開始正式設計</strong>。現實只過數日，二十年只係晴香主觀感受。此節僅供理解走向，唔應視為定案。
                     </div>
 
                     <span id="tl-shion-self-destruct" class="timeline-anchor"></span><span id="tl-sou-doll-wall"
@@ -11250,13 +11501,13 @@
           <h2>附錄 A：情緒世界系統</h2>
           <div class="section-lead">
             <p>這個世界的一切運作——魔法、怪物、帝國、毀滅——都建立在以下幾個核心概念的層級關係上。<strong>因果鏈嘅第一次讀者入口見上面〈<a
-                  href="#laws">世界如何運作：七個核心法則</a>〉</strong>——呢度嘅內容係同一條鏈嘅技術延伸（CDL 編號追溯、進入條件、靈魂本體論等七法則冇覆蓋嘅細節），唔係另一套定義；讀落覺得似曾相識係啱嘅，因為的確係同一條鏈嘅深讀層。</p>
+                  href="#laws">世界如何運作：七個核心法則</a>〉</strong>——呢度嘅內容係同一條鏈嘅技術延伸（進入條件、靈魂本體論等七法則冇覆蓋嘅細節），唔係另一套定義；讀落覺得似曾相識係啱嘅，因為的確係同一條鏈嘅深讀層。</p>
             <!-- 唯識宇宙 底層公理 Banner -->
             <div
               style="background:#06030f;border:2px solid #4c1d95;border-radius:10px;padding:16px 20px;margin:16px 0 0">
               <div
                 style="font-size:8.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#7c3aed;margin-bottom:8px">
-                底層世界公理 · CDL-248</div>
+                底層世界公理</div>
               <div style="color:#e9d5ff;font-weight:700;font-size:15px;margin-bottom:6px">唯識宇宙（Consciousness-Centric
                 Universe）</div>
               <div style="color:#a78bfa;font-size:12px;line-height:1.7;margin-bottom:12px">
@@ -11519,7 +11770,7 @@
             </article>
             <article class="subcard flow-short">
               <h3>魔法屍骸化機制</h3>
-              <p style="font-size:12px;color:var(--muted);margin:0 0 10px">CDL-271靈魂困禁基本機制、Alpha/Beta死亡差異、歌德侵蝕本質已見上方〈制度與技術深化→魔法屍骸〉，呢度只補main text未覆蓋嘅細節。</p>
+              <p style="font-size:12px;color:var(--muted);margin:0 0 10px">靈魂困禁基本機制、Alpha/Beta死亡差異、歌德侵蝕本質已見上方〈制度與技術深化→魔法屍骸〉，呢度只補main text未覆蓋嘅細節。</p>
               <p
                 style="padding:8px 12px;background:rgba(251,191,36,.06);border-left:3px solid rgba(251,191,36,.4);border-radius:4px;margin-bottom:12px;font-size:12.5px">
                 <strong>靈魂走咗幾遠</strong>：「靈魂困禁」唔係唯一結果——執念夠唔夠，決定靈魂係留低定係完全走甩。執念夠，靈魂被扣住，停喺極低控制力對抗壓倒性
@@ -11528,7 +11779,7 @@
               <div
                 style="background:rgba(20,10,5,.7);border:1px solid rgba(120,53,15,.5);border-radius:7px;padding:10px 13px;font-size:11.5px">
                 <div style="color:#fbbf24;font-weight:700;margin-bottom:5px">渴求溫暖卻毀滅溫暖</div>
-                <div style="color:#b45309;font-size:11px;line-height:1.6">完整說明見上方〈魔法少女設定〉同名box——燈塔效應（CDL-064）= 行為機制，呢度嘅動機層互補不互斥。</div>
+                <div style="color:#b45309;font-size:11px;line-height:1.6">完整說明見上方〈魔法少女設定〉同名box——燈塔效應= 行為機制，呢度嘅動機層互補不互斥。</div>
               </div>
               <div
                 style="background:rgba(20,10,5,.7);border:1px solid rgba(120,53,15,.5);border-radius:7px;padding:10px 13px;font-size:11.5px;margin-top:8px">
@@ -11749,7 +12000,7 @@
   </script>
   <script>
     (function () {
-      var defaultOpen = ['what', 'why', 'theme', 'world'];
+      var defaultOpen = ['what', 'theme', 'world'];
       document.querySelectorAll('section.sec').forEach(function (sec) {
         var h2 = sec.querySelector(':scope > h2');
         if (!h2) return;
@@ -11904,7 +12155,7 @@
           var txt = node.nodeValue;
           var idx = txt.indexOf(entry.t);
           if (idx === -1) continue;
-          if (isInsideSkip(node)) return;
+          if (isInsideSkip(node) || (node.parentNode && node.parentNode.namespaceURI === 'http://www.w3.org/2000/svg')) return;
           var before = document.createTextNode(txt.slice(0, idx));
           var after = document.createTextNode(txt.slice(idx + entry.t.length));
           var a = document.createElement('a');
@@ -11956,7 +12207,7 @@
       // 1. 先給現有鏈接添加 tooltip
       document.querySelectorAll('a[href^="#c-"]').forEach(link => {
         if (!link.hasAttribute('title')) {
-          const match = link.href.match(/#c-(\w+)/);
+          const match = (link.getAttribute('href') || '').match(/#c-(\w+)/);
           if (match && characterTooltips[match[1]]) {
             link.title = characterTooltips[match[1]];
           }
@@ -11975,7 +12226,7 @@
       let node;
       while ((node = walker.nextNode())) {
         // 跳過已在鏈接中的文本
-        if (node.parentElement.tagName === 'A') continue;
+        if (node.parentElement.tagName === 'A' || node.parentElement.namespaceURI === 'http://www.w3.org/2000/svg') continue;
 
         let text = node.textContent;
         let hasMatch = false;
@@ -12038,6 +12289,139 @@
 
 
 
+<div id="readProgress" aria-hidden="true"></div>
+  <button type="button" id="backToTop" aria-label="返回頁頂" title="返回頁頂" hidden>↑</button>
+  <script>
+    (() => {
+      const bar = document.getElementById('readProgress');
+      const top = document.getElementById('backToTop');
+      let queued = false;
+      const update = () => {
+        queued = false;
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`;
+        top.hidden = scrollY < innerHeight;
+      };
+      addEventListener('scroll', () => {
+        if (!queued) { queued = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      top.addEventListener('click', () => {
+        const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+      });
+      update();
+    })();
+  </script>
+<script>
+    // 側欄搜尋：先列標題同角色，再列內文段落
+    document.addEventListener('DOMContentLoaded', () => setTimeout(() => {
+      const nav = document.querySelector('nav.sidebar');
+      const root = document.querySelector('.content');
+      if (!nav || !root) return;
+      const box = document.createElement('div');
+      box.id = 'sbSearch';
+      box.innerHTML = '<input type="search" placeholder="搜尋角色、設定、事件…（按 / ）" aria-label="搜尋本頁"><div id="sbResults" aria-live="polite"></div>';
+      nav.querySelector('.sb-head').after(box);
+      const input = box.querySelector('input');
+      const out = box.querySelector('#sbResults');
+      const clean = el => el.textContent.replace(/\s+/g, ' ').trim();
+      const heads = [...root.querySelectorAll('h2, h3, h4, details.char-card > summary, .story-node > strong')];
+      const body = [...root.querySelectorAll('p, li, td, .story-node > span')];
+      let hit;
+      const go = el => {
+        for (let d = el; d; d = d.parentElement) if (d.tagName === 'DETAILS') d.open = true;
+        if (hit) hit.classList.remove('search-hit');
+        hit = el;
+        el.classList.add('search-hit');
+        el.scrollIntoView({ block: 'center' });
+        if (nav.classList.contains('open')) document.getElementById('nav-overlay').click();
+      };
+      input.addEventListener('input', () => {
+        const q = input.value.trim().toLowerCase();
+        out.textContent = '';
+        if (!q) { if (hit) hit.classList.remove('search-hit'); return; }
+        const found = [];
+        for (const list of [heads, body]) {
+          for (const el of list) {
+            if (found.length >= 30) break;
+            const t = clean(el);
+            const i = t.toLowerCase().indexOf(q);
+            if (i < 0) continue;
+            const isHead = list === heads;
+            found.push({ el, label: isHead ? t.slice(0, 40) : '…' + t.slice(Math.max(0, i - 14), i + 30) + '…', isHead });
+          }
+        }
+        if (!found.length) { out.textContent = '搵唔到「' + input.value.trim() + '」'; return; }
+        for (const f of found) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = f.label;
+          const near = f.el.closest('section[id], article, details.char-card');
+          const title = near && near.querySelector('h2, h3, summary');
+          if (!f.isHead && title) {
+            const s = document.createElement('small');
+            s.textContent = clean(title).slice(0, 24);
+            b.append(s);
+          }
+          b.addEventListener('click', () => go(f.el));
+          out.append(b);
+        }
+      });
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter') { const b = out.querySelector('button'); if (b) b.click(); }
+        if (e.key === 'Escape') { input.value = ''; input.dispatchEvent(new Event('input')); input.blur(); }
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); }
+      });
+    }, 0));
+  </script>
+<script>
+    // 摺起嘅章節加一句提示；跳去摺起內容時自動展開；側欄角色名單可收合
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('details.sec-collapse:not([open])').forEach(d => {
+        const lead = d.querySelector('.section-lead p, p');
+        if (!lead) return;
+        const t = lead.textContent.replace(/\s+/g, ' ').trim();
+        if (!t) return;
+        const hint = document.createElement('small');
+        hint.className = 'sec-hint';
+        hint.textContent = t.length > 46 ? t.slice(0, 46) + '…' : t;
+        d.querySelector(':scope > summary').append(hint);
+      });
+      const reveal = () => {
+        const id = decodeURIComponent(location.hash.slice(1));
+        const el = id && document.getElementById(id);
+        if (!el) return;
+        let opened = false;
+        for (let p = el; p; p = p.parentElement) {
+          if (p.tagName === 'DETAILS' && !p.open) { p.open = true; opened = true; }
+        }
+        const own = el.querySelector(':scope > details');
+        if (own && !own.open) { own.open = true; opened = true; }
+        if (opened) el.scrollIntoView();
+      };
+      addEventListener('hashchange', reveal);
+      reveal();
+      const start = document.querySelector('.sidebar a[href="#chars"]');
+      if (!start) return;
+      const cast = document.createElement('div');
+      cast.hidden = true;
+      while (start.nextElementSibling && !start.nextElementSibling.matches('.sb-div, a[href="#rels"]')) {
+        cast.append(start.nextElementSibling);
+      }
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.id = 'sbCastToggle';
+      const paint = () => {
+        toggle.textContent = cast.hidden ? '顯示角色名單 ▾' : '收起角色名單 ▴';
+        toggle.setAttribute('aria-expanded', String(!cast.hidden));
+      };
+      toggle.addEventListener('click', () => { cast.hidden = !cast.hidden; paint(); });
+      paint();
+      start.after(toggle, cast);
+    });
+  </script>
 </body>
 
 </html>

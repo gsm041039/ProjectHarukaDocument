@@ -3829,3 +3829,8 @@
 
 - 2026-12-09 T-005：作者傾操推開無名男孩又想佢嚟又唔想；已揀男孩認真信咗「唔使」、操偷睇時剛好冇欺凌；作者鍾意「唔識佢個名」。落檔：新 `story_construction/MISAO_PUSH_PULL_DRAFT.md`（DRAFT）、`story_kb/threads/misao_boy_push_pull.md`、`feedback.md`（F-FB-89／90／91）；TASK_BOARD T-005、LAYER_MANIFEST 已更新。未改 canon，主線下一步不變。
   - TRACE：story-orchestrator＋story-breaking｜TARGETED（人物成長、關係權力、知情、因果鏈、canon 連貫、真人感）｜略過玩法／導演／製作量｜核對 `ayakomoji_misao.md` L91–111、L406，`CANON_DECISION_LOG.md` L8｜盲審 無｜2026-12-09
+
+## 2026-12-29 Story Brief 同步（T-020）
+- [x] `00_Story_Brief.html` 同步 CDL-418/422/427/430～435；詳情同 TRACE 見 `BRIEF_SYNC_MANIFEST_2026-12-29.md`。冇改 canon。
+- [ ] 第四幕「愛莉對彩」喺彩犧牲移到 Act III 尾之後點處理（Act IV 設計時定）。
+- [ ] `04_timeline_canon.md`:79「靈魂壓縮進黑貓體內」同 CDL-418 唔一致，待作者批先改 canon。
