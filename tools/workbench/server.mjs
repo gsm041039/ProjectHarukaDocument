@@ -951,6 +951,17 @@ const server = http.createServer(async (req, res) => {
       return fs.createReadStream(path.join(REPO, "00_Story_Brief.html")).pipe(res);
     }
 
+    // The Brief links its pictures as relative art/... paths, which resolve to /art/... under /brief.
+    if (url.pathname.startsWith("/art/")) {
+      let rel = "";
+      try { rel = decodeURIComponent(url.pathname.slice(5)); } catch { /* bad escape: falls through to 404 */ }
+      const file = rel && inside(path.join(REPO, "art"), rel);
+      const type = file && MIME[path.extname(file).toLowerCase()];
+      if (!type || !type.startsWith("image/") || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); return res.end("not found"); }
+      res.writeHead(200, { "content-type": type, "cache-control": "max-age=300" });
+      return fs.createReadStream(file).pipe(res);
+    }
+
     // static
     const full = inside(PUBLIC, url.pathname === "/" ? "index.html" : url.pathname.slice(1));
     if (!full || !fs.existsSync(full) || fs.statSync(full).isDirectory()) { res.writeHead(404); return res.end("not found"); }
